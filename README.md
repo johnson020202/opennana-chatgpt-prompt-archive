@@ -5,10 +5,10 @@ An open archive of all prompts currently exposed by OpenNana's ChatGPT gallery.
 - Source page: https://opennana.com/awesome-prompt-gallery?model=ChatGPT
 - Source API: `https://api.opennana.com/api/prompts`
 - Sync schedule: every day at **00:00 Asia/Shanghai** via GitHub Actions
-- Reported by source: **16035**
-- Archived in this snapshot: **16035**
+- Reported by source: **16126**
+- Archived in this snapshot: **16126**
 - Failed this run: **0**
-- Fetched at: **2026-12-01T08:01:45.341Z**
+- Fetched at: **2026-12-02T15:11:37.430Z**
 
 ## Files
 
@@ -22,55 +22,55 @@ An open archive of all prompts currently exposed by OpenNana's ChatGPT gallery.
 
 | Title | Tags | Source | Link |
 |---|---|---|---|
+| 35毫米胶片清晨阳光厨房女性抓拍 |  | @christosina | [detail](https://opennana.com/awesome-prompt-gallery/35mm-film-morning-kitchen-woman-candid) |
+| 电影感冬日浪漫雪景东亚美女胶片人像 |  | @johnAGI168 | [detail](https://opennana.com/awesome-prompt-gallery/cinematic-winter-romance-east-asian-woman-35mm-film) |
+| 城市阳光小巷红开衫少女街拍人像 |  | @Kunda623270 | [detail](https://opennana.com/awesome-prompt-gallery/cinematic-street-fashion-red-cardigan-woman) |
+| 约尔现代学院风收藏卡潮流插画 |  | @0xkyne | [detail](https://opennana.com/awesome-prompt-gallery/yor-modern-academy-style-collectible-card) |
+| 肥皂泡内衣品牌发布会写实摄影 |  | @AIjee_tpe | [detail](https://opennana.com/awesome-prompt-gallery/soap-bubble-lingerie-brand-launch-event) |
+| 老旧手机质感的复古女仆装镜面自拍 |  | @underwoodxie96 | [detail](https://opennana.com/awesome-prompt-gallery/vintage-smartphone-maid-cosplay-mirror-selfie) |
+| 夜间都市街头时尚自拍双人抓拍 |  | @GenRyoma | [detail](https://opennana.com/awesome-prompt-gallery/urban-night-street-fashion-selfie-snapshot) |
 | 纽约日系动漫风格纪实旅行插画 |  | @Goodmanprotocol | [detail](https://opennana.com/awesome-prompt-gallery/japanese-anime-travel-illustration-new-york) |
+| 热门女性角色光谱色散实验光学艺术 |  | @DeepBlueX0 | [detail](https://opennana.com/awesome-prompt-gallery/prismatic-dispersion-optical-art-female-characters) |
+| 梦幻霓虹粉色奇幻时尚大片 |  | @antrospike | [detail](https://opennana.com/awesome-prompt-gallery/dreamy-neon-pink-fantasy-editorial-photography) |
+| 廊下微风：22岁东亚少女的宁静午后 | 写实, 生活, 少女, 光影 | @listudio | [detail](https://opennana.com/awesome-prompt-gallery/breezy-veranda-quiet-afternoon) |
+| 冷艳成熟东亚女性墨黑高开叉旗袍全身像 |  | @kuibenge | [detail](https://opennana.com/awesome-prompt-gallery/mature-east-asian-woman-black-silk-high-slit-qipao) |
+| 室内三模JK制服俯拍时尚写真 |  | @GenRyoma | [detail](https://opennana.com/awesome-prompt-gallery/indoor-fashion-photography-three-models-jk-uniform-overhead-shot) |
+| 空灵蓝色蝴蝶日本庭院和服少女摄影 |  | @Goodmanprotocol | [detail](https://opennana.com/awesome-prompt-gallery/ethereal-blue-butterfly-japanese-night-garden-photography) |
+| 居酒屋微醺的25岁日本女性 |  | @komari_ai | [detail](https://opennana.com/awesome-prompt-gallery/25-year-old-japanese-woman-tipsy-at-izakaya) |
+| 花园夜雾中的地雷系甜辣少女写真 |  | @youci290897 | [detail](https://opennana.com/awesome-prompt-gallery/jirai-kei-y2k-night-garden-cosplay-photo) |
+| 热门角色字形极简文字艺术肖像 |  | @DeepBlueX0 | [detail](https://opennana.com/awesome-prompt-gallery/glyph-based-fictional-female-character-portrait-typography) |
+| 中式粉黑花卉风东亚女性全身写真 |  | @AIjee_tpe | [detail](https://opennana.com/awesome-prompt-gallery/pink-black-chinese-style-cosplay-portrait) |
+| 超高精度东方幻想半写实女性3D人像 |  | @liyue_ai | [detail](https://opennana.com/awesome-prompt-gallery/ultra-high-precision-oriental-fantasy-semi-realistic-3d-female-portrait) |
+| 日系复古插画摄影双联海报 |  | @Ziha_ai | [detail](https://opennana.com/awesome-prompt-gallery/japanese-retro-flat-illustration-diptych-poster) |
 | 日式动漫风四少女层叠拼贴插画 |  | @Just_Anika_Here | [detail](https://opennana.com/awesome-prompt-gallery/japanese-anime-style-four-girl-collage-illustration) |
-| 巨型水晶高跟鞋超现实时尚模特摄影 |  | @Just_Anika_Here | [detail](https://opennana.com/awesome-prompt-gallery/surreal-luxury-crystal-high-heel-fashion-editorial) |
-| 韩国高级时尚杂志封面电影感摄影 |  | @Goodmanprotocol | [detail](https://opennana.com/awesome-prompt-gallery/premium-korean-fashion-magazine-cover-cinematic-editorial-photography) |
-| 原神玛薇卡海边夕阳真人写实摄影 |  | @lgwny0120 | [detail](https://opennana.com/awesome-prompt-gallery/genshin-impact-mavuika-seaside-sunset-cinematic-cosplay) |
-| 日式平面设计与东方美学艺术海报提示词 |  | @MrLarus | [detail](https://opennana.com/awesome-prompt-gallery/japanese-graphic-design-oriental-poetic-aesthetic-poster) |
-| 2000年代复古浴室闪光灯抓拍人像 |  | @antrospike | [detail](https://opennana.com/awesome-prompt-gallery/retro-2000s-bathroom-flash-snapshot-portrait) |
-| 豪车展厅日系学院风少女生活摄影 |  | @0xkyne | [detail](https://opennana.com/awesome-prompt-gallery/modern-luxury-car-showroom-japanese-preppy-style-portrait) |
-| 韩系复古拍立得CCD直闪真人COS |  | @spark_chenlin | [detail](https://opennana.com/awesome-prompt-gallery/korean-style-retro-ccd-direct-flash-cosplay) |
-| iPhone拍摄卧室可爱女孩生活照 |  | @Aimi_kute | [detail](https://opennana.com/awesome-prompt-gallery/iphone-camera-cute-east-asian-girl-bedroom-selfie) |
-| 夜间车内穿酒红色针织衫的二十多岁女性 |  | @CyberTotal2026 | [detail](https://opennana.com/awesome-prompt-gallery/night-car-interior-burgundy-rib-knit-woman) |
-| 现代轻性感新中式女性艺术封面 |  | @MrGafish | [detail](https://opennana.com/awesome-prompt-gallery/modern-new-chinese-female-art-cover) |
-| 高级餐厅晚宴三位东亚女性时尚摄影 |  | @GenRyoma | [detail](https://opennana.com/awesome-prompt-gallery/high-end-restaurant-dinner-three-east-asian-women-fashion-photography) |
-| 银色缎面裙奢华海景公寓时尚写真 |  | @AIjee_tpe | [detail](https://opennana.com/awesome-prompt-gallery/silver-satin-slip-dress-luxury-apartment-portrait) |
-| 东方新装饰主义神话纪念碑无面神像海报 |  | @VoxcatAI | [detail](https://opennana.com/awesome-prompt-gallery/eastern-new-deco-mythological-monumental-faceless-god-poster) |
-| 室内暖光下的东亚女性写实肖像 |  | @listudio | [detail](https://opennana.com/awesome-prompt-gallery/indoor-warm-light-east-asian-woman-portrait) |
-| 黑色蕾丝连体衣超写实暖调时尚肖像 |  | @antrospike | [detail](https://opennana.com/awesome-prompt-gallery/ultra-realistic-warm-toned-lace-bodysuit-fashion-portrait) |
-| 日系甜美兔耳芭蕾女仆全身摄影 |  | @0xkyne | [detail](https://opennana.com/awesome-prompt-gallery/japanese-sweet-bunny-ear-ballet-maid-cosplay-photography) |
-| 当代审美结合传统技法日本艺术展海报 |  | @MrLarus | [detail](https://opennana.com/awesome-prompt-gallery/contemporary-japanese-art-exhibition-poster-design) |
-| 超写实星穹铁道流萤废弃都市黄昏 |  | @lgwny0120 | [detail](https://opennana.com/awesome-prompt-gallery/honkai-star-rail-firefly-hyper-realistic-cosplay) |
-| 蚂蚁视角九宫格都市名媛写实摄影 |  | @chinagt1 | [detail](https://opennana.com/awesome-prompt-gallery/ant-perspective-3x3-grid-fashion-photography) |
-| 沙漠红裙女性时尚写实摄影 |  | @Monaqbuv | [detail](https://opennana.com/awesome-prompt-gallery/cinematic-desert-fashion-red-dress-woman) |
-| 都市夏日持咖啡杯的东亚女性 |  | @Kunda623270 | [detail](https://opennana.com/awesome-prompt-gallery/east-asian-woman-urban-summer-coffee-style) |
-| 白色手绘线条涂鸦装饰修图 |  | @AI_money_club | [detail](https://opennana.com/awesome-prompt-gallery/white-hand-drawn-doodle-overlay-edit) |
-| 东方文化实验艺术海报创作指南 |  | @MrLarus | [detail](https://opennana.com/awesome-prompt-gallery/oriental-culture-experimental-art-poster-prompt) |
-| 时光切片纵向等宽拼接海报设计 |  | @daaihq | [detail](https://opennana.com/awesome-prompt-gallery/time-slice-vertical-split-poster-design) |
-| 个性化姜饼人3D糖霜艺术 |  | @Goodmanprotocol | [detail](https://opennana.com/awesome-prompt-gallery/personalized-gingerbread-cookie-3d-royal-icing-art) |
-| 茶园向日葵碎花裙东亚女子全身时尚写真 |  | @AIjee_tpe | [detail](https://opennana.com/awesome-prompt-gallery/photorealistic-east-asian-woman-tea-plantation-fashion-portrait) |
-| 东亚女性镜前日常肖像 |  | @listudio | [detail](https://opennana.com/awesome-prompt-gallery/east-asian-woman-mirror-portrait-aesthetic) |
-| 视角俯拍微醺私房女性摄影 |  | @GenRyoma | [detail](https://opennana.com/awesome-prompt-gallery/female-photographer-pov-tipsy-model-boudoir-style) |
-| 电影感勃艮第红裙东亚女性时尚摄影 |  | @johnAGI168 | [detail](https://opennana.com/awesome-prompt-gallery/cinematic-fashion-editorial-east-asian-woman-burgundy-dress) |
-| 电影感东亚女性卧室写实自拍人像 |  | @Kunda623270 | [detail](https://opennana.com/awesome-prompt-gallery/cinematic-photorealistic-east-asian-woman-selfie-portrait) |
-| 写实中近景年轻东亚女性教室午睡 |  | @xiasan532 | [detail](https://opennana.com/awesome-prompt-gallery/realistic-mid-shot-east-asian-female-classroom-nap) |
-| 虚幻5次世代科幻战衣伊芙跪坐背影 |  | @alanblogsooooo | [detail](https://opennana.com/awesome-prompt-gallery/unreal-engine-5-eve-sci-fi-combat-suit-kneeling-back-view) |
-| GTA VI风格实景转电影级游戏艺术 |  | @Goodmanprotocol | [detail](https://opennana.com/awesome-prompt-gallery/gta-vi-style-real-world-to-cinematic-game-art) |
-| 海浪边白色冲浪板少女 |  | @CyberTotal2026 | [detail](https://opennana.com/awesome-prompt-gallery/woman-with-white-surfboard-by-beach-waves) |
-| 灰色商务套装饰演优雅动漫女性 |  | @AIjee_tpe | [detail](https://opennana.com/awesome-prompt-gallery/elegant-anime-woman-gray-business-suit) |
-| 日系夏日海边少女胶片人像 |  | @Adam38363368936 | [detail](https://opennana.com/awesome-prompt-gallery/japanese-summer-seaside-girl-film-portrait) |
-| 室内低光东亚女性生活化自拍人像 |  | @listudio | [detail](https://opennana.com/awesome-prompt-gallery/casual-indoor-selfie-east-asian-woman-night) |
-| 赛博朋克深蓝飞行员夹克百褶裙机能风动漫女装 |  | @AI_money_club | [detail](https://opennana.com/awesome-prompt-gallery/cyberpunk-streetwear-navy-bomber-jacket-anime-fashion) |
-| 电影级深夜写字楼职场精英女性写真 |  | @lgwny0120 | [detail](https://opennana.com/awesome-prompt-gallery/cinematic-late-night-office-female-professional-portrait) |
-| 深蓝色碎花裙女性坐在白色扶手椅上 |  | @CyberTotal2026 | [detail](https://opennana.com/awesome-prompt-gallery/elegant-woman-in-blue-floral-dress-on-white-armchair) |
-| 新波普韩漫风格成年角色插画 |  | @VoxcatAI | [detail](https://opennana.com/awesome-prompt-gallery/neo-pop-manhwa-adult-character-portrait) |
-| 韓系甜美網球少女運動穿搭自然抓拍 |  | @DeepBlueX0 | [detail](https://opennana.com/awesome-prompt-gallery/korean-style-sweet-tennis-girl-tenniscore-fashion-iphone-snapshot) |
-| 云海日落热气球粉色礼服东亚美女 |  | @HuanAIart | [detail](https://opennana.com/awesome-prompt-gallery/ethereal-pink-chiffon-gown-hot-air-balloon-sunset) |
-| 电影质感科技商业讽刺海报生成指令 |  | @MrLarus | [detail](https://opennana.com/awesome-prompt-gallery/cinematic-satire-movie-poster-generator) |
-| 复古胶片冷调怪诞角色肖像 |  | @VoxcatAI | [detail](https://opennana.com/awesome-prompt-gallery/vintage-film-deadpan-cosplay-portrait) |
-| 绿衣短发眼镜女性在翡翠绿沙发上阅读 |  | @ziyouzhixu | [detail](https://opennana.com/awesome-prompt-gallery/young-woman-reading-on-emerald-velvet-sofa) |
-| 奢华质感东亚美女时尚杂志大片 |  | @Monaqbuv | [detail](https://opennana.com/awesome-prompt-gallery/ultra-realistic-luxury-east-asian-beauty-editorial-portrait) |
-| 酒红礼服海岸落日三联排时尚大片 |  | @shaw1one | [detail](https://opennana.com/awesome-prompt-gallery/luxury-burgundy-gown-seaside-triptych-editorial) |
+| 深绿沙发白色长靴成年女性人像 |  | @CyberTotal2026 | [detail](https://opennana.com/awesome-prompt-gallery/adult-woman-green-sofa-white-patent-boots) |
+| 超市购物车视角韩系清甜美女CCD直闪 |  | @spark_chenlin | [detail](https://opennana.com/awesome-prompt-gallery/supermarket-shopping-cart-korean-beauty-ccd-flash) |
+| 纯蓝背景下的韩国女性写实侧影肖像 |  | @VIBEQUIRKLABS | [detail](https://opennana.com/awesome-prompt-gallery/photorealistic-korean-woman-editorial-blue-portrait) |
+| 室内时尚蕾丝私房写真 |  | @GenRyoma | [detail](https://opennana.com/awesome-prompt-gallery/indoor-fashion-lace-boudoir-photography) |
+| 森林酒店躺椅背影回眸写真 |  | @muse_ai_prompt | [detail](https://opennana.com/awesome-prompt-gallery/forest-hotel-lounger-back-view-japanese-woman-portrait) |
+| 赫尔穆特牛顿风格日系御姐办公室摄影 |  | @MissAI_Show | [detail](https://opennana.com/awesome-prompt-gallery/japanese-beauty-hourglass-helmut-newton-office) |
+| 35mm胶片感东亚情侣亲密浪漫肖像 |  | @johnAGI168 | [detail](https://opennana.com/awesome-prompt-gallery/cinematic-35mm-romantic-east-asian-couple-portrait) |
+| 日系清透唯美东亚女性人像摄影 |  | @nima2qisi2 | [detail](https://opennana.com/awesome-prompt-gallery/japanese-style-clear-ethereal-east-asian-woman-portrait) |
+| 复古欧式建筑前写实夜景时尚人像 |  | @lishishen7i | [detail](https://opennana.com/awesome-prompt-gallery/retro-european-night-fashion-portrait) |
+| Vogue时尚大片猩红皮大衣模特 |  | @antrospike | [detail](https://opennana.com/awesome-prompt-gallery/vogue-high-fashion-scarlet-leather-coat) |
+| 东亚年轻女性白色深V连衣裙俯拍自拍 |  | @Kunda623270 | [detail](https://opennana.com/awesome-prompt-gallery/east-asian-woman-white-mini-dress-high-angle-selfie) |
+| 感恩祭秋之女神：枫红与枝影的颂歌 | 感恩节, 枫叶风, 奇幻感, 女神范 | @huahuansfw1 | [detail](https://opennana.com/awesome-prompt-gallery/autumn-goddess-thanksgiving-tree) |
+| 浅棕卷发东亚女性粉色石台人像 |  | @Kunda623270 | [detail](https://opennana.com/awesome-prompt-gallery/east-asian-woman-crop-top-denim-shorts-cinematic-lighting) |
+| 中式古风浴室时尚大片白发眼罩模特 |  | @sandmrk | [detail](https://opennana.com/awesome-prompt-gallery/chinese-bathhouse-fashion-editorial-silver-bob-blindfold) |
+| 胶片感日本街头偶像少女 |  | @johnAGI168 | [detail](https://opennana.com/awesome-prompt-gallery/cinematic-street-photography-east-asian-woman-lavender-hair-trench-coat) |
+| 酒红兔女郎装扮东亚女性时尚肖像 |  | @AIjee_tpe | [detail](https://opennana.com/awesome-prompt-gallery/burgundy-bunny-east-asian-woman-fashion-portrait) |
+| 蚁视魅影都市名媛蚂蚁视角黑丝高跟九宫格 |  | @chinagt1 | [detail](https://opennana.com/awesome-prompt-gallery/ant-phantom-urban-socialite-cinematic-photography) |
+| 唯美东亚女神月下宫殿写真 |  | @sandmrk | [detail](https://opennana.com/awesome-prompt-gallery/east-asian-goddesses-moonlit-palace-fantasy-editorial) |
+| 超写实时尚运动鞋大片蓝白穿搭女子 |  | @Monaqbuv | [detail](https://opennana.com/awesome-prompt-gallery/ultra-realistic-fashion-sneaker-campaign) |
+| 黄昏广场片手比心成熟女性写实人像 |  | @CyberTotal2026 | [detail](https://opennana.com/awesome-prompt-gallery/half-heart-gesture-woman-dusk-square-photography) |
+| 夏日森林复古胶片白金发少女写真 |  | @youci290897 | [detail](https://opennana.com/awesome-prompt-gallery/summer-forest-retro-film-platinum-hair-portrait) |
+| 奢华冬季饮料广告电影级3D产品海报 |  | @Goodmanprotocol | [detail](https://opennana.com/awesome-prompt-gallery/luxury-winter-beverage-cinematic-3d-campaign) |
+| 手绘动漫风双格分层人物插画 |  | @Just_Anika_Here | [detail](https://opennana.com/awesome-prompt-gallery/hand-painted-anime-dual-panel-character-illustration) |
+| 咖啡馆木桌旁的22岁东亚女性纪实肖像 |  | @listudio | [detail](https://opennana.com/awesome-prompt-gallery/candid-cafe-portrait-east-asian-woman) |
+| 红色大胆设计针织连衣裙甜美笑容 |  | @komari_ai | [detail](https://opennana.com/awesome-prompt-gallery/red-bold-design-knit-dress-sweet-smile) |
+| 东亚博物馆策展美学独立艺术海报框架 |  | @MrLarus | [detail](https://opennana.com/awesome-prompt-gallery/east-asian-museum-curation-art-poster-framework) |
+| 白色两件套浴室东亚女性写实摄影 |  | @underwoodxie96 | [detail](https://opennana.com/awesome-prompt-gallery/east-asian-woman-white-two-piece-bathroom-candid) |
+| 男友视角午后沙发慵懒少女写真 |  | @lesbellachlec8 | [detail](https://opennana.com/awesome-prompt-gallery/boyfriend-pov-afternoon-sofa-girl-portrait) |
+| 秩父夜祭八重神子丝缎裙直闪抓拍 |  | @0xkyne | [detail](https://opennana.com/awesome-prompt-gallery/yae-miko-chichibu-night-festival-direct-flash) |
 
 > README only shows the first 50 items. See `data/chatgpt-prompts.json` for the full archive.
