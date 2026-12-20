@@ -2,13 +2,589 @@
   "source": "https://opennana.com/awesome-prompt-gallery?model=ChatGPT",
   "api_base": "https://api.opennana.com/api/prompts",
   "model": "ChatGPT",
-  "fetched_at": "2026-12-19T20:32:21.386Z",
-  "total_reported": 16730,
-  "total_pages": 837,
-  "total_archived": 16730,
+  "fetched_at": "2026-12-20T21:34:02.661Z",
+  "total_reported": 16748,
+  "total_pages": 838,
+  "total_archived": 16748,
   "total_failed": 0,
   "failed": [],
   "items": [
+    {
+      "id": 30996,
+      "slug": "east-asian-female-relaxed-home-selfie-portrait",
+      "title": "东亚女性居家慵懒氛围自拍人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@noahvisualsx",
+      "source_url": "https://x.com/noahvisualsx/status/2132976496637575517",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Using Image 1 as the sole character identity reference, completely preserve the exquisite facial features and bone structure of this East Asian woman in her 20s from Image 1, the natural small moles on her cheek below the right eye and on the bridge of her nose, her cool-toned white jade-like skin, and her gray-blue gaze. Completely exclude Image 1's original blonde hair color, pink sleeveless top, hand gestures, necklace, tattoos, and original background. Adopt a 9:16 vertical aspect ratio, presenting a close-up selfie from the chest up taken with a smartphone's front 26mm wide-angle lens at a high-angle overhead shot (the arm holding the device is out of frame), creating a relaxed, natural, and lazy home snapshot atmosphere. She leans against soft, wrinkled light beige and white bedding, tilting her head slightly upward; her calm gray-blue (a misty blue with low-saturation cool gray tones) smooth long straight hair falls naturally over her shoulders, with a few strands of messy hair gently brushing against her cheeks and collarbone. Her upper eyelids droop lazily, her lips coated with very light nude lipstick are slightly parted by about 2mm, and a faint cool pink blush is blended under her eyes. She wears a cream-white opaque, soft-textured ribbed loungewear set: over a square-neck camisole nightgown with fine lace decoration at the neckline and a faintly visible collarbone, she wears a loose thin knit cardigan in the same tone, with the collar naturally slipping off one shoulder to reveal the shoulder line and collarbone, and a very thin silver clavicle chain around her neck. The sole primary light source is soft, cool-toned window light filtering into the room, adding a clear, transparent, almost overexposed glow to the exposed skin of the face, bridge of the nose, and collarbone, while the bedding behind and the dim corners of the bedroom are softly blurred. Present the texture of a direct output from a low-resolution vintage mobile phone front camera, retaining low-saturation cool-toned dreamy soft focus, subtle digital noise in the shadows, and slight handheld motion blur; skin texture is naturally preserved without excessive retouching, and no text or watermarks appear in the image.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "以图像1为唯一的人物身份参考，完整保留图像1中这位20多岁成年东亚女性精致的五官骨骼结构、右眼下方脸颊与鼻梁上自然的小痣、冷调白玉般的肌肤，以及灰蓝色的眼神。完全排除图像1原有的金色发色、粉色无袖上衣、手部姿势、项链、纹身及原有背景。采用9:16竖版比例，呈现智能手机前置26mm广角、高角度俯拍、胸部以上的特写自拍（持机的手臂在画面外），营造出放松自然、慵懒的居家抓拍氛围。她靠在柔软褶皱的浅米色白色床品旁，微微抬起头，平静的灰蓝色（带有低饱和冷灰调的雾蓝色）顺滑长直发自然垂落在肩前，几缕凌乱的碎发轻轻拂过脸颊与锁骨。上眼睑慵懒地低垂，涂着极淡裸色唇膏的嘴唇微微张开约2mm，眼下晕染着淡淡的冷粉色腮红。她穿着奶油白色不透明、质地柔软的罗纹居家睡衣套装：在领口有细蕾丝装饰、锁骨若隐若现的方领吊带睡裙外，搭着同色调宽松的薄针织居家开衫，衣领自然滑落至一侧肩膀，露出肩线和锁骨，颈间佩戴一条极细的银色锁骨链。唯一的主光源是室内透入的柔和冷调窗光，为露出的面部、鼻梁及锁骨处的肌肤增添略显过曝般清澈通透的光泽，后方的床品与昏暗的卧室角落则被柔和地虚化。呈现低分辨率复古手机前置摄像头直出的质感，保留低饱和冷调的梦幻柔焦、暗部细微的数字噪点与轻微的手持运动模糊，肌肤纹理自然保留，不做过度修饰，画面中不出现文字和水印。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478041988-ef9vap3l-1797478042907-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478041988-ef9vap3l-1797478042907-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/east-asian-female-relaxed-home-selfie-portrait",
+      "reviewed_at": "2026-12-20T02:58:03.232Z",
+      "created_at": "2026-12-17T03:32:53.299Z",
+      "updated_at": "2026-12-20T02:58:03.232Z"
+    },
+    {
+      "id": 30995,
+      "slug": "ultra-photorealistic-luxury-winter-fashion-east-asian-woman",
+      "title": "冬季奢华时尚东亚女性全身人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@Gavin118118",
+      "source_url": "https://x.com/Gavin118118/status/2133038049256788052",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Ultra-photorealistic luxury winter fashion portrait of a beautiful adult East Asian woman with delicate facial features, fair porcelain skin, soft pink makeup, elegant thin metal-frame glasses, sparkling floral crystal earrings, and long, voluminous dark brown wavy hair cascading over one shoulder.\n\nShe has a slender, elegant figure, a naturally defined waist, exceptionally long and slim legs, and balanced, realistic body proportions.\n\nShe is wearing a luxurious ivory-white fluffy faux-fur jacket, a fitted caramel-brown ribbed turtleneck sweater, high-waisted dark chocolate-brown flared trousers, a slim leather belt with a golden buckle, and elegant dark brown high-heeled ankle boots.\n\nStanding gracefully beside a large snow-covered Christmas tree, her legs are gently crossed, her hands naturally overlap in front of her body, and her head is slightly tilted. She looks directly into the camera with a gentle, charming smile, radiating sophisticated feminine elegance and quiet confidence.\n\nThe background features an enchanting snow-covered pine forest, Christmas trees decorated with red ornaments, velvet bows, warm golden fairy lights, beautifully wrapped gift boxes, rustic wooden fences, and vintage lanterns.\n\nSoft golden winter sunlight filters through the forest, creating natural backlighting, delicate rim lighting around her hair and fur jacket, cinematic light and shadow, dreamy bokeh, and a romantic Christmas atmosphere.\n\nFull-body portrait, head-to-toe composition, slightly low camera angle, elongated leg proportions, realistic skin texture, natural facial details, highly detailed fabric and fur textures, cinematic color grading, shallow depth of field, luxury fashion editorial photography, 85mm portrait lens, f/2.8 aperture, HDR, 8K ultra-HD, premium magazine-quality photography, vertical 2:3 composition.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "超写实奢华冬季时尚人像，一位美丽的成年东亚女性，拥有精致的面部特征、洁白如瓷的皮肤、柔和的粉色妆容、优雅的细金属框眼镜、闪亮的花卉水晶耳环，以及一头浓密的深棕色长波浪发垂落在一侧肩膀上。\n\n她拥有苗条、优雅的身材，自然定义的腰线，格外修长纤细的双腿，以及平衡、写实的身体比例。\n\n她穿着一件奢华的象牙白蓬松人造毛皮夹克，一件合身的焦糖棕色螺纹高领毛衣，高腰深巧克力棕色喇叭裤，一条带有金色扣环的细皮带，以及优雅的深棕色高跟踝靴。\n\n优雅地站在一棵巨大的积雪圣诞树旁，双腿轻轻交叠，双手自然地叠放在身体前方，头部微微倾斜。她带着温柔而迷人的微笑直视镜头，散发出成熟的女性优雅和沉静的自信。\n\n背景以迷人的积雪松林为特色，圣诞树装饰着红色饰品、天鹅绒蝴蝶结、温暖的金色仙女灯、包装精美的礼品盒、质朴的木栅栏和复古灯笼。\n\n柔和的金色冬日阳光滤过森林，营造出自然的逆光，在她的头发和毛皮夹克周围产生细腻的轮廓光，电影般的明暗对比，梦幻的虚化效果，以及浪漫的圣诞氛围。\n\n全身人像，从头到脚的构图，略低的相机角度，拉长的腿部比例，真实的皮肤纹理，自然的脸部细节，高度细节化的织物和毛皮纹理，电影级色彩分级，浅景深，奢华时尚社论摄影，85mm人像镜头，f/2.8光圈，HDR，8K超高清，优质杂志级摄影，垂直2:3构图。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478052091-fnlcc963-1797478053097-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478052091-fnlcc963-1797478053097-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/ultra-photorealistic-luxury-winter-fashion-east-asian-woman",
+      "reviewed_at": "2026-12-20T02:58:03.299Z",
+      "created_at": "2026-12-17T03:32:53.295Z",
+      "updated_at": "2026-12-20T02:58:03.299Z"
+    },
+    {
+      "id": 30993,
+      "slug": "hyper-realistic-oriental-woman-yawning-snapshot",
+      "title": "超写实东方女性生活抓拍打哈欠",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@xiasan532",
+      "source_url": "https://x.com/xiasan532/status/2133122734104400112",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Hyper-realistic photography, photorealistic, 3:4 vertical composition, ultra-close-up of an adult Oriental woman's face under indoor natural sunlight, snapshot of a real-life moment, with strong emotional expressiveness.\n\nA beautiful Oriental woman about 28 years old, with a clean and intellectual temperament, possessing natural and mature feminine charm. Exquisite and soft oval face, fair and delicate warm white skin, smooth and natural facial contours, cheeks with moderate fullness, soft and clear jawline, small and slightly pointed chin, straight and elegant bridge of the nose, and exquisite rounded nose tip.\n\nThick black long hair, naturally side-parted, fluffy roots, smooth long hair with a slight natural curve, a large amount of black long hair pouring down naturally from the left side of the frame, some fine stray hairs scattered on the forehead, temples and both sides of the cheeks, a small amount of hair covering one side of the face, with a slight messiness of real life. Sunlight shines on the black long hair, forming bright golden-brown and amber hair highlights, single strands of hair are clearly visible.\n\nWearing a pair of ultra-thin champagne-colored metal round-frame glasses, large-sized circular slightly oval frames, slender metal temples, thin metal bridge connecting structure, transparent independent nose pads, colorless transparent lenses, the frames fit the bridge of the nose naturally, the lenses have slight natural reflections, the metal edges produce subtle highlights under sunlight, and the frames cast real and natural shadows on the cheeks and bridge of the nose.\n\nFacial expressions\n\nThe person's eyes are tightly closed, the upper and lower eyelids fit naturally, the eyelashes are clearly visible, the muscles around the eyes contract slightly, the eyebrows are clearly drawn toward the center and slightly pressed down, the brow is furrowed, two to three clear and natural longitudinal dynamic wrinkles appear in the center of the brow, and slight muscle folds are generated below the forehead.\n\nThe mouth is naturally open, forming a longitudinal oval mouth shape, the jaw moves down naturally and relaxedly, the upper lip is slightly raised, vaguely revealing a small amount of neat upper teeth and the interior of the mouth, the lips are naturally separated, the lower lip is round and full, rose bean paste red lip makeup, with delicate and moist lip gloss. The expression is as if captured accidentally by the camera while yawning, real, vivid, without any traces of posing, with natural facial muscle changes.\n\nPerson's pose\n\nThe person's upper body leans forward, close to the back of a light brown solid wood chair, the head is slightly tilted to the left of the frame, the face is slightly turned to the right of the frame, the chin is near the back of the hand, one fair and slender hand is naturally placed on the crossbar of the wooden chair back, the fingers are naturally curved to hold the edge of the chair back, the knuckles and the bone contours of the back of the hand are natural, with light-colored short nails.\n\nWearing a simple black off-the-shoulder top, only part of the fair shoulder, neck, and collarbone are visible on the right side of the frame, the rest of the body is outside the frame.\n\nLight, shadow, and environment\n\nIndoor near a window, warm and strong afternoon natural sunlight shines in obliquely from the front left of the frame, directly illuminating the person's forehead, cheeks, bridge of the nose, lips, back of the hand, and black long hair.\n\nThe hair on the left forms a large area of bright golden rim light, and the black hair strands present rich levels of light and shadow. The bridge of the nose, metal glasses, and hair strands form clear and natural shadows on the face, there is a clear contrast between the bright and dark parts of the face, local highlights are slightly overexposed, having the feeling of direct real sunlight.\n\nThe background is a very dark indoor environment, close to pure black, background details are hidden in shadows, highlighting the bright face of the person. A honey-brown solid wood chair back crossbar with clear natural wood grain appears at the bottom of the frame, extending obliquely from the lower middle to the lower right corner.\n\nPhotography composition\n\n3:4 vertical, extremely close-up facial shot, the face occupies the main subject of the frame, the top of the head is naturally cropped, the person's face is located in the center-right of the frame, thick black long hair occupies the left side of the frame, the hand and the wooden chair back are at the bottom of the frame, asymmetrical composition, slight tilt capture perspective.\n\nReal mobile phone photography texture, close-up shot, natural perspective relationship, focus is concentrated on the glasses, center of the brow, closed eyes and lips, real skin texture, fine pores, natural lip lines, delicate hair strands, warm skin tone, high-contrast natural light, slight digital grain, real breath of life, no deliberate posing, no excessive beautification, no commercial studio texture.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "超写实摄影，照片级真实感，3:4竖幅构图，室内自然阳光下的成年东方女性面部超近距离特写，真实生活瞬间抓拍，具有强烈的情绪表现力。\n\n一位约28岁的漂亮东方女性，气质清秀知性，具有自然成熟的女性魅力。精致柔和的鹅蛋脸，白皙细腻的暖白色肌肤，面部轮廓流畅自然，脸颊具有适度的饱满感，下颌线柔和清晰，下巴小巧略尖，鼻梁挺直秀气，鼻尖精致圆润。\n\n黑色浓密长发，自然偏分，发根蓬松，长发柔顺且带有轻微自然弧度，大量黑色长发从画面左侧自然倾泻而下，部分细碎发丝散落在额头、太阳穴和脸颊两侧，少量发丝遮挡一侧脸部，具有真实生活中的轻微凌乱感。阳光照射在黑色长发上，形成明亮的金棕色和琥珀色发丝高光，单根发丝清晰可见。\n\n佩戴一副超细香槟色金属圆框眼镜，大尺寸圆形略椭圆镜框，纤细金属镜腿，细金属鼻梁连接结构，透明独立鼻托，无色透明镜片，镜框自然贴合鼻梁，镜片具有轻微自然反光，金属边缘在阳光下产生细微高光，镜框在脸颊和鼻梁上投下真实自然的阴影。\n\n面部表情\n\n人物双眼紧紧闭合，上下眼睑自然贴合，睫毛清晰可见，眼周肌肉产生轻微收缩，双眉明显向眉心靠拢并略微下压，眉头紧蹙，眉心中央出现两到三道清晰自然的纵向动态皱纹，额头下方产生轻微肌肉褶皱。\n\n嘴巴自然张开，形成纵向椭圆形口型，下颌自然放松下移，上唇略微抬起，隐约露出少量整齐的上排牙齿和口腔内部，嘴唇自然分离，下唇圆润饱满，玫瑰豆沙红色唇妆，带有细腻水润的唇部光泽。表情仿佛在打哈欠时被镜头偶然捕捉，真实、生动、毫无摆拍痕迹，具有自然的面部肌肉变化。\n\n人物姿势\n\n人物上半身向前倾斜，靠近一把浅棕色实木椅子的椅背，头部微微向画面左侧倾斜，脸部略微朝向画面右侧，下巴靠近手背，一只白皙纤细的手自然搭在木质椅背横梁上，手指自然弯曲握住椅背边缘，指节和手背骨骼轮廓自然，浅色短指甲。\n\n身穿简约黑色露肩上衣，画面右侧仅露出部分白皙的肩膀、颈部和锁骨，身体其他部分处于画面之外。\n\n光影与环境\n\n室内靠近窗户的位置，温暖而强烈的午后自然阳光从画面左前方斜射进入，直接照射在人物额头、脸颊、鼻梁、嘴唇、手背和黑色长发上。\n\n左侧头发形成大面积明亮的金色轮廓光，黑色发丝呈现丰富的明暗层次。鼻梁、金属眼镜和发丝在面部形成清晰自然的投影，脸部亮部与暗部反差明显，局部高光轻微过曝，具有真实阳光直射的感觉。\n\n背景为极暗的室内环境，接近纯黑色，背景细节隐藏在阴影中，突出明亮的人物面部。画面下方出现带有清晰天然木纹的蜂蜜棕色实木椅背横梁，从画面中下方斜向右下角延伸。\n\n摄影构图\n\n3:4竖幅，极近距离面部特写，人脸占据画面主体，头顶部分自然裁切，人物面部位于画面中央偏右，浓密黑色长发占据画面左侧，手部和木质椅背位于画面下方，非对称构图，轻微倾斜的抓拍视角。\n\n真实手机摄影质感，近距离拍摄，自然透视关系，焦点集中在眼镜、眉心、闭合的双眼和嘴唇，真实皮肤纹理，细微毛孔，自然唇纹，细腻发丝，温暖肤色，高反差自然光，轻微数码颗粒，真实的生活气息，无刻意摆拍，无过度美颜，无商业摄影棚质感。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478251992-uvczqvco-1797478252573-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478251992-uvczqvco-1797478252573-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/hyper-realistic-oriental-woman-yawning-snapshot",
+      "reviewed_at": "2026-12-20T02:58:03.531Z",
+      "created_at": "2026-12-17T03:32:53.254Z",
+      "updated_at": "2026-12-20T02:58:03.531Z"
+    },
+    {
+      "id": 30992,
+      "slug": "magazine-style-high-ponytail-girl-cafe-portrait",
+      "title": "杂志写真风高马尾少女咖啡馆写真",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@noahvisualsx",
+      "source_url": "https://x.com/noahvisualsx/status/2133098551219834998",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Magazine photography style, a young woman with her hair tied in a high ponytail, wearing red sunglasses on top of her head, wearing a white tube top with Hello Kitty print (full contour), paired with cool-toned fair skin and red bottoms, sitting on a chair in a cafe. She holds an iced drink with both hands, slightly tilting her head to look at the camera, the fresh and lively look is full of youthful vitality. High-angle view, 9:16 vertical aspect ratio.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "杂志写真风格，一位年轻女性将头发扎成高马尾，头顶戴着红色墨镜，身穿带有Hello Kitty印花的白色抹胸上衣（轮廓饱满），搭配冷调白皙肌肤和红色下装，坐在咖啡馆的椅子上。她双手捧着一杯冰饮，微微歪头看向镜头，清新活泼的造型充满青春活力。俯拍视角，9:16竖版比例。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478361357-k4e6wnff-1797478362035-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478361357-k4e6wnff-1797478362035-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/magazine-style-high-ponytail-girl-cafe-portrait",
+      "reviewed_at": "2026-12-20T02:58:03.187Z",
+      "created_at": "2026-12-17T03:32:53.125Z",
+      "updated_at": "2026-12-20T02:58:03.187Z"
+    },
+    {
+      "id": 30990,
+      "slug": "korean-soft-focus-dancing-girl-portrait",
+      "title": "韩系柔焦滤镜舞蹈姿势少女写真",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@noahvisualsx",
+      "source_url": "https://x.com/noahvisualsx/status/2132658652221763881",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Use the uploaded photo as the sole reference for facial features and identity, completely maintaining the character's face shape, eyes, eyebrows, nose, lips, facial proportions, and unique features unchanged. Even if hands touch the cheeks or there is a wide-angle perspective effect, it is absolutely forbidden to slim the face, or perform excessive skin beautification or character reshaping; only the pose, styling, background, and shooting texture specified below can be changed.\n\nAdopt a low-resolution Korean-style soft-focus filter style, presenting fair cool-toned skin and a slender, cute, tall-slim girl. She is wearing a short crop top that exposes the navel, with a cute cat whisker filter overlaid on her face. Using a natural selfie composition that looks like a snapshot, the girl slightly twists her waist, raising both hands above her head to wrap around her hair, striking a dance pose. The entire scene is permeated with a soft sense of blur and warm-toned filter effects, creating a youthful, lively, and cute girl atmosphere.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "以上传的照片作为唯一的五官及身份参考，完全保持人物的脸型、眼睛、眉毛、鼻子、嘴唇、五官比例及独特特征不变。即使手部触碰脸颊或存在广角透视效果，也绝对禁止将脸部修得更瘦，或进行过度的皮肤美化、角色重塑，只能更改下方指定的姿势、造型、背景及拍摄质感。\n\n采用低分辨率的韩式柔焦滤镜风格，呈现白皙冷调皮肤、纤细可爱的瘦高少女。她穿着露出肚脐的短款抹胸上衣，脸上叠加着可爱的猫须滤镜。采用看似随手拍下的自然自拍构图，少女微微扭动腰身，双手举过头顶环抱住头发，摆出舞蹈姿势。整个画面弥漫着柔和的模糊感与暖调滤镜效果，营造出青春活泼、可爱的少女氛围。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478038752-dj9prsi3-1797478039460-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478038752-dj9prsi3-1797478039460-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/korean-soft-focus-dancing-girl-portrait",
+      "reviewed_at": "2026-12-20T02:58:03.544Z",
+      "created_at": "2026-12-17T03:32:53.099Z",
+      "updated_at": "2026-12-20T02:58:03.544Z"
+    },
+    {
+      "id": 30989,
+      "slug": "furina-pool-reflection-goldfish-illustration",
+      "title": "芙宁娜水池倒影金鱼现代日系插画",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@0xkyne",
+      "source_url": "https://x.com/0xkyne/status/2132664358329303224",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "2:3 vertical version, high-completion modern Japanese 2D creative illustration, a small encounter between Furina and her reflection in the water.\n\nClose-up diagonal shot from the upper side of the pool edge, Furina lightly rests both hands on the stone bank, leaning over to gaze at the water surface. The character occupies about two-thirds of the upper right space of the frame, with a larger head and her face near the center of the frame, her hat ornament and fluffy long hair extending naturally towards the edges of the frame. A narrow milky-white stone bank cuts diagonally across the frame from the middle left to the bottom right, with clear and bright blue pool water below.\n\nDraw Furina as a beautiful adult woman in her twenties, with a delicate small face, silvery-white to blue gradient fluffy curly hair, agile blue heterochromatic eyes, signature dark blue top hat, golden crown ornament, and teardrop-shaped gemstone. Wearing a milky-white puff-sleeve shirt and a dark blue slim-fit lace-up pinafore dress, with a blue ribbon bow adorned on her chest. She lowers her head slightly, her cheeks flushed, eyes smiling, and a bit of unexpected sweet smile escaping from the corners of her mouth.\n\nThe calm horizontal water surface accurately reflects her leaning image, the face in the reflection faces upward, hair extends towards the bottom of the frame, and the features, expression, hair accessories, and collar follow the mirror reflection relationship of the same character. A small orange-and-white goldfish swims in from the left, its mouth just touching the tip of the reflection's nose, rippling out several circles of fine concentric ripples, gently crushing the mirror image near the tip of the nose.\n\nAdopting a painting style that blends modern editorial illustration with optical refraction. Shape characters with full and neat color blocks, fine and light outlines, soft skin gradients, and faceted light and shadow. Silvery-white hair strands overlap with light and shadow of icy blue, light purple, and pearl white, while deep cobalt blue clothing forms distinct color layers. Bright sunlight passes through the water surface, casting flowing light blue reflections on the hair, cheeks, clothing, and stone bank.\n\nThe pool water is like transparent blue glass, the reflection is covered with a light semi-transparent blue-purple layer, and the water surface is scattered with thin, smooth silvery-white light patterns, crystal iridescent refraction, and a small amount of light pink flower petals. The circular ripples around the goldfish have an exquisite liquid refraction effect. The colors of the entire frame are cool and bright, the light and shadow are light and agile, the character's face is delicate and soft, and the entity and mirror image form a compact and poetic visual composition.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "2:3竖版，高完成度现代日系2D创意插画，芙宁娜与水中倒影之间的一场小小的奇遇。\n\n从池沿侧上方近距离斜拍，芙宁娜双手轻扶石岸，俯身凝望水面。人物占据画面右上方约三分之二的空间，头部较大，脸庞靠近画面中心，帽饰与蓬松的长发向画幅边缘自然延展。窄窄的乳白色石岸自左侧中部向右下方斜贯画面，下方是一片清澈明亮的蓝色池水。\n\n将芙宁娜画成二十多岁的漂亮成年女性，精致小脸，银白渐蓝的蓬松卷发，灵动的蓝色异色瞳，标志性的深蓝礼帽、金色冠饰与水滴形宝石。身穿乳白色泡袖衬衫与深蓝色修身系带背心裙，胸前缀蓝色缎带蝴蝶结。她微微低头，脸颊泛红，眼眸含笑，嘴角流露出一点意外的甜美笑意。\n\n平静的水平水面准确映出她俯身的镜像，倒影中的脸朝上，头发向画面底部延伸，五官、神情、发饰与衣领遵循同一人物的镜面反射关系。一条小巧的橘白色金鱼从左侧游来，鱼嘴恰好触及倒影的鼻尖，荡开几圈细密的同心涟漪，将鼻尖附近的镜像轻轻揉碎。\n\n采用现代编辑插画与光学折射相融合的画法。以饱满利落的色块、精细轻盈的轮廓线、柔润的肌肤渐变和富有切面感的明暗塑造人物。银白发丝交叠冰蓝、淡紫与珍珠白的光影，深钴蓝衣饰形成鲜明的色彩层次。明亮的日光穿过水面，在发丝、脸颊、衣物和石岸上投下流动的淡蓝色反光。\n\n池水如通透的蓝色玻璃，倒影覆盖轻盈的半透明蓝紫色层，水面散布纤细流畅的银白光纹、晶莹的虹彩折光与少量浅粉花瓣。金鱼周围的环状涟漪具有精致的液态折射效果。整个画面色彩清冽鲜亮，光影轻盈灵动，人物面部精致柔美，实体与镜像形成紧凑而富有诗意的视觉构成。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478025221-fn41k59m-1797478026228-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478025221-fn41k59m-1797478026228-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/furina-pool-reflection-goldfish-illustration",
+      "reviewed_at": "2026-12-20T02:58:03.735Z",
+      "created_at": "2026-12-17T03:32:53.090Z",
+      "updated_at": "2026-12-20T02:58:03.735Z"
+    },
+    {
+      "id": 30988,
+      "slug": "lost-and-found-japanese-fantasy-literary-book-covers",
+      "title": "失物奇谈日式幻想文学书籍封面设计",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@MrLarus",
+      "source_url": "https://x.com/MrLarus/status/2132842930738241772",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Create a set of Japanese fantasy literary art covers titled \"LOST & FOUND\", consisting of four independent works, uniformly adopting a 9:16 vertical aspect ratio.\n\n[Content of the Four Works]\n\nTHE WAY BACK HOME | 鑰匙歸途\nA giant golden-yellow key is interspersed within the folded urban architectural space. Through the circular hole of the key, a warm living room, striped sofa, and table lamp can be seen. Surrounding it are depictions of people rummaging through pockets, apartment stairs, convenience stores, entrance halls, and open doors, creating a geometric resonance between the key's bitting and the architectural structure.\nBottom copy: 每一扇門，都有一個故事 (Every door has a story)\n\nA PHOTOGRAPH IN SEARCH | 相片尋人\nA hand wearing a blue-and-white striped sleeve holds an old photograph. In the photo, two young people sit on a spring park bench; outside the photo is an autumn city park and an elderly person waiting alone. Let branches and leaves cross the photo frame, with the positions of the two benches echoing each other, connecting the past and the present.\nBottom copy: 有人拾起了別人的昨天 (Someone picked up someone else's yesterday)\n\nUMBRELLA ON THE MOVE | 雨傘遠遊\nA giant colorful umbrella holds up a wondrous city. The umbrella surface naturally merges with architectural eaves and tram windows, with a slender curved handle penetrating the space. Depict passengers reading with their heads down, people walking with umbrellas, a lost and found window, colorful buildings, and reflections on wet streets.\nBottom copy: 一把傘的城市漫遊 (A city roam of an umbrella)\n\nA LETTER GONE ASTRAY | 信件迷途\nA continuously unfolding warm white letter paper transforms into a desk, a post office counter, city streets, and indoor windowsills through creases in different directions. Depict a person writing at a desk, a postman on a bicycle, and a person waiting by the window, making the letter paper itself a spatial structure connecting different scenes.\nBottom copy: 未送達的話，還在路上 (Undelivered words are still on the way)\n\n[Overall Aesthetics]\nAdopt the bookbinding aesthetics of mature Japanese independent publications and fantasy literature, combining experimental typography, high-brightness flat heavy color, multi-perspective folded space, and decorative hand-drawn illustrations. Focus on reflecting four sets of visual relationships: sparse exterior vs. complex interior, rational text vs. emotional illustration, geometric space vs. organic patterns, and extraordinary space vs. daily life. Overall free but not chaotic, vivid but not gaudy, strange yet intimate, with rich life interest and literary imagination.\n\n[Composition and Space]\nUse clean and bright warm white paper, constructing a special-shaped narrative space in the center whose outline is naturally determined by the story content. Through multi-perspective splicing, non-continuous perspective, spatial folding, scale misalignment, front-and-back occlusion, and partial boundary-breaking, organize characters, buildings, furniture, and daily objects into a complete and coherent fantasy world. Let the form and function of core objects directly participate in the composition rather than simply being enlarged and overlaid on the illustration. Each work has an independent spatial mechanism, viewing perspective, visual focus, and narrative relationship.\n\n[Painting Style and Texture]\nAdopt a visual language combining Japanese editorial illustration, opaque gouache heavy color, free hand-drawn line drawing, and colored manual printing. Color blocks are full and bright, retaining a natural sense of pigment coverage, edges with slight manual variations, and delicate ink texture. Character modeling is concise, features are summarized with a few lines, faces retain the paper white, movements are natural and relaxed, possessing a real sense of daily life. Clothing stripes, furniture patterns, architectural grids, plant leaf veins, and life objects have rich decorative patterns that change naturally with object structure, perspective direction, and material. Maintain a high density of life information but do not pursue excessive detail. Let complete large color surfaces, paper white areas, and rich details appear alternately, forming a natural rhythm of density.\n\n[Color System]\nAdopt high-brightness, high-saturation colors such as lemon yellow, rose red, orange red, emerald green, sky blue, and indigo, combined with bold non-realistic flat coloring. Different colors are attached to specific objects and spatial structures, establishing rich layers through multi-color juxtaposition, geometric sections, and organic patterns. The four pieces respectively highlight golden warm orange, spring-autumn cold-warm contrast, bright yellow-rose red-light blue, and paper white with vivid heavy colors, maintaining a unified pigment texture and color concentration.\n\n[Text and Layout]\nDivide the four-character main title of each work into four large black Chinese characters, arranged in the order of top-left, top-right, bottom-left, and bottom-right, forming an open text enclosure. Use large font sizes, relatively thin and even strokes, wide counters, stretched glyphs, and modern East Asian geometric fonts with a slight manual feel. Huge characters do not mean bold; maintain a light and sparse visual temperament.\nTop center unified layout: LOST & FOUND, 失物奇談.\nLeft side vertical layout of respective English titles, right side vertical layout of corresponding English auxiliary copy:\n鑰匙歸途: BEHIND EVERY DOOR\n相片尋人: SOMEWHERE IN YESTERDAY\n雨傘遠遊: A CITY OF LITTLE STORIES\n信件迷途: WORDS STILL ON THE WAY\nBottom center layout of respective corresponding Chinese literary copy. All text is accurate, clear, and complete.\n\n[Series Consistency and Quality Requirements]\nThe four works should appear as if from the same artist, the same set of pigments, the same kind of paper, and the same publishing design system. Unify font characteristics, painting language, hand-drawn texture, information density, and literary temperament, but do not repeat specific compositions. Avoid heavy calligraphy, children's picture book-style cartoons, commercial anime characters, common flat vector illustrations, 3D rendering, mechanical multi-grid layouts, regular rectangular collages, mechanical stacking of giant objects, excessive detailing, random fine patterns, coarse noise, artificial aging, meaningless text, numbering, watermarks, and book mockups. Finally, present four complete art covers with independent design value, mature Japanese literary bookbinding aesthetics, rich life details, and daily fantasy narratives. Generate four independent 9:16 vertical images in the aforementioned order, outputting each separately, complete front-facing flat design, no collages, no merging, no four-grid displays.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "创作一组名为「失物奇談 LOST & FOUND」的日式幻想文学艺术封面，共四张独立作品，统一采用9:16竖版画幅。\n\n【四张作品内容】\n\n鑰匙歸途｜THE WAY BACK HOME\n\n一把巨大的金黄色钥匙穿插于折叠的城市建筑空间，透过钥匙圆孔可以看见温暖的客厅、条纹沙发与台灯。周围描绘正在翻找口袋的人、公寓楼梯、便利店、玄关及敞开的房门，让钥匙齿形与建筑结构形成几何呼应。\n\n底部文案：每一扇門，都有一個故事\n\n相片尋人｜A PHOTOGRAPH IN SEARCH\n\n一只穿着蓝白条纹衣袖的手拿着一张旧照片，照片中两位年轻人坐在春日公园的长椅上，照片外则是秋日城市公园与独自等待的老人。让枝叶越过相框，两条长椅的位置彼此呼应，连接过去与现在。\n\n底部文案：有人拾起了別人的昨天\n\n雨傘遠遊｜UMBRELLA ON THE MOVE\n\n一把巨大的彩色雨伞撑起一座奇妙的城市，伞面与建筑屋檐、电车车窗自然融合，修长的弯钩伞柄贯穿空间。描绘低头阅读的乘客、撑伞行走的人、失物招领窗口、彩色建筑与湿润街道上的倒影。\n\n底部文案：一把傘的城市漫遊\n\n信件迷途｜A LETTER GONE ASTRAY\n\n一张不断展开的暖白色信纸，通过不同方向的折痕转化为书桌、邮局柜台、城市街道与室内窗台。描绘伏案写信的人、骑自行车的邮递员及窗边等待的人，让信纸本身成为连接不同场景的空间结构。\n\n底部文案：未送達的話，還在路上\n\n【整体美学】\n\n采用成熟的日式独立出版物与幻想文学书籍装帧美学，将实验性文字排版、高明度平面重彩、多视角折叠空间与装饰性手绘插画相结合。\n\n重点体现四组视觉关系：外围疏朗与内部繁复、理性文字与感性插画、几何空间与有机纹样、奇异空间与日常生活。\n\n整体自由但不混乱、鲜艳但不俗艳、奇异却亲切，具有丰富的生活趣味与文学想象力。\n\n【构图与空间】\n\n使用干净明亮的暖白色纸面，中央构建由故事内容自然决定轮廓的异形叙事空间。\n\n通过多视角拼接、非连续透视、空间折叠、尺度错位、前后遮挡与局部破界，将人物、建筑、家具及日常物件组织成一个完整而连贯的幻想世界。\n\n让核心物件的形态与功能直接参与构图，而不是简单放大后覆盖在插画上。每张作品具有独立的空间机制、观看视角、视觉重心与叙事关系。\n\n【绘画风格与质感】\n\n采用日式编辑插画、不透明水粉重彩、自由手绘线描和彩色手工印刷相结合的视觉语言。\n\n色块饱满明亮，保留自然的颜料覆盖感、略带手工变化的边缘及细腻油墨质感。\n\n人物造型简练，五官以少量线条概括，面部保留纸白，动作自然松弛，具有真实的日常生活感。\n\n服装条纹、家具图案、建筑窗格、植物叶纹及生活物件具有丰富的装饰性纹样，纹样随物体结构、透视方向及材质自然变化。\n\n保持较高的生活信息密度，但不追求过度精描。让完整大色面、纸白区域与丰富细节交替出现，形成自然的疏密节奏。\n\n【色彩体系】\n\n采用柠檬黄、玫红、橘红、翠绿、天蓝、靛蓝等高明度、高饱和色彩，结合大胆的非写实平面设色。\n\n不同颜色依附于具体物体与空间结构，通过多色并置、几何切面及有机纹样建立丰富层次。\n\n四张分别突出金黄暖橙、春秋冷暖对比、明黄玫红浅蓝、纸白与鲜艳重彩，保持统一的颜料质地与色彩浓度。\n\n【文字与版式】\n\n将每张作品的四字主标题拆分为四个大型黑色汉字，按照左上、右上、左下、右下的顺序排列，形成开放式文字围合。\n\n采用巨大字面、相对纤细且均匀的笔画、宽阔字腔、舒展字形及略带手工感的现代东亚几何字体。巨字不等于粗体，保持轻盈、疏朗的视觉气质。\n\n顶部中央统一排版：\n\nLOST & FOUND\n\n失物奇談\n\n左侧纵向排版各自的英文标题，右侧纵向排版对应的英文辅助文案：\n\n鑰匙歸途：BEHIND EVERY DOOR\n\n相片尋人：SOMEWHERE IN YESTERDAY\n\n雨傘遠遊：A CITY OF LITTLE STORIES\n\n信件迷途：WORDS STILL ON THE WAY\n\n底部中央排版各自对应的中文文学文案。所有文字准确、清晰、完整。\n\n【系列一致性与质量要求】\n\n四张作品如同出自同一位艺术家、同一套颜料、同一种纸张及同一套出版设计体系。统一字形特征、绘画语言、手绘质感、信息密度与文学气质，但不重复具体构图。\n\n避免粗重书法、儿童绘本式卡通、商业动漫人物、普通扁平矢量插画、3D渲染、机械式多宫格、规则矩形拼贴、巨型物件机械叠加、过度精描、随机碎纹、粗糙噪点、人工做旧、无意义文字、编号、水印及书籍样机。\n\n最终呈现四张具有独立设计价值、成熟日式文学装帧美学、丰富生活细节与日常幻想叙事的完整艺术封面。\n\n按照上述顺序依次生成四张独立的9:16竖版图片，每张单独输出，完整正面平面设计，不要拼图，不要合并，不要四宫格展示。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478044669-4tqe9z0s-1797478045576-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478044669-4tqe9z0s-1797478045576-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/lost-and-found-japanese-fantasy-literary-book-covers",
+      "reviewed_at": "2026-12-20T02:58:03.236Z",
+      "created_at": "2026-12-17T03:32:53.085Z",
+      "updated_at": "2026-12-20T02:58:03.236Z"
+    },
+    {
+      "id": 30987,
+      "slug": "ultra-realistic-chinese-college-girl-dorm-selfie-portrait",
+      "title": "超写实中国大学生宿舍女生自拍人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@xiasan532",
+      "source_url": "https://x.com/xiasan532/status/2133068730028683461",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Hyper-realistic live-action photography, photo-level realism, 9:16 vertical composition, real mobile phone front camera close-up selfie, daily life snapshot inside a Chinese university girl's dormitory, fresh and natural Korean-style girl-next-door style, gentle and sweet, clean and transparent, real life atmosphere.\n\nFacial Features\n\nAn adult East Asian female around 22 years old, with delicate and refined features, possessing a natural and friendly Oriental aesthetic beauty, a small and soft oval face, cheeks with a slight natural roundness, a smooth and soft jawline, a small and natural chin, and coordinated facial proportions.\n\nNatural black-gray flat eyebrows, eyebrows with clear and realistic hair flow, deep brown clear almond eyes, natural shallow double eyelids, outer corners of the eyes slightly upturned, delicate and natural aegyosal, thin and realistic eyelashes, eyes with soft natural light reflection, a gentle and clear gaze.\n\nThe bridge of the nose is naturally straight, the tip of the nose is small and rounded, the wings of the nose are exquisite, pale pink naturally hydrated lips, the corners of the mouth are slightly turned up, the lips are slightly parted, revealing a reserved and sweet shallow smile, the expression is relaxed, slightly shy, with a gentle and friendly neighborly feeling.\n\nFair and delicate natural skin with a slight warm pink undertone, cheeks showing a faint natural blush, transparent pseudo-no-makeup look, very light light brown eyeshadow, soft pink lip makeup, retaining real skin pores, fine textures, and natural luster, with soft highlights on the tip of the nose and cheeks.\n\nHairstyle Design\n\nNatural black medium-short hair, showing a faint dark brown luster under natural light, Korean-style natural fluffy layered bob, hair length between the chin and neck, a natural side parting near the middle.\n\nThe hair roots at the top of the head are fluffy with a light airy feeling, the hair is soft and smooth, with sufficient volume, the hair on both sides naturally wraps the face, the ends of the hair are slightly curled inward accompanied by a small amount of natural outward flips, the hair ends are uneven with a realistic sense of layering.\n\nSparse and fine air bangs in front of the forehead, a few strands of light black hair naturally falling on the forehead, between the eyebrows, at the corners of the eyes, and beside the cheeks, part of the hair on the left side of the frame is gently tucked behind the ear, faintly revealing the ear, the hair on the right side of the frame is fluffier and thicker.\n\nThe hair is slightly messy, with a natural and casual sense of life, clear independent hair strands, real and soft hair luster.\n\nBody and Posture\n\nThe body is slender and well-proportioned, the skeleton is small, the neck is long and slender, the shoulder line is soft and smooth, the collarbones are naturally clear, the shoulders and neck are stretched, the upper body is naturally full, the waist is slender, with coordinated and realistic female body curves, the overall posture is light and soft, conforming to real adult female body proportions.\n\nClothing Details\n\nWearing a pure white slim-fit long-sleeved knitted top, an asymmetrical slanted off-the-shoulder boat neck design, a wide soft fold-over neckline, the neckline naturally tilts from the bottom left of the frame to the top right.\n\nThe shoulder on the left side of the frame is completely exposed, and the shoulder tip on the right side of the frame is partially covered by the fabric, showing natural shoulder, neck, and collarbone lines, the wide fold-over neckline forms two to three layers of soft and natural fabric stacking.\n\nWhite fine vertical ribbed elastic knit fabric, soft and delicate, matte texture, opaque, the clothing naturally fits the body contours, the fabric has real elastic tension, fine textures, and natural shadows.\n\nThe waist is significantly constricted, forming multiple soft horizontal stacked folds at the waist and abdomen, there are natural small folds at the arms and cuffs, the lower body is paired with black casual pants, and only a small amount of the black waistband is exposed at the bottom of the frame.\n\nNo necklace, no earrings, no redundant jewelry.\n\nCharacter Actions and Expressions\n\nThe character faces the phone lens at a close range, the body is basically facing the lens and slightly turned to the side, and the upper body naturally leans forward towards the lens.\n\nThe head is slightly tilted about 15 degrees to the right side of the frame, the chin is slightly tucked in, the face is slightly turned, both eyes look directly at the lens gently, the corners of the mouth are slightly turned up, showing a natural and reserved sweet smile.\n\nShoulders are relaxed, forming a natural high-and-low shoulder relationship, the arm on the right side of the frame extends forward towards the lens and extends out of the frame, simulating a one-handed mobile phone selfie, the other arm naturally hangs beside the body, with the palm located out of the frame.\n\nThe posture is natural and casual, with a real smartphone selfie perspective relationship, relaxed, friendly, and gentle, without a deliberate posed feeling.\n\nEnvironmental Background\n\nA real Chinese university girl's dormitory, inside an ordinary modern student apartment, white walls, light gray-white metal frame loft beds arranged on the left and right sides, the upper bunk has white metal railings, white and light blue sheets and bedding.\n\nBelow the beds are light wood-colored desks, open bookshelves, storage cabinets, and wooden chairs, books and folders are placed on the bookshelves, a small amount of daily life necessities, cups, and electronic devices are scattered on the desktop, a creamy white wall-mounted air conditioner is installed above the background wall, and light beige-gray tile floors.\n\nThe dormitory environment is neat and simple, with real signs of living, the left and right bed frames form a natural spatial depth and perspective relationship, the background is slightly blurred but still clearly discernible.\n\nPhotography and Light/Shadow\n\n9:16 vertical composition, real smartphone front camera selfie, 24mm to 28mm equivalent wide-angle lens, shot at an arm's length, the lens is near eye level and slightly looking down.\n\nThe character occupies the vast majority of the frame space, the top of the head is close to the upper edge of the frame, completely presenting the head, neck, upper body, waist, and a small amount of the crotch, the face is located in the upper middle of the frame.\n\nSoft diffused natural light from the window in front of the lens, evenly illuminating the character's face and body, the bridge of the nose, tip of the nose, cheeks, and collarbones have delicate and natural highlights, soft and real shadows are formed under the hair, chin, and clothing folds.\n\nNatural warm white tone, low saturation, low contrast, clean and bright, accurate exposure, white clothes retain complete fabric details, real skin color, slight smartphone computational photography effect, real optical perspective, clear and delicate hair strands, real knitted fabric texture, high-definition realistic photography, life-like snapshot quality.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "超写实真人摄影，照片级真实感，9:16竖幅构图，真实手机前置摄像头近距离自拍，中国大学女生宿舍内的日常生活随拍，清新自然的韩系邻家女孩风格，温柔甜美，干净通透，真实生活气息。\n\n人物面部\n\n一位22岁左右的成年东亚女性，五官清秀精致，具有自然亲切的东方美感，小巧柔和的鹅蛋脸，脸颊略带自然圆润感，流畅柔和的下颌线，小巧自然的下巴，面部比例协调。\n\n自然黑灰色平眉，眉毛具有清晰真实的毛流感，深棕色清澈杏仁眼，自然浅双眼皮，眼尾轻微上扬，细腻自然的卧蚕，纤细真实的睫毛，眼睛带有柔和的自然光反射，眼神温柔清澈。\n\n鼻梁自然挺直，鼻头小巧圆润，鼻翼精致，淡粉色自然水润嘴唇，嘴角轻轻上扬，嘴唇微微分开，露出含蓄而甜美的浅笑，神态轻松，略带羞涩，具有温柔亲切的邻家感。\n\n白皙细腻的自然肌肤，略带暖粉色底调，脸颊呈现淡淡的自然红润感，清透伪素颜妆容，极淡的浅棕色眼影，柔和的粉色唇妆，保留真实皮肤毛孔、细微纹理和自然光泽，鼻尖与脸颊具有柔和高光。\n\n发型设计\n\n自然黑色中短发，在自然光下呈现微弱的深棕色光泽，韩系自然蓬松层次感波波头，头发长度位于下巴至颈部之间，接近中分的自然偏分发缝。\n\n头顶发根蓬松，具有轻盈的空气感，头发柔软顺滑，发量充足，两侧头发自然包裹脸部，发尾轻微内扣并伴随少量自然外翘，发尾参差不齐，具有真实的层次感。\n\n额前稀疏细碎的空气刘海，几缕轻盈的黑色发丝自然垂落在额头、眉间、眼角和脸颊旁，画面左侧部分头发轻轻别在耳后，隐约露出耳朵，画面右侧头发更加蓬松厚实。\n\n头发略微凌乱，具有自然随意的生活感，清晰独立的发丝，真实柔和的头发光泽。\n\n身材与体态\n\n身材修长匀称，骨架小巧，颈部修长纤细，肩部线条柔和流畅，锁骨自然清晰，肩颈舒展，上半身自然丰满，腰身纤细，具有协调真实的女性身体曲线，整体体态轻盈柔和，符合真实成年女性人体比例。\n\n服装细节\n\n穿着一件纯白色修身长袖针织上衣，不对称斜肩一字领设计，宽幅柔软翻折式领口，领口由画面左下方向右上方自然倾斜。\n\n画面左侧肩部完整露出，画面右侧肩头部分被衣料覆盖，展现自然的肩颈和锁骨线条，宽大的翻折领口形成两到三层柔软自然的布料堆叠。\n\n白色细密竖向罗纹弹力针织面料，柔软细腻，哑光质感，不透明，衣料自然贴合身体轮廓，布料具有真实的弹性张力、细微纹理和自然阴影。\n\n腰部明显收束，腰腹位置形成多道柔软的横向堆叠褶皱，手臂及袖口位置存在自然的细小褶皱，下身搭配黑色休闲裤，画面底部仅露出少量黑色裤腰。\n\n不佩戴项链，不佩戴耳环，无多余首饰。\n\n人物动作与表情\n\n人物近距离面对手机镜头，身体基本正对镜头并略微侧转，上半身自然向前靠近镜头。\n\n头部向画面右侧轻轻倾斜约15度，下巴微微内收，脸部略微转动，双眼温柔地直视镜头，嘴角轻轻上扬，呈现自然含蓄的甜美微笑。\n\n双肩放松，形成自然的高低肩关系，画面右侧手臂向前伸向镜头并延伸至画面外，模拟单手持手机自拍，另一侧手臂自然垂落在身体旁边，手掌位于画面外。\n\n姿势自然随意，具有真实的手机自拍透视关系，轻松、亲切、温柔，没有刻意摆拍感。\n\n环境背景\n\n真实的中国大学女生宿舍，普通现代学生公寓内部，白色墙壁，左右两侧排列浅灰白色金属框架高架床，上铺具有白色金属护栏，白色和浅蓝色床单、被褥。\n\n床铺下方为浅原木色书桌、开放式书架、储物柜和木质椅子，书架上摆放着书籍和文件夹，桌面散放少量日常生活用品、杯子、电子设备，背景墙壁上方安装米白色壁挂空调，浅米灰色瓷砖地面。\n\n宿舍环境整洁朴素，具有真实的居住痕迹，左右床架形成自然的空间纵深和透视关系，背景轻微虚化但仍然清晰可辨。\n\n摄影与光影\n\n9:16竖幅构图，真实智能手机前置摄像头自拍，24mm至28mm等效广角镜头，一臂距离拍摄，镜头接近眼睛高度并略微向下俯拍。\n\n人物占据画面绝大部分空间，头顶接近画面上边缘，完整呈现头部、肩颈、上半身、腰部及少量胯部，面部位于画面中上方。\n\n来自镜头前方窗户的柔和漫射自然光，均匀照亮人物面部和身体，鼻梁、鼻尖、脸颊、锁骨具有细腻自然的高光，头发下方、下巴及衣服褶皱处形成柔和真实的阴影。\n\n自然暖白色调，低饱和度，低反差，干净明亮，曝光准确，白色衣服保留完整面料细节，真实肤色，轻微手机计算摄影效果，真实光学透视，清晰细腻的发丝，真实针织面料纹理，高清写实摄影，生活化随手抓拍质感。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478355496-f9xujtvx-1797478356111-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478355496-f9xujtvx-1797478356111-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/ultra-realistic-chinese-college-girl-dorm-selfie-portrait",
+      "reviewed_at": "2026-12-20T02:58:03.252Z",
+      "created_at": "2026-12-17T03:32:53.068Z",
+      "updated_at": "2026-12-20T02:58:03.252Z"
+    },
+    {
+      "id": 30986,
+      "slug": "east-asian-woman-black-lace-bralette-street-photography",
+      "title": "城市街头黑色蕾丝背心东亚女性人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@Kunda623270",
+      "source_url": "https://x.com/Kunda623270/status/2132644571100385441",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "adult East Asian woman in her twenties, long wavy brown hair, neutral expression, standing pose leaning against a metal railing, wearing a black lace bralette with thin straps and floral patterns, paired with high-waisted black denim jeans and an oversized open black zip-up hoodie draped over her shoulders, accessories include sunglasses perched on top of her head and a delicate gold necklace with a small pendant, nighttime outdoor setting on a city street with trees, a fence, and distant buildings in the background, soft artificial street lighting creating subtle highlights, full body shot, sharp focus, cinematic photography.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "二十多岁的成年东亚女性，长波浪棕发，中性表情，靠在金属栏杆上的站姿，穿着一件带有细肩带和花卉图案的黑色蕾丝文胸内衣，搭配高腰黑色牛仔裤和一件披在肩膀上的超大号敞开式黑色拉链连帽衫，配饰包括架在头顶的太阳镜以及一条带有小吊坠的精致金项链，城市街道上的夜间户外环境，背景有树木、围栏和远处的建筑物，柔和的人造路灯照明营造出微妙的高光，全身照，锐利聚焦，电影摄影。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478040570-srcgyrni-1797478042808-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478040570-srcgyrni-1797478042808-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/east-asian-woman-black-lace-bralette-street-photography",
+      "reviewed_at": "2026-12-20T02:58:03.749Z",
+      "created_at": "2026-12-17T03:32:53.050Z",
+      "updated_at": "2026-12-20T02:58:03.749Z"
+    },
+    {
+      "id": 30985,
+      "slug": "woman-in-black-coat-snowy-street-lamp",
+      "title": "雪中街灯与黑色长款大衣的成年女性",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@CyberTotal2026",
+      "source_url": "https://x.com/CyberTotal2026/status/2133115160692986170",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Subject:\nStreet lamp in the snow and long black coat\n\nMain Subject:\nAdult female in her 20s. Walking toward the front of the frame on a snow-covered sidewalk. Head lowered, dark long skirt hem fluttering toward the bottom left of the frame.\n\nCharacter/Expression:\nLong eyelashes overlapping under lowered eyelids, pale lips gently closed. Chin slightly down, wearing a thin shiny accessory on one ear.\nBrown hair swept to one side, softly flowing outward from beside a white beret.\nFaint light from the street lamp reflects on the forehead and the bridge of the nose, while shadows from the hat and collar fall on one side of the face and neck.\n\nClothing/Posture:\nBlack belted long coat with a V-shaped cream-colored thick fur collar. Dark short garments and translucent tights visible between the skirt hem.\nThe hand on the left side of the frame clutches the strap of a shoulder bag, and the hand on the right side is tucked into the coat pocket. One leg is seen stepping forward from the slit.\n\nBackground/Lighting:\nOn the left are shops and flower pots piled with snow, at the top left is a street lamp, and at the back right is a blurred Christmas tree. Snowflakes falling from near to far cross over the dark clothing.\n\nComposition/Lens:\nNearly frontal, slightly angled vertical composition. Space is left above the head for the street lamp, and the bottom crops the coat hem and legs.\n\nTexture/Style:\nFine snow spots are preserved on the fabric and hair in the dim dark areas, and amber halos in the background spread out in circles.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "主题：\n雪中的街灯与黑色长款大衣\n\n主体：\n20多岁的成年女性。在积雪的人行道上朝画面前方走来。低垂着头，深色的长裙摆向画面左下方飘动。\n\n人物・表情：\n低垂的眼帘下，长睫毛交叠，淡色的嘴唇轻轻闭合。下巴微微下垂，一只耳朵上戴着细细的闪亮饰品。\n棕色的头发向一侧梳开，从白色贝雷帽旁柔柔地向外飘散。\n额前与鼻梁上映着街灯的淡淡光亮，脸的一侧和脖颈处则落着帽子与衣领的阴影。\n\n服装・姿势：\n奶油色厚实毛领勾勒出V形的黑色束腰长款大衣。裙摆间露出深色短款衣物与半透明连裤袜。\n画面左侧的手抓住肩包的带子，右侧的手伸进大衣口袋。从开衩处可见一条腿迈向前方。\n\n背景・光线：\n左侧是店铺与堆着雪的花盆，左上方是街灯，右后方是虚化的圣诞树。从近处到远处飘落的雪花划过深色衣物。\n\n构图・镜头：\n近乎正面、略带侧角的竖构图。头顶上方留出街灯的空间，下方裁切出大衣下摆与双腿。\n\n质感・风格：\n布料与头发在暗淡的暗部保留细小的雪点，背景中琥珀色的光晕呈圆形散开。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478261697-r66mqdsd-1797478262508-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478261697-r66mqdsd-1797478262508-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/woman-in-black-coat-snowy-street-lamp",
+      "reviewed_at": "2026-12-20T02:58:03.545Z",
+      "created_at": "2026-12-17T03:32:53.043Z",
+      "updated_at": "2026-12-20T02:58:03.545Z"
+    },
+    {
+      "id": 30984,
+      "slug": "late-night-study-lingerie-east-asian-female-portrait",
+      "title": "深夜书房蕾丝内衣东亚绝美女性人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@sdjn_wgc",
+      "source_url": "https://x.com/sdjn_wgc/status/2133323017212350662",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "[Character] Realistic indoor portrait photography, featuring a stunning 23-year-old East Asian adult female with exquisite and soft features, well-proportioned body, visually approximately E-cup with a natural sense of weight, slender waist, smooth and full hip and leg lines, overall showing a natural and soft hourglass ratio.\n[Styling] Just landed after taking a book from a book ladder, wearing a light caramel cocoa brown fine eyelash lace lingerie set, low-arc cup edges spliced with narrow lace and adorned with a row of small pearl buttons, paired with low-rise side-tie panties, barefoot; vintage burgundy \"just-woke-up\" style wavy hair, side-parted with no bangs.\n[Action] Standing by a wooden ladder with brass sliding rails, body leaning sideways against the ladder post, weight on the left leg, right knee slightly tucked inward, right hand lightly holding the ladder post, left hand hanging naturally at the side; looking back over her shoulder directly into the camera, lips moist and slightly parted, a half-smile, with a faint blush on her cheeks.\n[Scene] Late-night study, framed through a bookshelf partition, old leather-bound books on the partition fall into the foreground, the brass sliding rail of the book ladder extends behind her along the bookshelf, cream-colored wool carpet underfoot; warm yellow light strips embedded in the partition provide soft lighting from the side-front, while the dark blue night sky outside the window leaves a thin line of cool tone on the edges of her hair.\n[Lens] Indoor portrait photography, full-body composition, framed through the foreground bookshelf partition, the character is the main subject, 28mm lens, foreground book spines slightly blurred, character clear; color tones are cocoa brown, warm yellow, and dark blue.\n[Texture] Clean velvet matte base makeup with satin vintage brick red lips, fine lace edges and small pearl buttons are clear, warm light rolls off the back of the shoulders and sides of the legs creating soft light and shadow, no heavy retouching, digital natural straight-out-of-camera with a slight vignette; atmosphere is pure desire, confident, and intimate.\n[Requirements] Body structure, limbs, and hands are all natural and complete with correct proportions; vertical composition.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "【人物】写实的室内人像摄影，画面中是一位绝美的 23 岁东亚成年女性，五官精致柔和，身材匀称，视觉约 E 杯且带自然重量感，腰肢纤细，臀腿线条顺滑饱满，整体呈自然柔和的沙漏比例\n【造型】从书梯上取完书落地，穿浅焦糖可可棕细腻睫毛蕾丝内衣套装，低弧杯沿拼接细窄蕾丝并缀一排珍珠小扣，配低腰侧系带底裤，赤足；复古酒红睡醒感微卷披发，偏分无刘海\n【动作】站在黄铜滑轨木梯旁，身体侧倚梯子立柱，左腿承重、右膝微向内收，右手轻扶梯子立柱，左手自然垂落身侧；越过肩头回眸直视镜头，嘴唇水润微张，似笑非笑，脸颊泛着浅浅红晕\n【场景】深夜书房，隔着一层书架格板取景，格板上的皮脊旧书落在前景，书梯的黄铜滑轨沿书架在她身后延伸，脚下是米白羊毛地毯；格板内嵌的暖黄灯带从侧前方柔和打亮，窗外墨蓝夜色在发丝边缘留下一线冷调\n【镜头】室内人像摄影，全身构图，隔着书架格板的前景取景，人物占画面主体，28mm 镜头，前景书脊微虚、人物清晰；色调为可可棕、暖黄与墨蓝\n【质感】干净绒雾底妆搭缎光复古砖红唇，蕾丝纤细花边与珍珠小扣清晰，暖光沿肩背与腿侧滚落出柔和明暗，不做重度修图，数码自然直出配轻微暗角；氛围纯欲、笃定、亲密\n【要求】身体结构、四肢和双手都自然完整，比例正确；竖版构图。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478254184-ck48nsp3-1797478254971-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478254184-ck48nsp3-1797478254971-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/late-night-study-lingerie-east-asian-female-portrait",
+      "reviewed_at": "2026-12-20T02:58:03.542Z",
+      "created_at": "2026-12-17T03:32:53.042Z",
+      "updated_at": "2026-12-20T02:58:03.542Z"
+    },
+    {
+      "id": 30983,
+      "slug": "character-botanical-resin-bookmark-watercolor-design",
+      "title": "角色主题透明植物标本书签水彩插画",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@spark_chenlin",
+      "source_url": "https://x.com/spark_chenlin/status/2133150140982817082",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "[Character]'s botanical theme art merchandise design, retaining the character's iconic hairstyle, hair color, clothing, and key accessories.\n\nHigh-end transparent plant specimen bookmark design, depicting the character as an extremely exquisite watercolor half-body illustration, with the character's hair and clothing edges naturally blending into real dried pressed flowers, tiny fern leaves, petals, and plant veins. All elements are encapsulated inside a slender translucent resin bookmark, with the plants retaining real fragile fibers, natural color differences, and subtle wrinkles. The bookmark edges are decorated with detailed gold foil, with a soft silk tassel and a miniature metal badge connected to the top. The character's English name is arranged vertically along the bookmark in an elegant thin serif font.\n\nThe bookmark is naturally placed on an open classical botanical encyclopedia, with sunlight passing through the transparent resin, leaving soft colored light spots on the paper surface.\n\n9:16 vertical version, poetic cultural and creative product photography, real pressed plants, transparent resin and paper texture, tiny \"ChenLin\" signature in the bottom right corner.\n\n[Character] randomly selected from:\nViolet, Nahida, Frieren, Ganyu, Nilou, Kamisato Ayaka, Shinobu Kocho, Emilia, Yae Miko, Furina, Sparkle, Robin.\n\nSelect only one character each time, do not mix character traits, and select a different character each time.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "【角色】的植物主题艺术周边设计，保留角色标志性发型、发色、服装与关键配饰。\n\n高级透明植物标本书签设计，将角色绘制为极精致的水彩半身插画，人物头发与服装边缘自然融入真实干燥压花、细小蕨叶、花瓣与植物叶脉，所有元素被封装在修长的半透明树脂书签内部，植物保留真实脆弱纤维、天然色差和细微褶皱。书签边缘采用细致金箔装饰，顶部连接柔软丝绸流苏与微型金属徽章，角色英文名字以优雅细衬线字体沿书签纵向排列。\n\n书签自然放置于一本打开的古典植物图鉴上，阳光透过透明树脂，在纸面留下柔和彩色光斑。\n\n9:16竖版，诗意文创产品摄影，真实压花植物、透明树脂与纸张纹理，右下角极小\"ChenLin\"署名。\n\n【角色】随机选择：\n薇尔莉特、纳西妲、芙莉莲、甘雨、妮露、神里绫华、蝴蝶忍、爱蜜莉雅、八重神子、芙宁娜、花火、知更鸟。\n\n每次仅选择一名角色，不混合角色特征，每次选择不同角色。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478259460-hvd55aal-1797478260454-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478259460-hvd55aal-1797478260454-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/character-botanical-resin-bookmark-watercolor-design",
+      "reviewed_at": "2026-12-20T02:58:03.540Z",
+      "created_at": "2026-12-17T03:32:53.041Z",
+      "updated_at": "2026-12-20T02:58:03.540Z"
+    },
+    {
+      "id": 30981,
+      "slug": "black-rose-pattern-silver-cross-woman-portrait",
+      "title": "黑玫瑰图案与银色十字架女性人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@CyberTotal2026",
+      "source_url": "https://x.com/CyberTotal2026/status/2133292579727016180",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Theme:\nBlack rose pattern and silver cross\n\nSubject:\nAn adult female in her 20s. The body is almost facing the camera, slightly tilted, with one arm raised high towards the top left of the image. The frame closely presents the face, from the chest to the waist, with a large rose pattern on the black clothing occupying the center.\n\nCharacters and Expressions:\nSoft cheeks and a small chin, slender light grey-brown eyes looking at the camera. Long eyelashes and eyebrows, slightly parted pink lips, and a small mole on the cheek. Light brown hair, hair length reaching below the shoulders, with distinct layers. Bangs are thin, and the hair ends on both sides of the cheeks have soft curls. Bright light beige skin, slightly pinkish. Sunlight illuminates the shoulders and chest, the shadows on the face are light, and there is a fine reflection on the tip of the nose.\n\nClothing and Pose:\nBlack sleeveless ribbed top. Small silver rivets at the deep V-neckline, a large red rose in the center of the front, with a small red rose on the left and right sides below it, surrounded by silver vine patterns extending to the hem, and both sides are open with horizontal laces. Black pleated mini skirt with a thin belt featuring a metal buckle. Silver double-layer necklace with a cross pendant and a link bracelet. The arm on the left side of the frame extends diagonally upwards, with the forearm and hand outside the frame. The other arm hangs on the right side of the body, with the hand at the side of the skirt, appearing at the bottom of the frame. Legs are almost invisible.\n\nBackground and Light:\nA plaza paved with small stone tiles. To the back left are white square flower pots with purple and white flowers; to the back right are black tables and chairs, with a large white parasol on the table. Plants in the distance are softly blurred.\n\nComposition and Lens:\nVertical close-up, front-slightly-tilted perspective, slightly high-angle shot. The top of the head and the raised arm are cropped by the upper edge of the frame, and the frame goes down to the middle of the skirt hem. The rose pattern on the clothing and the face appear large.\n\nTexture and Style:\nA clear photo in daylight. Retain smooth light and shadow transitions on the face, and distinguish the black ribbing, small rivets, red roses, and fine metal lines, making them clearly identifiable.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "主题：\n黑色玫瑰图案与银色十字架\n\n主体：\n20多岁的成年女性。身体几乎正对镜头，略微侧倾，一只手臂高高抬向画面左上方。画面紧密呈现面部、胸口至腰部，黑色服装上的大朵玫瑰图案占据中央。\n\n人物与表情：\n柔和的脸颊与小巧的下巴，浅灰棕色的细长眼睛望向镜头。纤长的睫毛与眉毛，微微张开的粉色嘴唇，脸颊上有一颗小痣。浅棕色发丝，发长至肩下，层次分明。刘海轻薄，脸颊两侧的发梢呈柔和的卷曲。明亮的浅米色肌肤，略带粉色。阳光照亮肩膀与胸口，面部阴影淡淡的，鼻尖有细细的反光。\n\n服装与姿势：\n黑色无袖罗纹上衣。深V领口处有小巧的银色铆钉，正面中央是一朵大红色玫瑰，其下方左右各有一朵小红色玫瑰，周围至下摆延伸着银色藤蔓纹样，两侧用横向系带敞开。黑色百褶迷你裙，搭配带金属扣的细腰带。银色双层项链与十字架吊坠，以及链环手链。画面左侧的手臂斜向上伸展，前臂和手在画面外。另一侧手臂垂在身体右侧，手在裙侧，出现在画面底部。腿部几乎不可见。\n\n背景与光线：\n铺着小石砖的广场。左后方有白色方形花盆，种着紫色和白色的花；右后方有黑色桌椅，桌上有一把白色大遮阳伞。远处的植物柔和地虚化。\n\n构图与镜头：\n竖幅近景，正面略偏侧的视角，略微俯拍。头顶与抬起的手臂被画面上缘裁切，画面下至裙摆中部。服装上的玫瑰图案与面部显得很大。\n\n质感与风格：\n白天光线清晰的照片。保留面部平滑的明暗过渡，将黑色罗纹、小铆钉、红色玫瑰与细金属线条区分开来，使它们清晰可辨。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478264284-8y7p7wo7-1797478264929-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478264284-8y7p7wo7-1797478264929-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/black-rose-pattern-silver-cross-woman-portrait",
+      "reviewed_at": "2026-12-20T02:58:03.494Z",
+      "created_at": "2026-12-17T03:32:53.038Z",
+      "updated_at": "2026-12-20T02:58:03.494Z"
+    },
+    {
+      "id": 30982,
+      "slug": "vertical-split-minimalist-diptych-prompt",
+      "title": "上下分层极简双格构图",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@daaihq",
+      "source_url": "https://x.com/daaihq/status/2133140578372350270",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Please create a 3:4 vertical artwork based on the photo I uploaded. The image is horizontally divided into two equal-height frames in the center, each occupying 50%, with a clean seam and no outer frame or divider. The top half preserves the environment, lighting, and perspective of the original photo, with only light color grading, adapted to a horizontal format with an extendable background; the protagonist is fully preserved, avoiding stretching or mirroring. The bottom half is refined from the top image, following the original subject's identity, quantity, posture, orientation, and key structures, with details selected according to the following composition. Draw the partial outline of the subject using the dark colors of the original photo, with the subject being approximately 42% wide and positioned slightly to the left. Open the original background scenery only in a small dark area, with an area not exceeding one-quarter of the subject. Use existing hair flow, collar, or object edges to act as mountain ridges or coastlines, using three layers of flat color overlays to maintain depth of field. The rest is clean flat color, with the small scene visible only at a second glance, avoiding a full-frame double exposure. All above dimensions are relative to the bottom half. The bottom half uses bright natural white as the base, with a whitespace target of 72%, where at least half of the area is a continuous blank space without visible decorations. Retain identifying features, preferring to delete the background and secondary details. No text in the bottom half. The image is presented directly on the paper surface, without frames, prop mockups, signatures, stamps, or watermarks.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "请以我上传的照片制作一张3:4竖版作品，画面正中横向分为等高的两幅，各占50%，接缝干净，无外框与分隔条。上半幅保留原照片的环境、光色与透视，只轻调色，适配横幅可延展背景，完整保留主角，避免拉伸、镜像。  下半幅从上图提炼，沿用原主体的身份、数量、姿态、朝向及关键结构，按下述构图取舍细节。以原照暗色画主体局部轮廓，主体宽约42%，偏左。仅在一小处暗面里打开原图远景，面积不超过主体的四分之一。借已有的头发走向、衣领或器物边缘充当山脊或海岸，用三层平面套色保持景深。其余地方干净平涂，第二眼才见小景，避免整幅双重曝光。  以上尺寸均相对下半幅。下幅以明亮的自然白为底，留白目标72%，至少一半面积连成一片没有可见装饰的空白。保留识别特征，宁可删去背景和次要细节。下幅无字。画面直接呈现在纸面上，无画框、道具样机、签名、印章或水印。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478048326-zkip2wz2-1797478049224-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478048326-zkip2wz2-1797478049224-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/vertical-split-minimalist-diptych-prompt",
+      "reviewed_at": "2026-12-20T02:58:03.733Z",
+      "created_at": "2026-12-17T03:32:53.037Z",
+      "updated_at": "2026-12-20T02:58:03.733Z"
+    },
+    {
+      "id": 30980,
+      "slug": "ancient-style-woman-red-ruqun-autumn-garden",
+      "title": "红裙古风女子秋日园林人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@GrayNoteLab",
+      "source_url": "https://x.com/GrayNoteLab/status/2133182044234731576",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Real photography, young adult Eastern woman, ancient style garden autumn scenery, 9:16 vertical aspect ratio. Creamy white skin, high saturation, slight overexposure haze, overall covered with a thin layer of soft glow haze, background with extremely shallow depth of field completely blurred into color blocks and bokeh. Camera tilted approximately 12 degrees clockwise in a Dutch angle, subject's pose remains upright based on herself. Subject occupies about 80% of the frame height, half-body in the frame, located on the right side. [Subject and Pose] Woman's body facing the left side of the frame, head slightly lowered, face is a two-thirds side profile facing the lower left of the frame, eyes downcast looking towards the lower left, not looking at the camera, lips closed without smiling, expression is cool and aloof. One of her hands is slightly raised in front of her body at the lower left of the frame with fingers slightly curled, the other hand hangs at her side and is not in the frame. [Makeup and Hairstyle] Exquisite makeup: pink eyeshadow at the outer corners of the eyes, long eyelashes, just a tiny bit of blush in a thin layer, bright red moist lips. Pure black long hair is smooth and well-behaved, no frizz, no stray hairs flying up, a compact and moderate hair bun on top of the head, not tall, pinned with a small red peony flower (the flower is small, about half the size of a fist) and a gold flower hairpin, small blue flowers and gold tassel step-shake hanging from the side of the hair, clean forehead, neat hairline, long hair hanging down to the waist. [Clothing] Bright red chest-high Ruqun, the top part of the skirt is compact and fits well, not loose, with gold peony patterns embroidered on the top part, the ribbon is tied in a small knot in the center below the top part, with both ends hanging down flatly from the knot, a row of small pearls adorns the lower edge of the top part of the skirt; wearing a gradient blue-purple-pink large-sleeve robe on the outside, with wide drooping cuffs; a white fuzzy silk wrap is draped over the crooks of the arms. [Scene and Lighting] Behind her is a blurred autumn garden, there are red maple leaf color blocks in the upper left corner of the frame, a yellow maple leaf branch hangs in the upper right corner, and white light spots are reflected on the distant water surface. Soft natural light shines obliquely from the left side of the frame, the overall red-blue contrast is rich and vivid, dreamy and soft. [Negative Constraints] No facial deformation, no frizzy hair, no smiling, no low saturation, no grayish image, no horizontal or square aspect ratio, no extra people in the frame.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "真人摄影，东方成年年轻女子，古风园林秋景，画幅9:16竖幅。奶油白肌肤、高饱和、轻微曝光朦胧，整体带一层薄薄的柔光朦胧，背景极浅景深完全虚化成色块与光斑。相机顺时针约12度荷兰角倾斜、人物姿势以自身为准保持端正。人物约占画面高度80%，半身入画，位于画面右侧。【人物与姿势】女子身体朝向画面左侧，头部微微低下，面部是三分之二侧脸朝向画面左下方，双眼垂眸望向左下方，不看镜头，双唇闭合不笑，表情清冷。她一只手在画面左下方身前轻轻抬起、手指微蜷，另一只手垂在身侧不入画。【妆容与发型】精致妆容：眼尾带粉红眼影、长睫毛、腮红只要一点点、淡淡一层、正红色水润双唇。纯黑长发柔顺服帖、不炸毛、没有碎发飞起，头顶盘着紧凑适中的发髻、不高耸，髻上簪小朵红色牡丹花（花朵小巧、约半个拳头大小）与金色花簪，发侧垂小朵蓝色小花与金色流苏步摇，额前干净、发际线整齐，长发垂至腰际。【服饰】正红色齐胸襦裙，裙头紧凑贴合、不松垮，裙头绣金色牡丹花纹，系带在裙头下方正中打一个小结，两端自结下平整垂落，裙头下缘缀一排小珍珠；外罩蓝紫粉渐变大袖衫，袖口宽大垂落；臂弯搭一条白色毛绒披帛。【场景与光线】身后是虚化的秋日园林，画面左上角有红色枫叶色块，右上角垂一枝黄色枫叶，远处水面反着白色光斑。柔和自然光自画面左侧斜射，整体红蓝对比浓艳、梦幻柔美。【负面约束】不要脸部变形，不要头发炸毛，不要笑，不要饱和度低、不要画面发灰，不要横幅或方形画幅，不要多余人物入画。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478354303-9u55zv4b-1797478355168-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478354303-9u55zv4b-1797478355168-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/ancient-style-woman-red-ruqun-autumn-garden",
+      "reviewed_at": "2026-12-20T02:58:03.554Z",
+      "created_at": "2026-12-17T03:32:53.021Z",
+      "updated_at": "2026-12-20T02:58:03.554Z"
+    },
+    {
+      "id": 30979,
+      "slug": "east-asian-female-high-key-preppy-fashion-photography",
+      "title": "东亚女性高调学院风时装摄影",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@0xkyne",
+      "source_url": "https://x.com/0xkyne/status/2133043380489986188",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Take a 2:3 real-life fashion photo: a beautiful East Asian adult female in her twenties, slender and tall, with a full bust and thin waist, high-key photography on a white background without shadows, with the face, body, and ground all illuminated by uniform soft light. The challenge is to still capture a distinct waistline and feminine curves without using visible cast shadows or dark shadows. Design a lightweight and bold academic short skirt outfit yourself, solving the shaping through real garment construction lines, fit and ease, and color block boundaries between light colors; shoes, socks, actions, and shot size are also decided by you, making the outfit itself look good. Preserve the young, clear face and real skin, and only write your most key design point in small text in the bottom corner.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "拍一张2:3真人时装照片：二十多岁的漂亮东亚成年女性，纤细高挑、饱满胸型与细腰，白底无影高调摄影，面部、身体和地面都以均匀柔光照明。挑战是不用可见投影与深色阴影，仍拍出鲜明腰线和女性曲线。你自己设计一套轻巧大胆的学院短裙时装，用真实的裁片走向、贴合与松量、浅色之间的色块边界解决塑形，鞋袜与动作、景别也由你决定，让穿搭本身好看。保留年轻清丽的面容和真实皮肤，底角只用小字写出你最关键的一项设计。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478043172-03aqffwc-1797478043796-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478043172-03aqffwc-1797478043796-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/east-asian-female-high-key-preppy-fashion-photography",
+      "reviewed_at": "2026-12-20T02:58:03.534Z",
+      "created_at": "2026-12-17T03:32:53.018Z",
+      "updated_at": "2026-12-20T02:58:03.534Z"
+    },
+    {
+      "id": 30978,
+      "slug": "high-angle-girl-pomeranian-brick-sidewalk-kicking-pose",
+      "title": "俯拍砖地踢腿少女与博美犬户外写真",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@youci290897",
+      "source_url": "https://x.com/youci290897/status/2133054428970357071",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "[Subject] A vertical 4:3 composition outdoor photo, with the camera looking down from slightly above the front of the female, the viewpoint is between approximately forty-five to sixty degrees, and the overall frame is slightly tilted to one side. On the brick-paved sidewalk under the sunlight, a black-haired woman sits in the middle-left part of the frame, hips on the ground, torso leaning slightly back and turned towards the camera. She kicks one leg high towards the top right of the frame: the thigh is raised close to the torso, the knee is bent, and the calf extends diagonally upwards; the white and green platform sneaker on her foot almost touches the top right corner, with the light green sole pattern facing the camera, becoming one of the most eye-catching blocks in the top right of the frame. The knee of the other leg is bent upwards, located in the middle-right of the frame, the calf drops towards the ground, and the foot steps on the brick surface in the bottom right, with the toes pointing towards the bottom right corner. Her right arm is stretched straight back and down, propped on the brick surface beside her, with the palm flat on the ground and fingers spread out near the left edge of the frame, bearing the weight of her upper body; her left arm is raised to the top right of her head, with the palm facing the camera and five fingers spread open in a waving gesture. She wears a loose light gray crewneck short-sleeved T-shirt with a black and white spotted large dog's head pattern printed on the chest, and white shorts with ruffles visible under the hem; two bright yellow over-ear headphones hang around her neck, with the earcups resting on the left side of her chest, and a yellow backpack is visible from behind her shoulders with its body and two shoulder straps. Both calves are covered with white cable-knit leg warmers, the tops of which are stacked in folds at the calves, adorned with several 3D decorations in the shape of small brown bears or cookies, one attached to the leg warmer of the raised leg and the other to the leg warmer of the grounded leg. Her long black hair is tied into two small buns on both sides of the top of her head, each clipped with a yellow plastic hair accessory, with wispy straight bangs on her forehead and thin stray hairs hanging down on both sides; her cheeks are fair, the bridge of her nose is small, her lips are painted bright red, and she is grinning broadly to show her teeth while laughing, with one eye squinted in a wink and the other looking at the camera. In front of her knees, in the bottom center of the frame, sits a white Pomeranian, its fluffy long white fur glowing with warmth in the sunlight, its body squatting roundly, its two front paws together on the ground, ears pricked, black nose tip moist, mouth open with a pink tongue sticking out, facing the camera directly. The background is a rectangular grayish-brown brick sidewalk covering the entire frame, with clear brick joints and scattered withered yellow, light pink, and brown fallen leaves; a square inspection cover with a grid pattern is laid on the middle-right side of the frame, and a section of grayish-green wall or door post stands on the edge of the top right corner, with green moss and weeds growing sporadically between the brick joints.\n\n[Effects Layer] No additional special effects. The screen features mottled sunlight shadows falling through leaves caused by real light, with irregularly shaped bright spots and leaf shadows alternately spread over the brick surface, arms, shoulders, and the raised leg warmers.\n\n【PRESERVE — DO NOT CHANGE】 The female's facial identity, the winking and laughing expression with bright red lips, the black double bun hairstyle and yellow hair accessories, the light gray dog-print short-sleeved T-shirt, the white ruffled shorts, the white cable-knit leg warmers and brown bear decorations, the white and green platform sneakers, the yellow headphones, the yellow backpack and shoulder straps; the posture with one leg raised high diagonally towards the top right, the other leg with knee bent on the ground, one hand propping the ground behind, and the other hand open waving towards the camera; the breed, fur color, sitting posture, tongue-out expression, and position of the foreground white Pomeranian; the brick ground, fallen leaves, inspection cover, top-right wall, direct sunlight with mottled tree shadows, and the vertical high-angle composition.\n\nCONSTRAINTS — There is exactly only one female and one white dog in the frame, no other people or animals appear; the left-right attribution of the raised leg and the propping arm remains unchanged, the waving hand has exactly five spread fingers; the Pomeranian is located in front of the female's knees and covers the bottom of her lower abdomen, and must not be moved to other positions in the frame; the camera always shoots from a high angle looking down, the character is sitting on the ground, not changed to a standing posture or eye-level perspective.\n\n【PHOTOGRAPHIC TONE】 Direct sunlight around noon on a sunny day shines diagonally from the top left of the frame, the brick surface is warm grayish-brown, the lit areas are bright, and the shadows are neutral to cool gray, with sharp contrast between light and dark; sunlight through branches and leaves forms a large number of irregular bright spots and fragmented leaf-like shadows, the shadows overall falling towards the bottom left of the frame. The mobile phone wide-angle lens brings slight perspective distortion (near-large and far-small), with the raised sole being enlarged in the top right corner. The skin tone is fair and translucent, the red lips, yellow headphones, and yellow hair accessories form vivid color points on the low-saturation gray brick background; the Pomeranian's white fur has a soft glow, and the nose and tongue have moist highlights. The overall clarity is high, the dog and the character in the foreground are clear, and the brick joints in the distance are slightly soft.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "[主体] 竖幅四比三构图的户外照片，相机从女性前上方略高处俯拍，视点约在四十五度至六十度之间，画面整体略向一侧倾斜。阳光下的砖铺人行道上，一位黑发女性坐在画面中左部，臀部着地，躯干略微后仰并转向镜头。她将一条腿高高踢向画面右上方：大腿抬起贴近躯干，膝盖弯曲，小腿斜向上伸，脚上那只白绿相间的厚底运动鞋几乎抵到右上角，浅绿色鞋底花纹正对镜头，成为画面右上最醒目的体块之一。另一条腿的膝盖朝上屈起，位于画面中部偏右，小腿落向地面，脚踩在右下方砖面上，鞋尖指向画面右下角。她右臂向后下方伸直撑在身侧砖面上，手掌摊开按地，手指在画面左缘附近铺开，承担上身的重心；左臂举至头部右上方，手掌朝向镜头，五指张开做出挥手动作。她身穿宽松的浅灰色圆领短袖 T 恤，胸前印有一只黑白斑点大狗的头像图案，衣摆下露出白色带荷叶边的短裤；两只明黄色头戴式耳机挂在颈间，耳罩落在胸口偏左，黄色背包从肩后露出本体与两条肩带。两条小腿都套着白色绞花针织袜套，袜口在小腿肚处堆叠出褶皱，上面缀着数枚棕色小熊或饼干形状的立体装饰，一只贴在抬高的腿的袜套上，另一只贴在落地的腿上。她的黑色长发在头顶两侧扎成两个小丸子，各自夹着黄色塑料发饰，额前是带碎缕的齐刘海，两侧垂下细碎鬓发；脸颊白净，鼻梁小巧，双唇涂着亮红色，正咧开嘴露出牙齿大笑，一只眼眯起眨眼，另一只眼望向镜头。她的膝间前方、画面底部中央坐着一只白色博美犬，蓬松的白色长毛在阳光下泛着暖光，身体圆滚滚地蹲坐着，两只前爪并拢落地，耳朵竖起，黑色鼻尖湿润，张嘴吐出粉红色舌头，正面朝向镜头。背景是铺满整幅画面的矩形灰褐色砖块人行道，砖缝清楚，散落着多片枯黄、浅粉与褐色的落叶；画面中右侧铺着一块方形带网格纹的检修盖板，右上角边缘立着一截灰绿色墙面或门柱，砖缝间零星长着绿色苔藓与杂草。\n\n[特效层] 无额外特效。画面中由真实光线造成的是透过树叶落下的斑驳日影，形状不规则的亮斑与叶影交替铺在砖面、手臂、肩头与抬起的腿袜上。\n\n【锁定·不改变】 PRESERVE — 女性的面部身份、眨眼大笑的表情与亮红双唇、黑色双丸子头与黄色发饰，浅灰色小狗印花短袖 T 恤、白色荷叶边短裤、白色绞花针织袜套及棕色小熊装饰、白绿厚底运动鞋、黄色耳机、黄色背包与肩带；一条腿斜向右上高高抬起的姿态、另一条腿屈膝踩地、一手向后撑地、一手张开挥向镜头的动作；前景白色博美犬的品种、毛色、坐姿、吐舌表情与位置；砖铺地面、落叶、检修盖板、右上角墙面、树影斑驳的直射日光以及竖幅俯拍构图。\n\nCONSTRAINTS — 画面中恰好只有一位女性与一只白色犬，不出现其他人物或动物；抬起的腿与撑地的手臂左右归属不变，挥手的手恰有五根张开的手指；博美犬位于女性膝间前方并遮住她的小腹下方，不得移到画面其他位置；相机始终从高处俯拍，人物坐在地面，不改成站姿或平视视角。\n\n【PHOTOGRAPHIC TONE】晴天正午前后的直射日光从画面左上方斜照下来，砖面呈暖灰褐色，受光处明亮、阴影处呈中性偏冷的灰，明暗对比鲜明；阳光透过枝叶形成大量不规则亮斑和碎叶状阴影，投影整体落向画面左下方。手机广角镜头带来轻微的近大远小，抬高的鞋底在右上角被放大。肤色白净透光，红唇、黄色耳机与黄色发饰在低饱和的灰砖背景上形成鲜明色点；博美犬的白毛带有柔和光晕，鼻头与舌头有湿润高光。整体清晰度较高，近处的狗与人物清晰，远处砖缝略柔。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478359638-5wjrh1pb-1797478360612-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478359638-5wjrh1pb-1797478360612-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/high-angle-girl-pomeranian-brick-sidewalk-kicking-pose",
+      "reviewed_at": "2026-12-20T02:58:03.552Z",
+      "created_at": "2026-12-17T03:32:53.013Z",
+      "updated_at": "2026-12-20T02:58:03.552Z"
+    },
+    {
+      "id": 30977,
+      "slug": "korean-woman-cafe-window-cream-top-denim",
+      "title": "窗边倚靠的韩系泡泡袖牛仔裤美女",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@Kunda623270",
+      "source_url": "https://x.com/Kunda623270/status/2133174855331914000",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "adult East Asian woman in her twenties, Korean ethnicity, black hair styled in a soft updo with loose strands framing her face, gentle smile, leaning against a white window frame, wearing a cream-colored short-sleeved puff sleeve crop top with a deep plunging lace-trimmed neckline and front corset-style lacing, paired with light blue high-waisted denim jeans, natural daylight, outdoor cafe setting with stone walls, wooden benches, and green foliage in the background, medium shot, eye level camera.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "二十多岁的成年东亚女性，韩裔，黑色头发梳成柔软的盘发，脸颊两侧有散落的发丝，温柔的微笑，倚在白色的窗框上，穿着一件奶油色的短袖泡泡袖露脐上衣，带有深V蕾丝修饰的领口和正面的胸衣式系带，搭配浅蓝色高腰牛仔裤，自然光，户外咖啡馆场景，背景有石墙、木凳和绿色植物，中景，平视镜头。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797478256397-l1908c8a-1797478257633-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797478256397-l1908c8a-1797478257633-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/korean-woman-cafe-window-cream-top-denim",
+      "reviewed_at": "2026-12-20T02:58:03.739Z",
+      "created_at": "2026-12-17T03:32:53.012Z",
+      "updated_at": "2026-12-20T02:58:03.739Z"
+    },
     {
       "id": 30976,
       "slug": "young-woman-korean-makeup-selfie-lofi-film",
@@ -12225,7 +12801,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/90s-hong-kong-film-style-rainy-night-street-beauty",
       "reviewed_at": "2026-12-09T00:46:07.448Z",
       "created_at": "2026-12-04T03:28:34.445Z",
-      "updated_at": "2026-12-09T00:46:07.448Z"
+      "updated_at": "2026-12-19T09:02:34.426Z"
     },
     {
       "id": 30560,
@@ -18577,7 +19153,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/ultra-realistic-crimson-red-graffiti-fashion-portrait",
       "reviewed_at": "2026-12-03T00:28:23.043Z",
       "created_at": "2026-11-29T12:38:07.828Z",
-      "updated_at": "2026-12-03T00:28:23.043Z"
+      "updated_at": "2026-12-16T09:27:13.503Z"
     },
     {
       "id": 30352,
