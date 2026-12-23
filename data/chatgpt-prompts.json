@@ -2,13 +2,269 @@
   "source": "https://opennana.com/awesome-prompt-gallery?model=ChatGPT",
   "api_base": "https://api.opennana.com/api/prompts",
   "model": "ChatGPT",
-  "fetched_at": "2026-12-22T23:05:32.800Z",
-  "total_reported": 16791,
-  "total_pages": 840,
-  "total_archived": 16791,
+  "fetched_at": "2026-12-23T22:11:02.910Z",
+  "total_reported": 16812,
+  "total_pages": 841,
+  "total_archived": 16812,
   "total_failed": 0,
   "failed": [],
   "items": [
+    {
+      "id": 31106,
+      "slug": "winter-solstice-miniature-dumpling-creative-photo",
+      "title": "冬至微缩饺子创意写真",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@huahuansfw1",
+      "source_url": "https://x.com/huahuansfw1/status/2135338781293040080",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Character Reference: Strictly refer to the appearance, body proportions, basic hairstyle, and art style of the adult female in the character reference image. She is scaled down proportionally to the size of an ordinary dumpling, with all other elements remaining realistic.\nSuggested Aspect Ratio: 4:3 landscape.\nTheme and Scale: Winter Solstice themed miniature creative photo shoot. A white porcelain plate contains five freshly cooked dumplings, one of which is dressed up as a proportionally scaled-down adult female. She is curled up and lying on her side at the front of the plate, close in size to the four ordinary dumplings beside her, with her head and face peeking out from one end of the dumpling skin.\nImage Copywriting: Small text \"Winter Solstice\" written in the blank space in the upper left corner of the image, with a line \"Nothing is better than dumplings, nothing is more fun than...\" below it. Use simple dark brown handwritten characters, small font size, like a holiday greeting casually written on a photo.\nDumpling Skin Clothing: A milky white, slightly translucent thin film-textured dumpling skin wraps halfway around her from behind, forming a soft crescent silhouette along her shoulders, back, waist, and bent legs. The surface has the moist luster of being freshly cooked, translucent in thin areas, with folded pleats in a soft milky white. Tiny water droplets and wide reflections are distributed along the undulations of the fabric, partially clinging to the inner layer and partially hanging loosely. The front hand-pinched pleats remain naturally open, revealing the collarbone, waist, and one bent thigh, with the thin edge resting on the outer edge of the body.\nFresh Meat Filling Inner Layer: Simple form-fitting one-piece inner layer in the color of delicious meat filling, the main fabric fully covering the chest and front of the hips, with small amounts of fine lace spliced at the edges. Scattered small green onion patterns are dotted like green fragments in fresh meat filling. The soft texture of the inner layer echoes the milky white thin skin.\nAction and First-Person Interaction: She lies on her side with her knees curled up, one hand pillowed next to her face, and the other hand lightly holding the pleat in front of her. A pair of normal-sized wooden chopsticks extends from the bottom right of the frame, tips joined, gently lifting a small section of the dumpling skin at her waist. The lifted thin edge forms a small translucent curved surface, with wrinkles unfolding along the point of force. She turns her face to look at the camera behind the chopsticks, eyebrows slightly raised, with a playful smile on the corners of her mouth after being discovered.\nLens and Lighting: Diner's first-person perspective, close-up overhead shot from diagonally above the plate. Chopsticks traverse the foreground, the female protagonist is located at the front of the plate, and the other four dumplings are naturally scattered in the back, retaining the complete rim of the plate and a small amount of the wooden table. The focus falls on her face, the tips of the chopsticks, and the lifted thin skin. Soft warm light illuminates the delicate reflections of the moist skin, with a small amount of steam rising behind the plate, presenting a Winter Solstice scene that combines real food photography with a miniature character.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "{\n\"角色参考\": \"严格参考人物参考图中成年女性的容貌、身材比例、基础发型与画风。她被等比例缩小至一只普通饺子的大小，其它要素全部写实\",\n\"建议画幅\": \"4:3 横幅\",\n\"完整提示词\": {\n\"主题与尺度\": \"冬至主题微缩创意写真。白瓷盘里盛着五只刚出锅的饺子，其中一只是由等比例缩小的成年女性装扮而成。她蜷身侧躺在盘子靠前的位置，与旁边四只普通饺子大小相近，头脸从饺子皮的一端露出。\",\n\"画面文案\": \"画面左上角留白处写小字「冬至」，下方配一行「好吃不过饺子，好玩不过......」。采用朴素的深棕色手写字，字号小巧，像随手写在照片上的节日问候。\",\n\"饺子皮服装\": \"一张乳白色、微透的薄膜质感饺子皮从背后半兜住她，沿肩背、腰侧和屈起的双腿形成柔软的半月轮廓。表面带刚出锅的湿润光泽，薄处透光，叠起的褶边呈柔和乳白色。细小水珠与宽缓反光顺着面料起伏分布，局部轻贴内搭，局部松松悬起。前方手捏褶边保持自然敞开，露出锁骨、腰侧和一侧屈起的大腿，薄边搭在身体外缘。\",\n\"鲜肉馅内搭\": \"鲜美肉馅色的简洁贴身连体内搭，主体面料完整覆盖胸部与髋前，边缘拼接少量细蕾丝。零星小葱花纹样点缀，像鲜肉馅里的绿色碎末。内搭的柔软质感与乳白色薄皮相互呼应。\",\n\"动作与第一人称互动\": \"她侧躺蜷起双膝，一只手枕在脸旁，另一只手轻扶身前的褶边。一双正常大小的木筷从画面右下方伸入，筷尖并拢，轻轻挑起她腰侧的一小段饺子皮。被挑起的薄边形成透光的小弧面，褶皱顺着受力点展开。她转脸看向筷子后方的镜头，眉梢轻抬，嘴角带着被发现后的俏皮笑意。\",\n\"镜头与光线\": \"用餐者第一人称，从盘子斜上方近距离俯拍。筷子贯穿前景，女主位于盘中靠前处，其余四只饺子自然错落在后方，保留完整盘沿与少量木桌。焦点落在她的脸、筷尖和被挑起的薄皮上。柔和暖光照出湿润面皮的细腻反光，少量热气在盘子后方升起，呈现真实食物摄影与微缩人物结合的冬至画面。\"\n}\n}",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797952356213-a214l1ej-1797952356974-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797952356213-a214l1ej-1797952356974-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/winter-solstice-miniature-dumpling-creative-photo",
+      "reviewed_at": "2026-12-23T00:49:20.627Z",
+      "created_at": "2026-12-22T15:12:53.926Z",
+      "updated_at": "2026-12-23T00:49:20.627Z"
+    },
+    {
+      "id": 31105,
+      "slug": "raiden-shogun-furina-winter-solstice-academy-style-illustration",
+      "title": "雷电将军与芙宁娜冬至学院风双人插画",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@0xkyne",
+      "source_url": "https://x.com/0xkyne/status/2135208858532614348",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Character A: [Raiden Shogun]\nCharacter B: [Furina]\n\n[Image and Style]\n2:3 vertical Winter Solstice duo poster, exquisite Japanese ACG commercial illustration, fusion of ultra-fine colored line art, transparent cel-shading and delicate digital thin painting, warm white art paper printing texture, lively, bright, and warm.\n\n[Characters and Outfits]\nBoth characters are represented as beautiful adult women in their twenties, accurately retaining their respective classic hairstyles, hair colors, eye colors, signature accessories, and original non-human features. Exquisite small faces, full breasts, slender waists, long legs, natural adult proportions.\n\nUniformly wearing slim-fit long-sleeved academy shirts, small turndown collars, high-waisted pleated mini skirts, sheer over-the-knee socks, and round-toe Mary Jane shoes. The top three buttons of the shirt are unbuttoned, the fourth and below are buttoned, the collar flaps are naturally turned open, revealing the collarbones, upper chest, and natural cleavage; the fabric completely wraps the breasts, creating realistic tension and wrinkles at the chest and waist. Piping, loosened thin ribbons, collar-side accessories, skirt and hosiery color schemes are all automatically adapted based on each character.\n\n[High Angle and Interaction]\nThe camera shoots downwards from about 60—65 degrees directly above and in front of the two, close-up wide-angle, full body in frame, heads and shoulders close to the lens, legs and feet naturally tapering smaller towards the bottom of the frame.\n\nA is on the left, holding a shallow porcelain plate filled with crescent-pleated dumplings with both hands; B is on the right, holding a porcelain bowl containing osmanthus sugar water, white tangyuan, and a small amount of pink tangyuan with both hands. The bowl and plate are located in front of the waist and abdomen, slightly reaching out towards the camera, food clearly visible.\n\nThe two's shoulders are close, bodies slightly facing inward, looking up at the camera, smiles vivid and friendly, feet naturally staggered and standing firm. Steam rises lightly from the edges of the bowl and plate, curving along the outer sides of the characters.\n\n[Layout and Decoration]\nWarm white art paper background, huge vermillion \"冬\" and midnight blue \"至\" form the main layout, the font shapes are complete and clear, naturally interspersed with the characters. Below the word \"冬\", two graphic easter eggs of dumplings and tangyuan are reserved.\n\nDecorations are concentrated in a cut-out paper-cut window flower in the upper left corner, while other edges maintain clean paper surface. A wisp of light steam rises above each bowl and plate, naturally dissipating near the shoulders. Gold is only used for small accessories and local highlights.\n\nThe two faces, open-collar shirts, and two portions of food constitute the concentrated main visual of the characters, with comfortable gaps left around them. The subtitle \"Steaming hot, reunited and round\" is shrunk to a single line of small text, placed below the English at the top. The date and signature at the bottom are small and restrained.\n\n[Text]\nTop: WINTER SOLSTICE\nTop Right: Steaming hot, reunited and round\nBottom: SOLAR TERM 22 · 22 DEC 2026",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "角色A：【雷电将军】\n角色B：【芙宁娜】\n\n【画面与风格】\n2:3竖版冬至双人海报，精致日系二次元商业插画，极细彩色线稿、通透赛璐璐与细腻数码薄涂融合，暖白艺术纸印刷质感，热闹、明亮、温暖。\n\n【角色与穿搭】\n两位角色均表现为二十多岁的漂亮成年女性，准确保留各自经典发型发色、瞳色、标志饰件及原设非人特征。精致小脸，胸部饱满，腰身纤细，双腿修长，成人自然比例。\n\n统一穿修身长袖学院衬衫、小翻领、高腰百褶迷你裙、微透过膝袜与圆头玛丽珍鞋。衬衫上方三颗纽扣解开，第四颗及以下扣合，领片自然翻开，露出锁骨、上胸与自然胸沟；衣料完整包裹胸部，胸腰处形成真实张力和褶皱。滚边、松开的细缎带、领侧饰件、裙装及鞋袜配色均依据各自角色自动适配。\n\n【大俯视与互动】\n镜头从两人正前上方约60—65度向下俯拍，近距离广角，完整全身入画，头肩靠近镜头，腿脚向画面下方自然收小。\n\nA在左，双手端盛满月牙褶边饺子的浅口瓷盘；B在右，双手端盛有桂花糖水、白汤圆与少量粉汤圆的瓷碗。碗盘位于腰腹前方，略向镜头递出，食物清晰可见。\n\n两人肩膀靠近，身体略朝内，抬脸看镜头，笑容鲜活亲近，双脚自然错落站稳。热气从碗盘边缘轻盈升起，沿人物外侧弯曲。\n\n【版式与装饰】\n暖白艺术纸背景，巨大朱红“冬”与午夜蓝“至”构成主要版式，字形完整清楚，与人物自然穿插。“冬”字下方保留饺子与汤圆两个图形彩蛋。\n\n装饰集中在左上角一处裁切窗花，其余边缘保留干净纸面。碗盘上方各升起一缕轻淡热气，在肩部附近自然消散。金色仅用于细小饰件和局部光泽。\n\n两张脸、敞领衬衫与两份食物构成集中的人物主视觉，周围留出舒适空隙。副题“热气腾腾，团团圆圆”缩为一行小字，放在顶部英文下方。底部日期与署名细小、克制。\n\n【文字】\n顶部：WINTER SOLSTICE\n右上：热气腾腾，团团圆圆\n底部：SOLAR TERM 22 · 22 DEC 2026",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797952346894-pweburhj-1797952347989-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797952346894-pweburhj-1797952347989-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/raiden-shogun-furina-winter-solstice-academy-style-illustration",
+      "reviewed_at": "2026-12-23T00:49:25.940Z",
+      "created_at": "2026-12-22T15:12:53.921Z",
+      "updated_at": "2026-12-23T00:49:25.940Z"
+    },
+    {
+      "id": 31102,
+      "slug": "lavender-ruffle-tulle-high-fashion-portrait",
+      "title": "薰衣草纱裙高定时尚人像摄影",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@Monaqbuv",
+      "source_url": "https://x.com/Monaqbuv/status/2135244133732327928",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Create an original, high-fashion editorial portrait of a beautiful young woman with a completely different face, hairstyle, and appearance from the inspiration image. She has flawless fair skin, delicate facial features, expressive eyes, soft pink lips, and elegant makeup.\n\nShe is wearing a gorgeous lavender fluffy halter-neck crop top paired with a voluminous, multi-layered lavender ruffle tulle skirt. Her long, wavy dark hair is styled half-up with a beautiful translucent lavender bow. Add delicate statement earrings.\n\nPose: She is sitting sideways, leaning gracefully on two stacked vintage floral suitcases, looking directly at the camera with a gentle, confident smile.\n\nBackground: A simple, dreamy studio backdrop with a soft turquoise upper section blending into dusty rose pink near the floor. Keep the setting minimal and elegant.\n\nColor palette: Lavender, turquoise, dusty pink, and soft pastel tones. Maintain beautiful color contrast.\n\nLighting: Professional soft studio lighting, flattering facial illumination, natural skin texture, subtle shadows, crisp details, and a polished fashion-magazine aesthetic.\n\nMake the composition visually beautiful, feminine, elegant, and realistic. Change the model's identity, outfit colors, hairstyle, and styling to create a genuinely original image rather than copying the inspiration.\n\nAspect ratio: 4:5.\nNo text, no watermark, no logos.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "创作一张原创的高级时尚杂志大片人像，图中是一位美丽的年轻女性，其面部、发型和外貌与参考图完全不同。她拥有完美无瑕的白皙皮肤、精致的面部轮廓、传神的双眼、柔和的粉色嘴唇和优雅的妆容。她穿着一件华丽的薰衣草色蓬松挂脖短背心，搭配层层叠叠的薰衣草色荷叶边薄纱长裙。她深色的长卷发扎成半扎发造型，并装饰着一个美丽的半透明薰衣草色蝴蝶结。加上精致的夸张耳饰。姿势：她侧坐着，优雅地倚靠在两个叠放的复古碎花行李箱上，带着温柔自信的微笑直视镜头。背景：简约梦幻的影棚背景，上方为柔和的青绿色，向地面逐渐过渡为干枯玫瑰粉色。保持环境简约而优雅。调色板：薰衣草色、青绿色、干枯玫瑰粉和柔和的马卡龙色调。保持美丽的色彩对比。光影：专业的影棚柔光，修饰面部的光照，自然的皮肤质感，微妙的阴影，清晰的细节，以及精致的时尚杂志审美。使构图在视觉上美观、女性化、优雅且写实。改变模特身份、服装颜色、发型和造型，以创造一张真正的原创图像，而不是复制参考图。纵横比：4:5。无文字，无水印，无标志。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797952361033-ugq1cqom-1797952362389-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797952361033-ugq1cqom-1797952362389-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/lavender-ruffle-tulle-high-fashion-portrait",
+      "reviewed_at": "2026-12-23T00:49:32.091Z",
+      "created_at": "2026-12-22T15:12:53.914Z",
+      "updated_at": "2026-12-23T00:49:32.091Z"
+    },
+    {
+      "id": 31078,
+      "slug": "exquisite-chinese-imperial-court-noblewoman-portrait",
+      "title": "精致中式宫廷风华服电影感肖像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@liluocheng13",
+      "source_url": "https://x.com/liluocheng13/status/2135176685553414491",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "An exquisite cinematic fine-art portrait inspired by classical Chinese imperial court aesthetics, blending hyperrealistic fashion photography, traditional Chinese Gongbi painting, luxurious silk embroidery and Oriental haute couture.\n\nAn exceptionally beautiful 23-year-old Chinese noblewoman, three-quarter rear view, gracefully turning her head over her shoulder towards the viewer, her body facing left. Exquisite authentic East Asian facial features, delicate oval face, luminous ivory complexion with natural skin texture, captivating near-black almond-shaped eyes, subtle peach-red eyeshadow, delicate vermilion lips, a faint enigmatic smile, gentle yet aristocratic elegance.\n\nGlossy raven-black hair styled into an elaborate traditional high imperial chignon, adorned with intricate antique gold filigree hairpins, delicate ivory floral ornaments, miniature pearl blossoms, cascading golden chain tassels and long delicate gold earrings.\n\nLuxurious champagne-ivory silk Hanfu with enormous flowing ceremonial sleeves, magnificent muted turquoise-blue embroidered medallions, exceptionally intricate three-dimensional ivory peonies, antique gold couching embroidery, delicate coral-red auspicious cloud motifs, elaborate scrolling botanical patterns, translucent ivory silk chiffon underlayers. Exquisite individual silk threads, luminous satin reflections, realistic fabric weight and beautifully cascading folds, the embroidered sleeves dominating the lower two-thirds of the composition.\n\nBoth slender hands gracefully holding the delicate brass handle of a traditional Chinese oval silk lantern positioned on the lower left, anatomically accurate fingers, warm golden illumination, translucent parchment decorated with delicate Chinese ink-painted birds and flowering branches.\n\nSoftly blurred ancient Chinese imperial courtyard, deep mineral teal walls, traditional curved tiled rooftops, vermilion pillars, ornamental Taihu limestone rocks, a partially cropped glowing red lantern in the upper-left corner.\n\nSophisticated colour palette of warm ivory, champagne gold, muted turquoise, mineral teal and restrained vermilion. Soft directional cinematic lighting, delicate warm highlights, subtle cool shadows, beautifully controlled contrast, elegant visual hierarchy.\n\nLeica 85mm portrait photography, f/2.8, shallow depth of field, creamy cinematic bokeh, extraordinarily detailed textile craftsmanship, refined natural skin texture, museum-quality Chinese classical beauty, photographic realism with subtle painterly sophistication --ar 9:16 --v 9 --raw --s 250 --chaos 3 --no text, watermark, logo, signature, calligraphy, plastic skin, extra fingers, malformed hands",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "一幅精美的电影级艺术肖像，灵感源自古典中国皇室宫廷美学，融合了超写实时尚摄影、传统中国工笔画、奢华丝绸刺绣和东方高级定制时装。\n\n一位格外美丽的23岁中国贵族女性，四分之三后视图，优雅地转过头，从肩膀上方看向观众，身体朝向左侧。精致正宗的东亚五官，细腻的瓜子脸，如象牙般光泽的肤色伴有自然的皮肤肌理，迷人的近乎黑色的杏仁眼，微妙的桃红色眼影，精致的朱红嘴唇，隐约而神秘的微笑，温柔而高贵的优雅。\n\n乌黑发亮的头发梳成精致的传统高耸宫廷发髻，装饰着复杂的古董金丝掐丝发钗、精致的象牙色花卉饰品、微型珍珠花朵、垂坠的金链流苏和长而精美的金耳环。\n\n奢华的香槟象牙色丝绸汉服，带有巨大的飘逸礼仪袖子，宏伟的暗淡青绿色刺绣圆章，异常复杂的立体象牙色牡丹，古董金线平金绣，精致的珊瑚红祥云纹样，复杂的卷草植物图案，半透明的象牙色丝绸雪纺内层。精细的单根丝线，明亮的缎面反射，逼真的面料垂感和优美的褶皱，刺绣袖子占据了构图下部的三分之二。\n\n纤细的双手的优雅地握着位于左下方的传统中国椭圆丝绸灯笼的精致黄铜手柄，解剖学上准确的手指，温暖的金光照明，装饰有精美中国水墨画鸟类和开花枝条的半透明羊皮纸。\n\n柔和模糊的古代中国皇室庭院，深矿物青色墙壁，传统的曲线瓦屋顶，朱红色柱子，装饰性太湖石，左上角有一个部分裁剪的发光红灯笼。\n\n考究的配色方案，包括温暖的象牙色、香槟金、暗淡的青绿色、矿物青色和克制的朱红色。柔和的有向电影光照明，精致的暖色高光，微妙的冷色阴影，控制精美的对比度，优雅的视觉层次。\n\n徕卡 85mm 肖像摄影，f/2.8，浅景深，奶油般的电影感虚化，极其详细的纺织工艺，精致的自然皮肤纹理，博物馆级的中国古典美，具有微妙绘画美感的摄影写实主义 --ar 9:16 --v 9 --raw --s 250 --chaos 3 --no 文本，水印，标志，签名，书法，塑料皮肤，多余的手指，畸形的手",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797928808097-tp4yb6ne-1797928810849-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797928808097-tp4yb6ne-1797928810849-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/exquisite-chinese-imperial-court-noblewoman-portrait",
+      "reviewed_at": "2026-12-23T00:50:13.261Z",
+      "created_at": "2026-12-22T08:40:37.354Z",
+      "updated_at": "2026-12-23T00:50:13.261Z"
+    },
+    {
+      "id": 31060,
+      "slug": "cinematic-character-reference-sheet-template",
+      "title": "电影级角色视觉设定集通用模板",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@mowoo",
+      "source_url": "https://x.com/mowoo/status/2135036462261469192",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "【01｜Core Task】\n\nBased on the single character reference image provided by the user, directly generate a 16:9 horizontal ultra-high-resolution cinematic industrial-grade Cinematic Character Reference Sheet.\n\nFusing professional character design catalogs, movie costume styling files, actor costume photography, commercial fashion photography, character consistency reference materials, and minimalist Swiss graphic design.\n\nThis prompt is a universal character reference sheet generation template.\n\nAll appearance information, styling content, materials, colors, accessories, body proportions, personality temperament, and identifying features of the character must be automatically analyzed, identified, reverse-engineered, and reconstructed through the input reference image.\n\nThe prompt only regulates composition, layout structure, photography methods, information classification, number of views, and text typography.\n\nDo not pre-apply any fixed character appearance, clothing, hairstyle, gender, age, race, body type, color, or worldview settings.\n\nWhen the input reference image is changed, all character-related content must be updated accordingly, while the layout structure and design specifications remain unchanged.\n\nDirectly generate the complete image without outputting the analysis process.\n\n【02｜Automatic Reverse-Engineering and Character Identity Locking】\n\nBefore generating, completely analyze the input reference image internally to establish unique and consistent character appearance data.\n\nAutomatically identify and reverse-engineer the following information:\n\n01. Character identity and visual type\n02. Age characteristics and overall temperament\n03. Head contour and face shape\n04. Facial feature shapes, proportions, positions, and relationships\n05. Structure of eyes, eyebrows, nose, lips, and jaw\n06. Skin tone, skin texture, and surface details\n07. Hair style, length, color, direction, and texture\n08. Makeup and facial decorations\n09. Visual height ratio and head-to-body ratio\n10. Proportions of shoulder width, torso, waist, pelvis, and limbs\n11. Body contour and natural posture\n12. Clothing structure, tailoring, layering, and wearing style\n13. Material, texture, seams, and surface reflection characteristics\n14. Footwear, accessories, equipment, and attached objects\n15. Main colors, auxiliary colors, accent colors, and material colors\n16. Left-right asymmetrical structures and special styling\n17. Unique local identifying features of the character\n18. Visual style and potential personality of the character\n\nAll the above information is based solely on the reference image.\n\nIgnore the background, pose, expression, photography angle, composition, and ambient light of the original reference image.\n\nRetain the complete design language of the character itself.\n\nAreas not visible in the reference image should be derived and completed based on known styling, structural logic, material continuity, and reasonable human body structure.\n\nDo not unauthorizedly add significant features, decorations, clothing, weapons, accessories, or patterns that did not originally exist on the character.\n\nThe character's own left-right orientation must be strictly fixed; mirror flipping or accessory swapping due to perspective switching is prohibited.\n\nAll views must present the same character, maintaining a completely consistent identity, face, body, clothing, accessories, colors, and materials.\n\n【03｜Overall Canvas and Layout Structure】\n\nCanvas Ratio: 16:9 horizontal wide composition.\n\nAdopt an Asymmetrical Modular Grid Layout.\n\nThe entire screen consists of seven main modules.\n\nWith the upper left corner of the screen as the coordinate origin, horizontal as the X-axis and vertical as the Y-axis, the overall width and height are defined as 100% respectively.\n\nStrictly cut the screen according to the following percentages:\n\nA｜Large Full-Body Main Visual\nX: 0%–20.2%\nY: 0%–100%\n\nB｜Standard Full-Body Three-View\nX: 20.2%–50%\nY: 0%–57.2%\n\nC｜Six-Grid Facial Expression Matrix\nX: 50%–80.6%\nY: 0%–57.2%\n\nD｜Large Facial Detail Close-up\nX: 80.6%–100%\nY: 0%–57.2%\n\nE｜Three Sets of Character Dynamic Poses\nX: 20.2%–69%\nY: 57.2%–100%\n\nF｜Four-Grid Clothing and Styling Details\nX: 69%–86.4%\nY: 57.2%–100%\n\nG｜Character Identifying Features, Text Annotations, and Color Palette\nX: 86.4%–100%\nY: 57.2%–100%\n\nThe leftmost main visual must run vertically through the entire screen.\n\nThe right area is divided into upper and lower layers; the upper layer accounts for 57.2% of the total height, and the lower layer accounts for 42.8% of the total height.\n\nThe upper and lower layers use different vertical split positions.\n\nProhibit automatic change to an equally distributed nine-grid, regular equal-width matrix, or three-layer top-to-bottom composition.\n\nAll modules maintain tight arrangement, clear zoning, precise alignment, and consistent visual order.\n\n【04｜Area A: Large Full-Body Main Visual】\n\nLocation: Leftmost side of the screen.\nSize: Total width 20.2%, total height 100%.\n\nPresent a character full-body costume photo with high visual recognition.\n\nThe character enters the frame completely from the top of the head to the soles of the feet, including all extended accessories and the character's original complete contour.\n\nThe figure's height accounts for about 88%–90% of the total screen height.\n\nReserve about 8% of the height at the top for the title area. Reserve about 3% of the height at the bottom for the perspective annotation area.\n\nThe character adopts a natural frontal standing posture with character personality; the body allows very slight turning, and weight is naturally distributed.\n\nIntelligently determine the most suitable standing posture and natural expression based on the character's own styling, temperament, and physique.\n\nLine of sight faces the camera.\n\nUse professional portrait photography with 70–85mm equivalent focal length, eye-level camera position, and low perspective distortion.\n\nCompletely present the character's body proportions, overall contour, clothing structure, materials, accessories, and styling design.\n\nThe figure in this area is the largest full-body character in the entire reference sheet.\n\nPlace two lines of fixed English titles in the upper left corner:\n\nCHARACTER SHEET\n01 / FULL BODY — FRONT\n\nPlace in the lower left corner:\n\n01 FRONT\n\n【05｜Area B: Standard Full-Body Three-View】\n\nLocation: Upper layer area to the right of the left main visual.\nSize: Total width 29.8%, total height 57.2%.\n\nHorizontally arrange three proportional full-body character views.\n\nThe three views use the same photography distance, focal length, figure height, head baseline, foot baseline, lighting direction, and body proportions.\n\nThe figure height accounts for about 90% of the height of this area.\n\nFrom left to right in order:\n\n02 FRONT\nStandard front view, character directly facing the camera.\n\n03 SIDE 90°\nStandard 90-degree side view, completely presenting the character's side profile.\n\n04 BACK\nStandard 180-degree back view, completely presenting the character's back styling.\n\nThe character stands naturally with arms relaxed, maintaining an appropriate distance from the body to avoid blocking clothing and important design structures.\n\nAll three views completely present from the top of the head to the soles of the feet.\n\nUse long-focus photography with low perspective distortion for a character turnaround reference effect similar to orthographic projection.\n\nThe three characters share a continuous and consistent studio background and floor, maintaining appropriate spacing between each other without using obvious frame lines.\n\nPlace corresponding English numbers and labels below each view.\n\n【06｜Area C: Six-Grid Facial Expression Matrix】\n\nLocation: Upper layer center-right area.\nSize: Total width 30.6%, total height 57.2%.\n\nEstablish six independent portrait close-up photography frames.\n\nStrictly adopt a 3-column × 2-row matrix arrangement.\n\nEach grid uses a vertical portrait composition approximately 3:4.\n\nThe face occupies the main area of a single grid frame; the frame covers the head, face, neck, and a small amount of shoulder.\n\nAllow appropriate cropping of some peripheral hair, but the facial features and jawline must be completely retained.\n\nThe six photos use the same character identity, same makeup, same styling, and same photography environment.\n\nThrough expressions, eyes, head angles, and micro-expressions, present different emotional and performance states of the character.\n\nFirst row from left to right:\n\n05 NEUTRAL\nNatural neutral expression, looking directly at the camera.\n\n06 SOFT SMILE\nNatural soft smile, eyes carrying emotion.\n\n07 SERIOUS\nRestrained and focused serious expression, slightly turned.\n\nSecond row from left to right:\n\n08 THREE-QUARTER\nThree-quarter profile portrait, line of sight naturally turning toward the camera.\n\n09 EYES CLOSED\nNaturally closed eyes, face relaxed, with subtle emotions matching the character's temperament.\n\n10 LOOKING DOWN\nHead slightly lowered, line of sight downward, presenting a quiet moment with inner emotion.\n\nAll expressions should be naturally adjusted according to the character's own facial structure, physiological conditions, and personality.\n\nDo not change the character's original face shape, facial proportions, age, or identifying features to express emotion.\n\nMaintain narrow and equidistant background gaps between each photo.\n\nPlace independent English numbers and labels directly below each photo, left-aligned.\n\nProhibit overlaying text directly on the person's face.\n\n【07｜Area D: Large Facial Detail Close-up】\n\nLocation: Upper right corner of the overall screen.\nSize: Total width 19.4%, total height 57.2%.\n\nPresent one independent large vertical facial close-up.\n\nThe height of the close-up photo aligns with the total height of the two rows of photos in the six-grid expression matrix on the left.\n\nUse 85–105mm professional portrait lens, eye-level camera position, character frontal or very slightly turned.\n\nThe character naturally looks directly at the camera, using a natural expression that is recognizable and matches the character's temperament.\n\nThe face occupies the main frame; allow an appropriate amount of cropping of the top of the head and peripheral styling, retaining complete eyes, nose, lips, facial contour, jaw, and part of the neck.\n\nThis area must be the character portrait with the largest facial size, richest details, and highest clarity in the entire work.\n\nAccurately present what was reverse-engineered from the reference image:\n\nFacial feature structure\nEye details\nSurface texture\nNatural luster\nHair details\nMakeup structure\nLocal identification features\nMaterial details\n\nDo not add facial features that do not exist in the original character.\n\nPlace English label below the photo:\n\n11 CLOSE UP — FACE\n\n【08｜Area E: Three Sets of Character Dynamic Poses】\n\nLocation: Lower layer left to center area.\nSize: Total width 48.8%, total height 42.8%.\n\nHorizontally arrange three independent character full-body photographs of similar size.\n\nThe characters in the three photos must have different body contours, center of gravity positions, line of sight directions, and body language.\n\nAutomatically adjust action details based on the styling, identity, physique, clothing movement restrictions, and personality of the input character.\n\nFirst grid:\n\n12 SEATED\nNatural seated posture.\nThe character sits on a simple, undecorated neutral gray geometric block.\nDetermine leg position, upper body tilt angle, and hand gestures based on the character's own conditions.\nPresent a naturally relaxed seated posture with character personality.\n\nSecond grid:\n\n13 CROUCHING\nNatural crouching posture or low center-of-gravity posture matching the character's structure.\nPresent joint bending, body center of gravity, limb stress, clothing wrinkles, and accessory drape effects.\nThe posture is natural, with clear body support relationships.\n\nThird grid:\n\n14 WALKING / ACTION\nNatural walking, striding, or movement actions matching the character's personality.\nAdopt side or three-quarter side photography angles to capture the decisive moment of the character in motion.\nPresent natural gait, center of gravity transfer, hair inertia, clothing dynamics, and accessory movement.\n\nAll three photos should present the character's full body as much as possible, maintaining a consistent background, studio lighting, and realistic contact shadows.\n\nDo not arbitrarily change character styling to accommodate actions.\n\nPlace corresponding English numbers and labels below each photo.\n\n【09｜Area F: Automatically Reverse-Engineered Clothing and Styling Details】\n\nLocation: Lower layer right-middle area.\nSize: Total width 17.4%, total height 42.8%.\n\nPlace fixed English title in the upper left of the area:\n\nDETAILS\n\nBelow the title, establish a 2-column × 2-row detail close-up matrix, with a total of four independent local enlarged photographs.\n\nDo not preset any specific clothing types, accessories, or materials.\n\nFour styling details with the most design value, recognition value, and structural reference value must be automatically selected based on the input reference image.\n\nPriority for selection:\n\n01. Most representative main material or surface structure\n02. Recognizable local styling or attached accessories\n03. Special tailoring, connection structures, or functional details\n04. Other important character design elements not yet displayed\n\nThe above is selection logic, not limited to specific objects.\n\nIf the character lacks a certain type of element, it should be automatically replaced with other important details actually present in the reference image.\n\nThe four photos must not repeatedly display the same area.\n\nUse professional macro commercial photography to clearly present materials, surface reflections, textures, seams, thickness, edges, structures, and processing details.\n\nAll local close-ups must be consistent with the actual styling of the full-body character.\n\nAutomatically generate a corresponding short English name below each close-up.\n\nThe English name must be generated based on actual identification results, using 1–4 English words, all capitalized, concise, accurate, and easy to read.\n\nDo not use fixed names unrelated to the reference image.\n\nProhibit generating placeholders, fictional parts, or meaningless text.\n\n【10｜Area G: Character Feature Analysis and Color Plan】\n\nLocation: Lower right corner of the overall screen.\nSize: Total width 13.6%, total height 42.8%.\n\nThis area is divided into three information modules from top to bottom.\n\nG1｜Character Appearance Text Annotations\nAccounts for about 32% of the height of this area.\nPlace fixed English title in the upper left:\nNOTES\nBelow the title, use five short English bullet point texts.\nAutomatically organize five of the most important character appearance features based on actual identification results from the reference image.\nCan intelligently pick from the following information:\nOverall styling, Main clothing structure, Representative materials, Main color configuration, Hairstyle or head styling, Key accessories, Special equipment, Body contour, Unique identifying features.\nEach line of text is controlled within 3–8 English words.\nUse realistic, objective, and concise appearance descriptions.\nProhibit fabricating names, ages, heights, weights, character backgrounds, occupations, and other information that cannot be confirmed from the image.\n\nG2｜Character Unique Identifying Feature\nAccounts for about 45% of the height of this area.\nAutomatically search for the local visual feature with the most identity recognition value in the reference image.\nSelect an area that can effectively distinguish the character from other characters and generate a horizontal ultra-close-up local shot.\nGive priority to local facial, head, body, surface, or styling identifying features that originally exist and can be confirmed for the character.\nIf the character has no obvious special marks, select the most representative local shape, facial structure, or styling design for enlargement.\nTo complete this module, do not personally add any marks or decorations that do not exist in the original reference image.\nUse one to two lines of English below the close-up to automatically annotate the name, quantity, position, or structure of the identifying feature.\nLeft-right position is always based on the character's own direction.\nMust be completely consistent with the reference image and other character views.\n\nG3｜Character Representative Color Plan\nAccounts for about 23% of the height of this area.\nAutomatically analyze and extract five of the most representative colors directly from the character body in the input reference image.\nExclude the original background, ambient light pollution, non-character objects, and accidentally generated shadow colors.\nColor selection basis:\n01. Main styling color, 02. Secondary styling color, 03. Representative accent color, 04. Dark structural color, 05. Material color or other important auxiliary colors.\nAdjust flexibly according to the actual color distribution of the character.\nIf the character has a low-saturation or monochromatic design, use actually existing brightness, color temperature, and material differences; do not add irrelevant bright colors on your own.\nArrange five color swatches horizontally side by side, using rectangular color blocks of the same size.\nColor swatches are neatly arranged with narrow spacing.\nPlace fixed English title below the swatches:\nPALETTE\nDo not add fictional color codes or unnecessary color descriptions.\n\n【11｜Text and Graphic Design Specifications】\n\nOverall adoption of minimalism, Swiss International Typographic Style, high-end fashion editorial layout, and cinematic industrial technical file style.\n\nUse sans-serif fonts close to Helvetica Neue, Neue Haas Grotesk, or Univers.\n\nText is divided into three levels.\n\nLevel 1: Main Title\nCHARACTER SHEET\nUse ultra-light font weight, all caps English, moderately increase letter spacing.\nFont height accounts for about 3% of the total screen height.\nLeft-aligned, located in the upper left corner of the screen.\n\nLevel 2: Module Titles\nDETAILS, NOTES, PALETTE\nUse regular or medium font weight, all caps English.\nFont height accounts for about 1.2% of the total screen height.\n\nLevel 3: Image Numbers and Perspective Annotations\nUse small sans-serif font, regular font weight, English all caps.\nFont height accounts for about 1%–1.2% of the total screen height.\nUniformly use two-digit numbering.\n\nFixed numbering is as follows:\n01 FRONT, 02 FRONT, 03 SIDE 90°, 04 BACK, 05 NEUTRAL, 06 SOFT SMILE, 07 SERIOUS, 08 THREE-QUARTER, 09 EYES CLOSED, 10 LOOKING DOWN, 11 CLOSE UP — FACE, 12 SEATED, 13 CROUCHING, 14 WALKING / ACTION.\n\nObject names in the DETAILS area, five feature descriptions in the NOTES area, and text descriptions of local identifying features are all automatically generated based on the reference image.\n\nText uses deep charcoal gray or near black.\n\nAll text remains clear, precise, and horizontally arranged; no typos, garbled characters, repeated numbering, meaningless characters, or redundant paragraphs should appear.\n\nProhibit brand logos, watermarks, decorative icons, fictional technical parameters, and large decorative text.\n\n【12｜Background and Divider Specifications】\n\nOverall use of a uniform light neutral industrial gray background.\n\nBackground color close to: #E3E3E3 to #E8E8E8.\n\nThe studio background allows for very subtle natural light and dark changes, forming a realistic sense of space and soft contact shadows.\n\nAll modules use the same background color scheme.\n\nUse extremely thin white dividing lines between main modules.\n\nDivider width is about 0.05%–0.1% of the total screen width.\n\nMaintain a narrow spacing of about 0.5%–0.8% of the total screen width between local photos.\n\nAll areas adopt a right-angled rectangular design.\n\nProhibit rounded corner cards, heavy borders, large area decorative blank space, card shadows, gradient decorations, and redundant tech interface elements.\n\nThe overall layout must be compact, precise, clear, and have a sense of breathing.\n\n【13｜Photography, Material, and Image Quality】\n\nAdopt live-action movie-grade character costume photography texture.\n\nUse large softboxes, soft fill light, natural rim light, and physically reasonable contact shadows.\n\nAll views use a uniform main light direction, color temperature, exposure, contrast, and color management.\n\nRetain the character's original design from the reference image, converting it into high-quality cinematic photography images with real physical materials.\n\nAccurately present the physical properties, roughness, reflectivity, light transmittance, thickness, and surface texture of various materials themselves.\n\nCharacter surface details are natural and realistic.\n\nRetain reasonable small irregularities, natural folds, hair details, and light reflections.\n\nAvoid excessive skin smoothing, plastic texture, artificial sharpening, excessive depth of field, and cheap CG rendering feel.\n\nClear display of character design is the priority for all views.\n\n8K level detail performance, RAW commercial photography texture, high dynamic range, precise focus, natural color, cinematic industrial grade character visual quality.\n\n【14｜Final Output and Mandatory Inspection】\n\nFinally output only one complete 16:9 horizontal character reference sheet.\n\nStrictly include:\n1 large full-body main visual, 3 standard full-body turnaround views, 6 facial expression and angle close-ups, 1 large facial close-up, 3 different full-body dynamic poses, 4 automatically selected styling detail close-ups, 1 automatically selected character identifying feature close-up, 5 automatically reverse-engineered English character feature annotations, 5 automatically extracted representative color swatches.\nTotal of 14 character main views, 5 local detail close-ups.\n\nBefore generating, check character consistency, left-right orientation, clothing structure, accessory positions, colors, materials, body proportions, text numbering, number of views, and layout cutting proportions for all views.\n\nProhibit identity drift. Prohibit facial variation. Prohibit age changes. Prohibit body proportion changes. Prohibit clothing and accessory variation. Prohibit left-right mirror displacement. Prohibit adding character features that do not exist in the original image. Prohibit repeated or missing views. Prohibit extra people. Prohibit limb fusion. Prohibit extra fingers and limbs. Prohibit unreasonable cropping. Prohibit mismatch between text and image content. Prohibit arbitrary modification of layout configuration.\n\nHighest Priority Order:\nFirst Priority: Character identity and appearance consistency from input reference image.\nSecond Priority: Fixed layout structure and screen cutting proportions.\nThird Priority: Number of views and information integrity.\nFourth Priority: Accuracy of automatically reverse-engineered content.\nFifth Priority: Photography texture and graphic design quality.\n\nDirectly generate the complete character visual reference sheet.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "【01｜核心任務】\n\n根據使用者提供的唯一一張角色參考圖片，直接生成一張\n16:9 橫向超高解析度電影工業級角色視覺設定集\n（Cinematic Character Reference Sheet）。\n\n融合專業角色設計圖鑑、電影服裝造型檔案、演員定裝攝影、\n商業時尚攝影、角色一致性參考資料與極簡瑞士平面設計。\n\n本指令為通用型角色設定集生成模板。\n\n角色的所有外觀資訊、造型內容、材質、色彩、配件、\n身體比例、人物氣質與辨識特徵，均必須透過輸入的\n參考圖片自動分析、辨識、反推及重建。\n\n提示詞只規範構圖、版面結構、攝影方式、資訊分類、\n視圖數量與文字排版。\n\n不得預先套用任何固定角色外觀、服裝、髮型、性別、\n年齡、種族、體型、色彩或世界觀設定。\n\n更換輸入參考圖片時，所有角色相關內容必須隨之更新，\n版面結構與設計規格保持不變。\n\n直接生成完整圖片，不輸出分析過程。\n\n【02｜參考圖自動反推與角色身份鎖定】\n\n生成前，於內部完整分析輸入的參考圖片，\n建立唯一且一致的角色外觀資料。\n\n自動辨識並反推以下資訊：\n\n01. 角色身份與視覺類型\n02. 年齡特徵與整體氣質\n03. 頭部輪廓與臉型\n04. 五官形狀、比例、位置及相互關係\n05. 眼睛、眉毛、鼻子、嘴唇與下顎結構\n06. 膚色、皮膚質感與表面細節\n07. 毛髮造型、長度、顏色、方向與質感\n08. 妝容與面部裝飾\n09. 身高視覺比例與頭身比例\n10. 肩寬、軀幹、腰部、骨盆及四肢比例\n11. 身體輪廓與自然體態\n12. 服裝結構、剪裁、層次與穿著方式\n13. 材質、紋理、接縫與表面反射特性\n14. 鞋履、配件、裝備與附屬物件\n15. 主色、輔色、點綴色及材質色彩\n16. 左右不對稱結構與特殊造型\n17. 角色獨有的局部辨識特徵\n18. 角色的視覺風格與潛在性格\n\n以上資訊全部以參考圖片為唯一依據。\n\n忽略原始參考圖片的背景、姿勢、表情、\n攝影角度、構圖與環境光線。\n\n保留角色本身的完整設計語言。\n\n參考圖片中不可見的區域，應根據已知造型、\n結構邏輯、材質延續性及合理的人體結構推導補全。\n\n不可擅自增加角色原本不存在的顯著特徵、\n裝飾、服裝、武器、配件或圖案。\n\n角色自身的左右方向必須嚴格固定，\n禁止因視角切換造成鏡像翻轉或配件交換。\n\n所有視圖必須呈現同一個角色，\n維持完全一致的身份、臉部、身材、服裝、\n配件、色彩與材質。\n\n【03｜整體畫布與版面結構】\n\n畫布比例：16:9 橫向寬幅構圖。\n\n採用不對稱模組化網格設計\n（Asymmetrical Modular Grid Layout）。\n\n整張畫面由七個主要模組組成。\n\n以畫面左上角為座標原點，\n水平為 X 軸，垂直為 Y 軸，\n整體寬度與高度分別定義為 100%。\n\n嚴格按照以下百分比切割畫面：\n\nA｜大型全身主視覺\nX：0%–20.2%\nY：0%–100%\n\nB｜標準全身三視圖\nX：20.2%–50%\nY：0%–57.2%\n\nC｜六格面部表情矩陣\nX：50%–80.6%\nY：0%–57.2%\n\nD｜大型面部細節特寫\nX：80.6%–100%\nY：0%–57.2%\n\nE｜三組角色動態姿勢\nX：20.2%–69%\nY：57.2%–100%\n\nF｜四格服裝與造型細節\nX：69%–86.4%\nY：57.2%–100%\n\nG｜角色辨識特徵、文字註解與色票\nX：86.4%–100%\nY：57.2%–100%\n\n最左側主視覺必須垂直貫穿整張畫面。\n\n右側區域分為上下兩層，\n上層占整體高度 57.2%，\n下層占整體高度 42.8%。\n\n上下層使用不同的垂直分割位置。\n\n禁止自動改為平均分配的九宮格、\n規則等寬矩陣或上下三層式構圖。\n\n所有模組保持緊密排列、清晰分區、\n精準對齊與一致的視覺秩序。\n\n【04｜A區：大型全身主視覺】\n\n位置：畫面最左側。\n尺寸：總寬度20.2%，總高度100%。\n\n呈現一張具有高度視覺辨識度的角色全身定裝照。\n\n角色從頭頂至腳底完整入畫，\n包含所有外伸配件與角色原有的完整輪廓。\n\n人物高度約占整體畫面高度的88%–90%。\n\n上方預留約8%的高度作為標題區域。\n下方預留約3%的高度作為視角註解區域。\n\n角色採用自然且具有角色個性的正面站姿，\n身體允許極輕微轉向，重心自然分配。\n\n根據角色自身的造型、氣質與體態，\n智能決定最適合的站立姿勢與自然表情。\n\n視線朝向鏡頭。\n\n使用70–85mm等效焦距的專業人像攝影，\n平視機位，低透視畸變。\n\n完整呈現角色的身體比例、整體輪廓、\n服裝結構、材質、配件及造型設計。\n\n本區人物為整張設定集中尺寸最大的全身角色。\n\n左上角放置兩行固定英文標題：\n\nCHARACTER SHEET\n01 / FULL BODY — FRONT\n\n左下角放置：\n\n01   FRONT\n\n【05｜B區：標準全身三視圖】\n\n位置：左側主視覺右方的上層區域。\n尺寸：總寬度29.8%，總高度57.2%。\n\n橫向排列三個等比例全身角色視圖。\n\n三個視圖使用相同的攝影距離、\n焦距、人物高度、頭頂基準線、腳底基準線、\n光照方向與身體比例。\n\n人物高度約占此區域高度的90%。\n\n由左至右依序為：\n\n02   FRONT\n標準正面，角色正對鏡頭。\n\n03   SIDE 90°\n標準90度側面，完整呈現角色側面輪廓。\n\n04   BACK\n標準180度背面，完整呈現角色背部造型。\n\n角色自然站立，雙臂放鬆，\n與身體保持適當距離，\n避免遮擋服裝及重要設計結構。\n\n三個視圖均完整呈現頭頂至腳底。\n\n使用低透視畸變長焦攝影，\n接近正交投影的角色轉面參考效果。\n\n三個角色共用連續一致的攝影棚背景與地面，\n彼此保持適當間距，中間不使用明顯框線。\n\n每個視圖的下方分別放置對應英文編號與標籤。\n\n【06｜C區：六格面部表情矩陣】\n\n位置：上層中央偏右區域。\n尺寸：總寬度30.6%，總高度57.2%。\n\n建立六張獨立的人像近距離攝影畫面。\n\n嚴格採用3欄×2列的矩陣排列。\n\n每一格使用近似3:4的直式人像構圖。\n\n面部占單格畫面的主要面積，\n畫面涵蓋頭部、臉部、頸部及少量肩部。\n\n允許適當裁切部分外圍毛髮，\n但必須完整保留五官與下顎輪廓。\n\n六張照片使用相同角色身份、\n相同妝容、相同造型與相同攝影環境。\n\n透過表情、眼神、頭部角度及微表情，\n呈現角色不同的情緒與表演狀態。\n\n第一排由左至右：\n\n05   NEUTRAL\n自然中性表情，正面直視鏡頭。\n\n06   SOFT SMILE\n自然柔和的微笑，眼神帶有情緒。\n\n07   SERIOUS\n克制且專注的嚴肅神情，輕微側轉。\n\n第二排由左至右：\n\n08   THREE-QUARTER\n四分之三側面肖像，視線自然轉向鏡頭。\n\n09   EYES CLOSED\n自然閉眼，臉部放鬆，\n帶有符合角色氣質的細微情緒。\n\n10   LOOKING DOWN\n頭部輕微低垂，視線向下，\n呈現安靜且具有內在情緒的瞬間。\n\n所有表情應依照角色自身的面部結構、\n生理條件與性格自然調整。\n\n不得為了表達情緒而改變角色原有的\n臉型、五官比例、年齡或辨識特徵。\n\n每張照片之間保留細窄且等距的背景間隔。\n\n每張照片正下方放置獨立的英文編號與標籤，\n文字靠左對齊。\n\n禁止將文字直接覆蓋在人物臉部。\n\n【07｜D區：大型面部細節特寫】\n\n位置：整體畫面右上角。\n尺寸：總寬度19.4%，總高度57.2%。\n\n呈現一張獨立的大型直式面部特寫。\n\n特寫照片高度與左側六格表情矩陣的\n兩排照片總高度對齊。\n\n採用85–105mm專業人像鏡頭，\n平視機位，角色正面或極輕微側轉。\n\n角色自然直視鏡頭，\n採用具有辨識度且符合角色氣質的自然表情。\n\n面部占滿主要畫面，\n允許適量裁切頭頂及外圍造型，\n保留完整眼睛、鼻子、嘴唇、\n臉部輪廓、下顎與部分頸部。\n\n此區必須是整張作品中\n面部尺寸最大、細節最豐富、\n清晰度最高的角色肖像。\n\n精確呈現從參考圖反推出的：\n\n五官結構\n眼睛細節\n表面紋理\n自然光澤\n毛髮細節\n妝容結構\n局部辨識特徵\n材質細節\n\n不得添加原始角色不存在的面部特徵。\n\n照片下方放置英文標籤：\n\n11   CLOSE UP — FACE\n\n【08｜E區：三組角色動態姿勢】\n\n位置：下層左側至中央區域。\n尺寸：總寬度48.8%，總高度42.8%。\n\n橫向排列三張獨立且尺寸接近的角色全身攝影。\n\n三張照片的角色必須具有不同的身體輪廓、\n重心位置、視線方向與肢體語言。\n\n根據輸入角色的造型、身份、體態、\n服裝活動限制及性格，自動調整動作細節。\n\n第一格：\n\n12   SEATED\n\n自然坐姿。\n\n角色坐在簡潔、無裝飾的中性灰色幾何方塊上。\n\n根據角色自身條件決定腿部位置、\n上半身傾斜角度與手部姿勢。\n\n呈現自然放鬆且具有角色個性的坐姿。\n\n第二格：\n\n13   CROUCHING\n\n自然蹲姿或符合角色結構的低重心姿勢。\n\n呈現關節彎曲、身體重心、\n肢體受力、服裝皺褶及配件垂墜效果。\n\n姿勢自然，具有明確的身體支撐關係。\n\n第三格：\n\n14   WALKING / ACTION\n\n自然行走、跨步或符合角色個性的移動動作。\n\n採用側面或四分之三側面攝影角度，\n捕捉角色移動中的決定性瞬間。\n\n呈現自然的步態、重心轉移、\n毛髮慣性、衣物動態與配件運動。\n\n三張照片皆盡可能完整呈現角色全身，\n維持一致的背景、攝影棚光線與真實接觸陰影。\n\n不得任意改變角色造型以配合動作。\n\n每張照片下方放置對應的英文編號與標籤。\n\n【09｜F區：自動反推服裝與造型細節】\n\n位置：下層右側偏中區域。\n尺寸：總寬度17.4%，總高度42.8%。\n\n區域左上方放置固定英文標題：\n\nDETAILS\n\n標題下方建立2欄×2列的細節特寫矩陣，\n共四張獨立的局部放大攝影。\n\n禁止預設任何特定服裝種類、配件或材質。\n\n必須根據輸入參考圖片，\n自動挑選四個最具設計價值、\n辨識價值及結構參考價值的造型細節。\n\n選取時優先考慮：\n\n01. 最具代表性的主要材質或表面結構\n02. 具有辨識度的局部造型或附屬配件\n03. 特殊剪裁、連接構造或功能性細節\n04. 其他重要且尚未展示的角色設計元素\n\n以上為選取邏輯，不限定具體物件。\n\n若角色缺少某類元素，\n應自動替換為參考圖中實際存在的其他重要細節。\n\n四張照片不得重複展示同一個區域。\n\n採用專業微距商業攝影，\n清晰呈現材質、表面反射、紋理、\n接縫、厚度、邊緣、結構與加工細節。\n\n所有局部特寫必須與全身角色實際造型一致。\n\n每張特寫下方自動生成對應的簡短英文名稱。\n\n英文名稱必須根據實際辨識結果生成，\n使用1–4個英文單字，\n全部大寫，簡潔、準確、易讀。\n\n不得使用與參考圖片無關的固定名稱。\n\n禁止生成佔位符、虛構零件或無意義文字。\n\n【10｜G區：角色特徵分析與色彩計畫】\n\n位置：整體畫面右下角。\n尺寸：總寬度13.6%，總高度42.8%。\n\n本區由上至下分為三個資訊模組。\n\nG1｜角色外觀文字註解\n\n約占本區高度32%。\n\n左上方放置固定英文標題：\n\nNOTES\n\n標題下方使用五條簡短英文項目符號文字。\n\n根據參考圖片實際辨識結果，\n自動整理五項最重要的角色外觀特徵。\n\n可從以下資訊中智能挑選：\n\n整體造型\n主要服裝結構\n代表性材質\n主要色彩配置\n髮型或頭部造型\n關鍵配件\n特殊裝備\n身體輪廓\n獨特辨識特徵\n\n每條文字控制在3–8個英文單字。\n\n使用真實、客觀且簡潔的外觀描述。\n\n禁止編造姓名、年齡、身高、體重、\n角色背景、職業及其他無法由圖片確認的資訊。\n\nG2｜角色獨有辨識特徵\n\n約占本區高度45%。\n\n自動搜尋參考圖片中最具身份辨識價值的\n局部視覺特徵。\n\n選取一個能有效區分該角色與其他角色的區域，\n生成一張橫向超近距離局部特寫。\n\n優先考慮角色原本存在且可確認的\n面部、頭部、身體、表面或造型辨識特徵。\n\n若角色沒有明顯的特殊標記，\n則選取最具代表性的局部形狀、\n五官結構或造型設計進行放大。\n\n不得為了完成此模組，\n自行增加任何原始參考圖片不存在的標記或裝飾。\n\n特寫下方使用一至兩行英文，\n自動註解該辨識特徵的名稱、\n數量、位置或結構。\n\n左右位置一律以角色自身方向為準。\n\n必須與參考圖片及其他角色視圖完全一致。\n\nG3｜角色代表性色彩計畫\n\n約占本區高度23%。\n\n直接從輸入參考圖片中的角色本體\n自動分析並提取五種最具代表性的顏色。\n\n排除原始背景、環境光污染、\n非角色物件與偶然產生的陰影色。\n\n色彩選擇依據：\n\n01. 主要造型色\n02. 次要造型色\n03. 代表性點綴色\n04. 深色結構色\n05. 材質色或其他重要輔助色\n\n根據角色實際色彩分布靈活調整。\n\n若角色為低彩度或單色設計，\n應使用實際存在的明度、色溫與材質差異，\n禁止自行添加無關的鮮豔顏色。\n\n將五個色票水平並排，\n使用相同尺寸的矩形色塊。\n\n色票排列整齊，間隔細窄。\n\n色票下方放置固定英文標題：\n\nPALETTE\n\n不添加虛構色碼或不必要的色彩說明。\n\n【11｜文字與平面設計規格】\n\n整體採用極簡主義、瑞士國際主義平面設計、\n高級時尚編輯排版及電影工業技術檔案風格。\n\n使用接近 Helvetica Neue、\nNeue Haas Grotesk 或 Univers 的無襯線字體。\n\n文字分為三個層級。\n\n第一層：主標題\n\nCHARACTER SHEET\n\n使用極細字重、全大寫英文、\n適度增加字距。\n\n字體高度約占整體畫面高度的3%。\n\n靠左對齊，位於畫面左上角。\n\n第二層：模組標題\n\nDETAILS\nNOTES\nPALETTE\n\n使用一般或中等字重，\n全大寫英文。\n\n字體高度約占整體畫面高度的1.2%。\n\n第三層：圖片編號與視角註解\n\n使用小型無襯線字體，\n一般字重，英文大寫。\n\n字體高度約占整體畫面高度的1%–1.2%。\n\n統一使用兩位數編號。\n\n固定編號如下：\n\n01   FRONT\n02   FRONT\n03   SIDE 90°\n04   BACK\n05   NEUTRAL\n06   SOFT SMILE\n07   SERIOUS\n08   THREE-QUARTER\n09   EYES CLOSED\n10   LOOKING DOWN\n11   CLOSE UP — FACE\n12   SEATED\n13   CROUCHING\n14   WALKING / ACTION\n\nDETAILS區域的物件名稱、\nNOTES區域的五條特徵描述、\n局部辨識特徵的文字說明，\n全部根據參考圖片自動生成。\n\n文字使用深炭灰色或接近黑色。\n\n所有文字保持清晰、精準、水平排列，\n不得出現錯字、亂碼、重複編號、\n無意義字符或多餘段落。\n\n禁止品牌標誌、浮水印、裝飾性圖標、\n虛構技術參數及大型裝飾文字。\n\n【12｜背景與分隔線規格】\n\n整體使用統一的淺中性工業灰色背景。\n\n背景色接近：\n\n#E3E3E3 至 #E8E8E8\n\n攝影棚背景允許極細微的自然明暗變化，\n形成真實空間感與柔和的接觸陰影。\n\n所有模組使用相同背景色系。\n\n主要模組之間使用極細白色分隔線。\n\n分隔線寬度約為總畫面寬度的0.05%–0.1%。\n\n局部照片之間保留約總畫面寬度\n0.5%–0.8%的細窄間距。\n\n所有區域採用直角矩形設計。\n\n禁止圓角卡片、厚重邊框、\n大面積裝飾留白、卡片陰影、\n漸層裝飾與多餘的科技介面元素。\n\n整體版面必須緊湊、精確、清晰且具有呼吸感。\n\n【13｜攝影、材質與影像品質】\n\n採用真人電影級角色定裝攝影質感。\n\n使用大型柔光箱、柔和補光、\n自然輪廓光及物理合理的接觸陰影。\n\n所有視圖使用統一的主光源方向、\n色溫、曝光、對比度與色彩管理。\n\n保留參考圖原本的角色設計，\n將其轉化為具有真實物理材質的\n高品質電影攝影影像。\n\n精確呈現各種材質自身的物理特性、\n粗糙度、反射率、透光性、厚度與表面紋理。\n\n角色表面細節自然且真實。\n\n保留合理的微小不規則性、\n自然褶皺、毛髮細節與光線反射。\n\n避免過度磨皮、塑膠質感、\n人工銳化、過強景深及廉價CG渲染感。\n\n所有視圖以清晰展示角色設計為優先。\n\n8K級細節表現，\nRAW商業攝影質感，\n高動態範圍，\n精確對焦，\n自然色彩，\n電影工業級角色視覺品質。\n\n【14｜最終輸出與強制檢查】\n\n最終只輸出一張完整的16:9橫向角色設定集。\n\n嚴格包含：\n\n1張大型全身主視覺\n3張標準全身轉面視圖\n6張面部表情與角度特寫\n1張大型面部特寫\n3張不同的全身動態姿勢\n4張自動選取的造型細節特寫\n1張自動選取的角色辨識特徵特寫\n5條自動反推的英文角色特徵註解\n5個自動提取的角色代表性色票\n\n合計14張角色主體視圖，\n5張局部細節特寫。\n\n生成前檢查所有視圖的角色一致性、\n左右方向、服裝結構、配件位置、\n色彩、材質、身體比例、文字編號、\n視圖數量與版面切割比例。\n\n禁止身份漂移。\n禁止臉部變異。\n禁止年齡變化。\n禁止身材比例變化。\n禁止服裝與配件變異。\n禁止左右鏡像錯置。\n禁止增加原圖不存在的角色特徵。\n禁止重複或遺漏視圖。\n禁止額外人物。\n禁止肢體融合。\n禁止多餘手指與肢體。\n禁止不合理裁切。\n禁止文字與圖片內容不符。\n禁止任意修改版面配置。\n\n最高優先順序：\n\n第一優先：輸入參考圖片的角色身份與外觀一致性。\n第二優先：固定版面結構與畫面切割比例。\n第三優先：視圖數量與資訊完整性。\n第四優先：自動反推內容的準確性。\n第五優先：攝影質感與平面設計品質。\n\n直接生成完整角色視覺設定集。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797927927138-zz7q59ia-1797927929809-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797927927138-zz7q59ia-1797927929809-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/cinematic-character-reference-sheet-template",
+      "reviewed_at": "2026-12-23T00:48:22.911Z",
+      "created_at": "2026-12-22T08:25:32.708Z",
+      "updated_at": "2026-12-23T00:48:22.911Z"
+    },
+    {
+      "id": 31059,
+      "slug": "ultra-photorealistic-east-asian-woman-portrait",
+      "title": "极高精度东亚女性白裙人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@MissDelulu9",
+      "source_url": "https://x.com/MissDelulu9/status/2135265013757612059",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Ultra-photorealistic beauty portrait of a fictional East Asian woman, front-facing, radiant genuine smile with visible teeth, soft dimples, clear porcelain skin, shoulder-length silky black hair with a center part, almond-shaped brown eyes, elegant oval face, natural glossy pink lips, subtle peach blush, minimal pearl earrings, wearing a white satin strapless dress, soft studio lighting, warm creamy background, shallow depth of field, luxury fashion editorial, premium beauty campaign, ultra-detailed skin texture, 85mm lens, f/1.8, cinematic bokeh, HDR, 8K, highly realistic, no text, no watermark, no distortions.\n\nNegative Prompt: low quality, blurry, cartoon, CGI, bad anatomy, asymmetrical face, extra limbs, extra fingers, deformed hands, duplicate features, watermark, logo, text, oversaturated, plastic skin.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "虚构东亚女性的超写实美妆肖像，正面对镜头，灿烂真实的笑容，露出牙齿，浅浅的酒窝，白皙瓷感皮肤，齐肩丝滑黑发，中分，杏仁形棕色眼睛，优雅的鹅蛋脸，自然光泽的粉色嘴唇，微妙的桃色腮红，极简珍珠耳环，穿着白色绸缎抹胸裙，柔和的影棚光线，温暖的奶油色背景，浅景深，奢华时尚社论，高端美容宣传片，超精细皮肤纹理，85mm镜头，f/1.8，电影感虚化，HDR，8K，高度写实，无文字，无水印，无畸变。\n\n负面提示：低质量，模糊，卡通，CGI，不良解剖结构，不对称面部，多余肢体，多余手指，变形的手，重复特征，水印，徽标，文字，过度饱和，塑料感皮肤。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797927910509-68wfc3dw-1797927912991-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797927910509-68wfc3dw-1797927912991-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/ultra-photorealistic-east-asian-woman-portrait",
+      "reviewed_at": "2026-12-23T00:48:22.884Z",
+      "created_at": "2026-12-22T08:25:32.708Z",
+      "updated_at": "2026-12-23T00:48:22.884Z"
+    },
+    {
+      "id": 31058,
+      "slug": "realistic-eastern-girl-winking-with-silk-fan-low-angle",
+      "title": "东方少女持扇低角度仰拍写实",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@GrayNoteLab",
+      "source_url": "https://x.com/GrayNoteLab/status/2135024148460298414",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Realistic photography texture, 9:16 vertical aspect ratio. An adult young Eastern woman takes up about 90% of the screen height, located in the middle-right of the frame, low-angle shot looking up. She is sitting outdoors, with her knees together and bent, a long pink skirt completely covering her legs and falling to the bottom edge of the frame, feet not in the picture; her upper body leans slightly forward, her left hand supports her left cheek with her elbow resting on her knee, and her right hand is placed on her lap, holding a silk translucent round fan. The fan surface is semi-translucent, with sunlight shining through the fan surface with a soft glow, and the fan handle is straight and not bent. Her head is slightly tilted to her left, her side profile faces the camera, not looking directly at the lens, and two-thirds of her side profile can see the complete other half of her face. The eye on the side closer to the camera is playfully winking closed, while the other eye is open; the closed-eye side is the same as the tilted-head side. The corners of her mouth are turned up in a sweet smile, not showing teeth. Doll-like exquisite makeup, rosy pink blush, a small flower forehead paint (huadian) in the center of the forehead, creamy skin. Black hair is all gathered into a high, fluffy bun, with small flowers and green leaves pinned on the bun, about half the size of a fist, and small ring buns near both ears. No loose hair hangs on the sides of the neck or shoulders, the hair is smooth and not frizzy; a creamy-white long hair ribbon is tied at the back of the head, hanging down from the back of the head and being blown to the right side of the frame by the wind, with the highest hazy exposure on the hair ribbon, turning white into a patch of soft light under the light. She is wearing a pale yellow cross-collar top, covered with a light pink wide-sleeved long robe, the left wide sleeve hanging in front of her; a pink chest-high long skirt, with the skirt head below the chest; the skirt body has a pink-white gradient with pale gold embroidery patterns, shimmering in the sunlight. The background is a blue sky and green trees, the sunlight is bright, the background is blurred with a shallow depth of field, completely blurred into soft color blocks; strong sunlight shines down from the upper right of the frame, and the areas of the skirt body and wide sleeves receiving light are overexposed and white. The overall exposure is hazy, with soft light enveloping the character, high saturation deepened, colors are rich and intense, and the overall painting style melts like cream. Negative constraints: Do not look directly at the camera, do not close both eyes, do not show teeth, do not have oversized head flowers, do not bend the fan handle, do not have a clear and messy background, do not have a gray picture.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "真人摄影写实质感，9:16竖幅。东方成年年轻女子约占画面高度90%，位于画面中部偏右，低角度仰拍。她坐在户外，双膝并拢屈起、粉色长裙完整覆盖双腿垂落到画面下缘，脚不入画；上身微微前倾，左手托着左脸颊、手肘支在膝上，右手搭在腿上，手里拿一把真丝透光团扇，扇面半透光、阳光透过扇面泛着柔光，扇柄笔直不弯折。头轻轻歪向她左侧，侧脸对着镜头、不正面看镜头，三分之二侧脸能看见完整另一半面部，靠近镜头一侧的眼睛俏皮眨眼闭合做wink、另一只眼睁开，闭眼侧与歪头侧同侧，嘴角上扬甜笑、不露齿。娃娃感精致妆容，腮红粉润，额心一点小小花钿彩绘，奶油肌肤。黑色头发全部盘成高耸蓬松的发髻，发髻上簪小朵小花与绿叶、约半个拳头大小，两侧耳边小环髻，颈侧肩上不垂散发，头发柔顺不炸毛；一条米白色长发带系在脑后门、自脑后垂下，被风吹向画面右侧飘扬，发带曝光朦胧最高、受光发白成一片柔光。身穿鹅黄色交领上衣，外罩浅粉色宽袖长衫，左侧宽袖垂在身前；粉色齐胸长裙，裙头在胸下；裙身粉白渐变、带淡金色刺绣纹样，阳光下泛着光泽。背景是蔚蓝天空与绿树，阳光明媚，背景虚化、浅景深，完全虚化成柔和色块；强烈日光自画面右上方照下，裙身与宽袖受光处曝光发白，整体曝光朦胧、柔光笼罩人物，高饱和加深、色彩浓艳，整体画风奶油般化开。负面约束：不要正面看镜头，不要两只眼睛都闭合，不要露齿，不要头花过大，不要扇柄弯折，不要背景清晰杂乱，不要画面发灰。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797927910909-bhta7myb-1797927913407-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797927910909-bhta7myb-1797927913407-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/realistic-eastern-girl-winking-with-silk-fan-low-angle",
+      "reviewed_at": "2026-12-23T00:48:22.900Z",
+      "created_at": "2026-12-22T08:25:32.704Z",
+      "updated_at": "2026-12-23T00:48:22.900Z"
+    },
+    {
+      "id": 31057,
+      "slug": "ganyu-modern-japanese-fashion-art-illustration",
+      "title": "甘雨现代日系时装艺术插画",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@0xkyne",
+      "source_url": "https://x.com/0xkyne/status/2135278933520400792",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Role: Ganyu\n\n【Art Materials and Long Composition】\n9:16 vertical modern Japanese 2D fashion art illustration, using small dry brush hatching of tempera to repeatedly layer and stain, preserving the warm texture of the ivory-colored base board. The screen is viewed levelly from the side-rear of the character, capturing from the head to the upper thighs. The character is located on the right side, with the face entering the upper part in a clear profile; a bunch of upside-down long bouquets hangs from her shoulder to the bottom edge of the frame, with the flowers and the character forming two long lines of different densities. A large area of the base color is open on the left, and the entire image depicts only the character and this bunch of flowers.\n\n【Identity and Shoulder/Back Styling】\nPaint the character as a refined adult woman in her twenties, retaining her hairstyle, hair color, eye color, and key recognizable accessories; if there are non-human characteristics, present them according to the original setting. She is slender and tall, with a beautifully tucked waistline, wearing the character's core-colored off-shoulder knit cropped top and a high-waisted satin A-line miniskirt, with the shoulder connected to the neckline by a very thin academic tie-style ribbon. The transition from the back clothing edge, shoulder blades to the slim waist is clear, and the face is sweet with her own temperament.\n\n【Action and Flower Waterfall】\nShe carries the tied bouquet upside down on the shoulder near the viewer, holding the flower stems with one hand on the shoulder, with the flowers hanging down along the back side. Her head is slightly lowered toward a flower next to her shoulder, with a hint of an uncontrollable smile at the corner of her mouth. The bouquet is composed of full hydrangea clusters and larger, sparse double-petaled dahlias, with thin flower stems at the top and gradually lush flower heads at the bottom, with the ends extending beyond the frame. The character's face, neck, and side of the waist are clearly exposed outside the bouquet.\n\n【Hatching and Coloring】\nThe thickness of the petals, the softness of the skin, and the luster of the satin skirt are all layered by fine hatching, with strokes growing along their respective surfaces. Determine the main color of the bouquet based on the character's core colors, brighten the flower centers and clothing decorations with the original auxiliary colors, compress the leaves into a few dark colors, and maintain the base board as a clear and clean warm white. The face is the finest, and the flowers become more relaxed as they get closer to the lower edge, allowing the delicate character to emerge from the loosened flower colors. Complete a wordless, gentle, and bright contemporary fashion painting.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "角色：甘雨\n\n【画材与长形构图】\n9:16竖版现代日系2D时装艺术插画，用蛋彩的细小干笔排线反复叠染，保留象牙色底板的温润纹理。画面从人物侧后方平视，取头部至大腿上段。该角色位于右侧，脸以清楚的侧面进入上部；一束倒悬的长花束从她肩头垂到画面底边，花与人物构成两条疏密不同的长线。左侧大片底色敞开，整幅只绘人物和这一束花。\n\n【身份与肩背造型】\n将该角色画为二十多岁的精致成年女性，保留其发型、发色、瞳色与关键辨识配饰；若有非人类特征则依原设呈现。她纤细高挑，腰线收得漂亮，穿角色色的露肩针织短上衣和高腰缎面A字短裙，肩部用一条很细的学院领带式飘带连接领口。后背衣缘、肩胛到细腰的转折清晰，脸部甜美而有本人的气质。\n\n【动作与花瀑】\n她把扎好的花束倒拎在靠近观看者的肩上，单手在肩头握住花茎，花朵沿背侧向下悬落。头微微低向肩旁的一朵花，嘴角有一点忍不住的笑。花束用饱满的绣球花簇与较大、疏开的重瓣大丽花组成，上端花茎细，下端花头逐渐丰盛，末端越出画幅。人物的脸、颈部与腰侧在花束外清楚露出。\n\n【排线与用色】\n花瓣的薄厚、肌肤的柔润和缎裙的光泽都由细密排线叠出，笔画顺着各自的表面生长。以该角色的核心色确定花束主色，花心与衣饰用原设辅助色提亮，叶片压成少量暗色，底板维持明净的暖白。面部最细，花朵越接近下缘越放松，让细腻的人物从松开的花色里浮出来。完成一幅无字、温柔而鲜亮的当代时装画。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797927914001-xhkucibr-1797927916671-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797927914001-xhkucibr-1797927916671-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/ganyu-modern-japanese-fashion-art-illustration",
+      "reviewed_at": "2026-12-23T00:48:22.773Z",
+      "created_at": "2026-12-22T08:25:32.693Z",
+      "updated_at": "2026-12-23T00:48:22.773Z"
+    },
     {
       "id": 31056,
       "slug": "first-snow-jiangnan-plum-beauty",
@@ -46,6 +302,158 @@
       "reviewed_at": "2026-12-22T00:45:32.781Z",
       "created_at": "2026-12-18T04:50:02.810Z",
       "updated_at": "2026-12-22T00:45:32.781Z"
+    },
+    {
+      "id": 31055,
+      "slug": "pink-elf-sorceress-hotel",
+      "title": "华丽粉发精灵女巫师的酒店私房人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@rexxarbpk",
+      "source_url": "https://x.com/rexxarbpk/status/2133727621674619092",
+      "tags": [
+        "异域风",
+        "超写实",
+        "吊带袜",
+        "精灵耳",
+        "氛围感"
+      ],
+      "prompts": [
+        {
+          "text": "Create a realistic, hyper-realistic 8K professional photoshoot Cosplay photo, featuring a stunning 28-year-old East Asian woman playing an elegant pink-haired elf sorceress.\n\nFacial Aesthetics:\nStunning Korean femme fatale features, exquisite oval face, slender and refined jawline, elongated upturned fox eyes, light olive green contact lenses, exquisite rose brown smoky eyeliner, cheeks slightly flushed, lips in a hydrated peach pink color. Skin has a cold-toned glow, pores clearly visible, with subtle imperfections, natural facial asymmetry. Lazy and slightly provocative expression, lips slightly parted in relaxation, half-lidded eyes, looking straight down at the camera.\n\nHair and Accessories:\nExtremely long dusty rose pink hair reaching below the hips, silky straight hair, distinct layers, asymmetrical air bangs partially covering one eye. A loose braid on one side, adorned with three mini white jasmine flowers. Long pointed ears, and two symmetrical antique golden openwork filigree horn ornaments, decorated with exquisite plant patterns.\n\nBody and Clothing:\nVoluptuous hourglass figure, full and plump chest, slender and well-defined waist, rounded hips, well-proportioned thighs, long and elegant legs. An ultra-short light lavender ribbed knit sweater dress, featuring an exaggerated draped off-the-shoulder neckline, soft pleated knit fabric, fitted waist, wide and long sleeves, thick ribbed cuffs. An exquisite powder blue floral lace bandeau, decorated with ivory scalloped lace edges, thin lavender straps, with well-covered opaque lining under the sweater. Matching lavender knit choker with a slender triangular decoration on the front. Matching opaque form-fitting bottoms.\n\nStockings - High Priority:\nUltra-sheer milky white 8-denier over-the-knee stockings, wide exquisite white floral lace tops, equipped with thin white garters, realistic semi-transparent nylon texture, silky highlights stretching and extending. Continuous fabric coverage from thighs to toes and heels. Pearl white patent leather pointed-toe stilettos.\n\nPose:\nStanding elegantly on a wide cream-colored padded platform, one arm raised above the head, wrist gently resting against the forehead. The other arm hanging naturally, loosely holding an elegant slender rose gold magic wand, with a mini pink crystal set at the top. Hips gently shifted to the side, one knee slightly bent forward, the other leg naturally bearing weight, feet apart, relaxed posture, conforming to human biomechanics.\n\nEnvironment and Camera:\nDimly lit luxury hotel lounge at night, dark wood slatted walls, faint amber accent lighting, furniture softly blurred. Distinct low-angle shot from below the knees, camera slightly tilted 15 degrees, emphasizing the long and elegant body proportions. Using on-camera direct flash, hard and realistic shadows, delicate skin highlights, realistic wig fibers, clear knit fabric texture visible, with subtle digital grain. Vertical 9:16 full-body composition, 35mm lens, fully presenting the head, horn ornaments, and both high heels.\n\nNegative Prompt: anime, illustration, CGI, plastic skin, doll face, unnatural body structure, oversized horns, long sweater dress, heavy fabric, opaque leggings, thick stockings, ankles crossed, deformed feet, extra fingers, floating magic wand, excessive magic effects, cropped high heels, watermark, text.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "创作一张真实、超写实的8K专业实拍Cosplay照片，画面中是一位惊艳的28岁东亚女性，饰演一位优雅的粉发精灵女巫师。\n\n面部美感：\n\n惊艳的韩系蛇蝎美人容貌，精致的鹅蛋脸，纤细收敛的下颌线，修长上挑的狐眼，浅橄榄绿色美瞳，精致的玫瑰棕色烟熏眼线，双颊微微泛红，嘴唇呈水润的蜜桃粉色。\n\n皮肤透着冷调光泽，毛孔清晰可见，有细微瑕疵，面部自然不对称。\n\n慵懒中略带挑逗的神情，嘴唇放松地微微张开，半垂着眼帘，向下直视镜头。\n\n头发与配饰：\n\n极长的灰玫瑰粉色头发垂至臀部以下，丝滑直发，层次分明，不对称的空气刘海遮住一只眼睛的一部分。\n\n一侧编着松散的辫子，上面点缀着三朵迷你白色茉莉花。\n\n修长尖耳，以及两枚对称的古董金色镂空花丝角饰，饰有精致的植物纹样。\n\n身材与服装：\n\n丰腴的沙漏型身材，胸部丰满饱满，腰肢纤细而线条分明，臀部圆润，大腿匀称，双腿修长优雅。\n\n一件超短的淡薰衣草色罗纹针织毛衣连衣裙，采用夸张的垂坠式露肩领口，针织面料柔软起褶，腰身贴合，袖子宽大修长，袖口为厚实罗纹。\n\n一件精致的粉蓝色花卉蕾丝抹胸，饰有象牙色扇形花边，细细的薰衣草色肩带，毛衣下方配有遮盖性良好的不透明内衬。\n\n配套的薰衣草色针织项圈，正面有一个修长的三角形装饰。\n\n配套的不透明贴身下装。\n\n丝袜——高优先级：\n\n超薄透的乳白色8旦尼尔过膝长筒袜，袜口为宽幅精致白色花卉蕾丝，配有细白吊带，尼龙质感逼真半透明，丝滑的高光拉长延伸。\n\n从大腿到脚趾和脚跟均有连续的布料覆盖。\n\n珍珠白色漆皮尖头细高跟鞋。\n\n姿势：\n\n优雅地站在宽阔的奶油色软垫平台上，一只手臂举过头顶，手腕轻轻抵着额头。\n\n另一只手臂自然下垂，松松地握着一根优雅纤细的玫瑰金色魔法棒，顶端镶有一颗迷你粉色水晶。\n\n臀部轻轻侧移，一膝微微向前弯曲，另一条腿自然承重，双脚分开，姿态放松，符合人体力学。\n\n环境与镜头：\n\n夜晚灯光昏暗的豪华酒店休息室，深色木条墙面，淡淡的琥珀色点缀灯光，家具柔和虚化。\n\n从低于膝盖的位置明显仰拍，镜头轻微倾斜15度，突出修长优雅的身材比例。\n\n使用机顶直闪，阴影硬朗而真实，皮肤高光细腻，假发纤维逼真，针织面料纹理清晰可见，并带有细微的数码颗粒感。\n\n竖版9:16全身构图，35mm镜头，完整呈现头部、角饰和两只高跟鞋。\n\n负面提示词：动漫，插画，CGI，塑料皮肤，娃娃脸，不自然的身体结构，过大的角，长款毛衣连衣裙，厚重的面料，不透明打底裤，厚实的丝袜，脚踝交叉，变形的脚，多余的手指，悬浮的魔法棒，过多的魔法特效，被裁切的高跟鞋，水印，文字。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797564083334-vn7aw5m1-1797564084569-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797564083334-vn7aw5m1-1797564084569-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/pink-elf-sorceress-hotel",
+      "reviewed_at": "2026-12-23T00:48:22.920Z",
+      "created_at": "2026-12-18T04:50:02.686Z",
+      "updated_at": "2026-12-23T00:48:22.920Z"
+    },
+    {
+      "id": 31054,
+      "slug": "urban-night-korean-elegance-portrait",
+      "title": "繁华都市夜色下的韩系气质名媛人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@Gavin118118",
+      "source_url": "https://x.com/Gavin118118/status/2133540012008354218",
+      "tags": [
+        "韩系风格",
+        "职场女神",
+        "奢华酒店",
+        "写实人像",
+        "都市夜景"
+      ],
+      "prompts": [
+        {
+          "text": "8K ultra-HD photorealistic portrait photography, vertical composition, a beautiful adult East Asian woman with sophisticated Korean-inspired elegance, delicate oval face, refined facial features, luminous fair skin, soft pink makeup, captivating almond-shaped eyes, natural rosy lips and a gentle confident smile. Long voluminous dark brown wavy hair, delicate silver-rimmed glasses, sparkling floral crystal earrings and a luxury silver wristwatch. Wearing a fitted black square-neck cropped cardigan with gold decorative buttons, three-quarter sleeves, a matching high-waisted black mini skirt with a side slit, sheer black pantyhose, slim waist, elegant feminine silhouette, long slender legs and natural body proportions. Leaning gracefully against a polished marble table, one hand resting on the tabletop, the other resting naturally on her thigh, slightly tilted head, relaxed shoulders, direct eye contact with the camera. Luxurious modern hotel suite at night, floor-to-ceiling windows, blurred city lights, elegant curtains, warm bedside lamps, cinematic soft lighting, realistic skin texture, detailed hair strands, realistic fabric texture, professional fashion photography, 50mm portrait lens, shallow depth of field, sophisticated atmosphere, natural anatomy, high detail, RAW photography.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "8K超高清写实人像摄影，垂直构图，一位美丽的成年东亚女性，具有精致的韩系优雅气质，精致的鹅蛋脸，秀气的面部特征，白皙发光的皮肤，柔和的粉色妆容，迷人的杏仁眼，自然的红润嘴唇和温柔自信的微笑。浓密的长深褐色波浪发，精致的银框眼镜，闪亮的碎花水晶耳环和奢华的银色腕表。穿着修身的黑色方领短款开衫，配有金色装饰扣，七分袖，搭配同款黑色高腰迷你裙，侧边开叉，黑色透肉连裤袜，纤细的腰肢，优雅的女性轮廓，修长的双腿和自然的身体比例。优雅地靠在抛光的大理石桌子上，一只手放在桌面，另一只手自然地放在大腿上，头部略微倾斜，肩膀放松，与摄像机直接眼神接触。夜晚的奢华现代酒店套房，从地板到天花板的窗户，模糊的城市灯光，优雅的窗帘，温暖的床头灯，电影感的柔和灯光，逼真的皮肤纹理，细致的发丝，逼真的面料纹理，专业时尚摄影，50mm人像镜头，浅景深，精致的氛围，自然的解剖结构，高细节，RAW摄影。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797564104292-3u1aouns-1797564104744-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797564104292-3u1aouns-1797564104744-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/urban-night-korean-elegance-portrait",
+      "reviewed_at": "2026-12-23T00:48:22.758Z",
+      "created_at": "2026-12-18T04:50:02.647Z",
+      "updated_at": "2026-12-23T00:48:22.758Z"
+    },
+    {
+      "id": 31053,
+      "slug": "traditional-gongbi-snowy-moon-lady",
+      "title": "庭院深处雪月工笔丽人画卷",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@sandmrk",
+      "source_url": "https://x.com/sandmrk/status/2133648172819890605",
+      "tags": [
+        "工笔画",
+        "民国风",
+        "雪景图",
+        "东方美",
+        "绢本色"
+      ],
+      "prompts": [
+        {
+          "text": "Vertical 9:16 traditional Chinese gongbi painting, full-body composition with the woman centered descending stone steps, a snow-covered garden and full moon behind her, generous negative space in aged silk tones.\n\nA beautiful adult East Asian woman around twenty with pale porcelain skin, a delicate oval face bowed with eyes lowered, fine brows, a small straight nose, and soft red lips. Her dark hair is styled in a braided crown bun with small white floral hairpins, plus pearl drop earrings.\n\nShe wears a Republic-era outfit in dusty blue silk brocade patterned with gold bats and clouds: a high mandarin collar top with frog buttons and wide sleeves over cream inner cuffs, cinched by a matching waist sash tied in a bow, and a long pleated skirt over a cream underskirt, dark embroidered cloth shoes. Her left hand lifts a pale blue patterned curtain beside a red pillar; her right hand gathers her skirt as she steps down. Exactly two hands, anatomically correct fingers.\n\nAround her, a snowy pavilion terrace at Mid-Autumn night: a pale full moon, snow-laden plum branches, a tiled pavilion roof, red lattice railings, a wooden side table with a lit lantern and a blue-and-white porcelain vase of white flowers. Flat decorative composition without perspective distortion, meticulous fine outlines and layered color washes.\n\nTraditional gongbi rendering, vintage aged-silk palette of dusty blue, warm beige and muted red, delicate brushwork throughout.\n\nNegative: no extra hands or fingers, no deformed hands, no duplicate face, no text, no watermark, no logo, no modern clothing, no blurry face.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "竖向 9:16 传统中国工笔画，全身构图，女子位于中心正走下石阶，身后是白雪覆盖的庭院和圆月，大面积留白采用古旧丝绸色调。\n\n一位美丽的成年东亚女性，约二十岁，皮肤白皙如瓷，精致的鹅蛋脸低垂，双眼微闭，柳叶细眉，精致挺拔的鼻子，柔和的红唇。她的黑发梳成编发皇冠发髻，点缀着白色小花发簪，并戴着珍珠耳坠。\n\n她穿着一件民国风格的灰蓝色丝绸织锦套装，上面印有金色蝙蝠和云纹：高立领上衣配盘扣，宽袖下露出米色内袖口，腰间系着同色系的蝴蝶结腰带，下身是长褶裙配米色衬裙，脚穿深色绣花布鞋。她的左手掀起红柱旁的淡蓝色花纹帘幕；右手在走下台阶时提着裙摆。准确的两只手，解剖学正确的手指。\n\n她周围是中秋之夜的雪景凉亭露台：一轮苍白的圆月，落满积雪的梅枝，瓦片凉亭屋顶，红色格子栏杆，木质边桌上放着一盏点燃的灯笼和一个插着白花的青花瓷瓶。平面装饰性构图，无透视畸变，工整细腻的轮廓线和层层分染的色彩。\n\n传统工笔画渲染，复古古旧丝绸色调，包含灰蓝色、暖米色和暗红色，全程笔触细腻。\n\n负面：无额外的手或手指，无畸形手，无重复面孔，无文字，无水印，无标志，无现代服装，无模糊面孔。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797564084771-mxzgk5ny-1797564088451-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797564084771-mxzgk5ny-1797564088451-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/traditional-gongbi-snowy-moon-lady",
+      "reviewed_at": "2026-12-23T00:48:22.901Z",
+      "created_at": "2026-12-18T04:50:02.632Z",
+      "updated_at": "2026-12-23T00:48:22.901Z"
+    },
+    {
+      "id": 31052,
+      "slug": "sound-you-can-see-japanese-poster",
+      "title": "可见的声音：日系实验平面设计海报艺术",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@MrLarus",
+      "source_url": "https://x.com/MrLarus/status/2133589361715454018",
+      "tags": [
+        "实验性",
+        "海报",
+        "冲击感",
+        "拟声词",
+        "日系风"
+      ],
+      "prompts": [
+        {
+          "text": "Create a series of four independent experimental typography posters titled “SOUND YOU CAN SEE”, turning physical sounds into striking visual experiences.\n\nGenerate all four posters as separate individual images, each in a vertical 9:16 aspect ratio. Never combine them into a grid, collage or presentation board.\n\nVisual style:\nJapanese experimental graphic design, vintage manga dynamics, highly detailed black and white photographic halftones, engraved human hands, expressive dry brush lettering, fluorescent spot colors, screen printing textures, subtle ink misregistration and warm ivory paper.\n\nUse extreme close-ups, dramatic cropping, exaggerated perspective and physically convincing material interactions. Combine vermilion red, electric ultramarine blue, fluorescent yellow, acid green and deep ink black.\n\nMake typography physically interact with each scene. Letters should tear, stretch, bend or rotate according to the action. Integrate small condensed editorial typography along natural contours, folds and motion paths.\n\nRIP! The Sound of Separation\n\nTwo enormous engraved hands pull the poster itself apart diagonally. Torn ivory paper reveals curled vermilion undersides, rough white paper fibers and a deep electric blue opening filled with fluorescent green sound waves. Giant blue brush lettering “RIP!” is physically torn and displaced with the paper.\n\nSecondary text: “Every tear has a sound.”\n\nPOP! The Sound of Pressure\n\nA giant halftone hand pinches a thin metal needle, puncturing an oversized red latex balloon. Capture the exact instant of rupture, with curling rubber fragments, acid green inner edges and explosive radial speed lines. Huge blue brush lettering “POP!” erupts from the puncture. Preserve most of the balloon’s recognizable silhouette.\n\nSecondary text: “One tiny point. All that tension. Gone.”\n\nSCRATCH! The Sound of Friction\n\nA dramatic overhead view of an oversized black vinyl record with a vermilion center label. Two engraved fingertips press against the spinning surface, physically peeling its fine grooves into curling red, pink and blue sound trails. Giant brush lettering “SCRATCH!” follows the rotational movement. Integrate small typography into the record label.\n\nSecondary text: “Stop the record. Move the sound.”\n\nBANG! The Sound of Impact\n\nAn extreme low-angle view from inside a drum. A giant red felt mallet strikes a translucent fluorescent yellow drumhead toward the viewer. Show dramatic foreshortening, distorted concentric vibrations and detailed engraved metal hardware. Giant blue lettering “BANG!” bends and stretches with the drumhead.\n\nSecondary text: “A single strike. A thousand vibrations.”\n\nInclude “SOUND YOU CAN SEE” and the corresponding sound subtitle naturally within each composition.\n\nMaintain consistent print textures and visual identity while giving every poster a completely different composition, camera angle, movement and typography treatment.\n\nNo rigid templates, generic text boxes, comic speech bubbles, glossy CGI, unnecessary decorations, numbering, logos, watermarks or mockups. Full-bleed, collectible experimental art prints with powerful visual impact.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "创建一系列四张名为“可见的声音”（SOUND YOU CAN SEE）的独立实验排版海报，将物理声音转化为震撼的视觉体验。\n\n将所有四张海报生成为独立的单张图像，每张均采用垂直的 9:16 纵横比。绝对不要将它们组合成网格、拼贴或展示板。\n\n视觉风格：\n日本实验平面设计、复古漫画动态效果、高度精细的黑白摄影半色调、雕刻感的人手、表现力丰富的干漆笔触字体、荧光专色、丝网印刷质感、细微的油墨套印不准以及温暖的象牙色纸张。\n\n使用极端特写、戏剧性的构图裁剪、夸张的透视和具有物理说服力的材料互动。结合朱红色、电感群青蓝、荧光黄、酸性绿和深墨黑色。\n\n让版式设计与每个场景产生物理互动。字母应根据动作产生撕裂、拉伸、弯曲或旋转。沿着自然的轮廓、褶皱和运动路径整合小型紧凑的编辑类排版。\n\nRIP!（撕裂声）：分离之声\n\n两只巨大的雕刻感手掌沿对角线将海报本身撕开。撕裂的象牙色纸张露出了卷曲的朱红色底面、粗糙的白色纸张纤维以及充满荧光绿声波的深电蓝色开口。巨大的蓝色笔触字体“RIP!”随着纸张一起被物理撕裂并错位。\n\n次要文本：“每一次撕裂都有声音。”（Every tear has a sound.）\n\nPOP!（爆破声）：压力之声\n\n一只巨大的半色调手捏着一根细金属针，刺穿一个超大的红色乳胶气球。捕捉破裂的精确瞬间，带有卷曲的橡胶碎片、酸性绿的内边缘和爆炸性的径向速度线。巨大的蓝色笔触字体“POP!”从刺穿处喷薄而出。保留气球大部分可辨认的轮廓。\n\n次要文本：“一个小点。所有的张力。消失了。”（One tiny point. All that tension. Gone.）\n\nSCRATCH!（刮擦声）：摩擦之声\n\n从上方俯视超大黑色黑胶唱片的戏剧性视角，唱片中心带有朱红色标签。两个雕刻感的指尖按在旋转的表面上，物理性地将精细的纹路剥离成卷曲的红色、粉色和蓝色声音轨迹。巨大的笔触字体“SCRATCH!”遵循旋转运动。在唱片标签中整合小型排版。\n\n次要文本：“停止唱片。移动声音。”（Stop the record. Move the sound.）\n\nBANG!（撞击声）：冲击之声\n\n从鼓内部观察的极端低角度视角。一个巨大的红色毛毡鼓槌向着观众击打半透明的荧光黄鼓面。展示戏剧性的透视缩短、扭曲的同心圆振动和精细的雕刻感金属硬件。巨大的蓝色字体“BANG!”随着鼓面弯曲和拉伸。\n\n次要文本：“一次敲击。一千次振动。”（A single strike. A thousand vibrations.）\n\n在每个构图中自然地包含“SOUND YOU CAN SEE”和相应的声音副标题。\n\n保持一致的印刷质感和视觉身份，同时赋予每张海报完全不同的构图、镜头角度、动态和版式处理。\n\n不使用死板的模板、通用的文本框、漫画对话框、光泽的 CGI、不必要的装饰、编号、徽标、水印或样机。全出血、具有强大视觉冲击力的收藏级实验艺术印刷品。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797564084246-xwezqb7g-1797564087677-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797564084246-xwezqb7g-1797564087677-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/sound-you-can-see-japanese-poster",
+      "reviewed_at": "2026-12-23T00:48:22.966Z",
+      "created_at": "2026-12-18T04:50:02.616Z",
+      "updated_at": "2026-12-23T00:48:22.966Z"
     },
     {
       "id": 31051,
@@ -86,6 +494,158 @@
       "updated_at": "2026-12-22T00:45:24.100Z"
     },
     {
+      "id": 31050,
+      "slug": "summer-sunflower-yellow-girl",
+      "title": "盛夏露台向日葵黄背心的S曲线少女",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@nox_field27",
+      "source_url": "https://x.com/nox_field27/status/2133567014249930937",
+      "tags": [
+        "盛夏",
+        "少女",
+        "侧颜",
+        "写实",
+        "广角"
+      ],
+      "prompts": [
+        {
+          "text": "Hyper-realistic, 3:4, 25 years old. Very small head, short nose bridge, narrow shoulders, thin waist, E-cup. Midsummer morning, private wooden terrace. Both hands raised above the head. Black straight hair, half-up hairstyle, fixed with a large transparent resin flat clip. Bright sunflower yellow fine-ribbed knit sleeveless top, armholes cut extremely deep, front curve extending significantly towards the chest, revealing the rounded curves of the side chest. White base with blue geometric pattern rayon wide-leg pants. One knee slightly bent, waist pulled back, upper body slightly leaning back, outlining a graceful S-curve. Body in full profile, only the face slightly turned towards the camera. Deep black large eyes, seductive and powerful gaze, lips slightly parted. From a pure profile, low angle 20cm from the ground, shot closely with a 24mm wide-angle lens. From head to waist, background is the midsummer blue sky filling the entire frame, direct sunlight, delicate skin texture.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "超写实，3:4，25岁。头部非常小，鼻梁短，肩窄，腰细，E罩杯。盛夏的早晨，自家的木制露台。双手举过头顶。黑色直发，半扎发，用一个大号透明树脂平夹固定。鲜亮向日葵黄的细罗纹针织无袖上衣，袖窿开得极深，前侧弧线大幅向胸前延伸，胸部侧面的圆润曲线尽显。白色底、蓝色几何图案的人造丝阔腿裤。单膝微屈，腰向后收，上身轻轻后仰，勾勒出优美的S形曲线。身体保持正侧面，仅将脸微微转向镜头。深邃的黑色大眼睛，妖艳而有力的眼神，嘴唇微启。从正侧面、距地面20厘米的低机位，用24毫米广角镜头近距离拍摄。从头部到腰部，背景是铺满整个画面的盛夏蓝天，阳光直射，肌肤质感细腻。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797563947111-3cn95y3b-1797563947816-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797563947111-3cn95y3b-1797563947816-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/summer-sunflower-yellow-girl",
+      "reviewed_at": "2026-12-23T00:48:22.936Z",
+      "created_at": "2026-12-18T04:50:02.584Z",
+      "updated_at": "2026-12-23T00:48:22.936Z"
+    },
+    {
+      "id": 31047,
+      "slug": "vintage-tapestry-chair-girl-portrait",
+      "title": "午后斜阳下的复古挂毯椅少女肖像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@listudio",
+      "source_url": "https://x.com/listudio/status/2133632493970772231",
+      "tags": [
+        "复古风",
+        "东亚美",
+        "缎面裙",
+        "光影感",
+        "胶片感"
+      ],
+      "prompts": [
+        {
+          "text": "Create a single vertical 3:4 color photograph of a fictional, clearly adult 22-year-old East Asian woman resting in a worn tapestry armchair. A quiet, unguarded moment in a dim room with late afternoon light. Compose a diagonal from her head in the upper left half to the skirt hem near the lower right. Frame her closely from a small margin above the crown to mid-thigh, with the camera a little above her seated eye level and the natural perspective of a 50 mm lens.\n\nHer head rests against the tall cushion, chin slightly lowered, face angled a little to frame right while her eyes glance back toward the lens. She has softly defined cheekbones, a tapered jaw, slender arched brows, long almond eyes, a straight delicate nose and softly closed muted rose lips. Her expression is still and thoughtful. Her natural black hair is parted just off center and gathered loosely at the nape, with a soft wave drifting across the cheek at frame left. Keep fine pores and natural warm skin tones, clear facial skin without visible freckles, acne marks or blemishes. No tattoos.\n\nGive her a petite adult frame, relaxed moderately narrow shoulders and natural curves. Her back sinks into the cushion. On the left of the picture, her right elbow presses into a soft layer of ivory tulle on the padded armrest. The forearm rises nearly vertically, wrist gently bent, fingers resting lightly across the collarbone beside a small pearl pendant. Keep the fingers distinct and relaxed, with short pearly nails. The opposite arm extends comfortably along the seat to the right edge, its hand beyond the crop. Her legs follow the angle of the skirt out of frame.\n\nShe wears a short ivory satin slip dress with a fully opaque lining, small scattered dusty pink rose bouquets, narrow shoulder straps, delicate lace edging, fine decorative straps and a little tied bow at the center seam. Preserve the shallow folds across the waist and the soft sheen of the skirt. Much larger woven flowers in tobacco brown and faded gold fill the chair back. Leave a narrow strip of dark curtain on the left. Soft warm light brushes the cheek, pendant and folds, with a brighter sliver at the lower right hem. Keep deep brown shadows, gentle grain and the subdued contrast of a vintage print. No lettering or logos.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "创建一张单张的、纵向 3:4 的彩色照片，描绘一位虚构的、显而易见的成年 22 岁东亚女性，她正休息在一个磨损的挂毯扶手椅中。这是在一个光线昏暗、有着午后斜阳的房间里，一个安静、毫无防备的时刻。构图上，从她位于左上部分的头部到靠近右下部分的裙摆形成一条对角线。近距离构图，范围从头顶上方的一点余白到大腿中部，相机略高于她坐着时的视平线，并具有 50 mm 镜头的自然透视感。\n\n她的头靠在高高的靠垫上，下巴微低，脸部略微转向画面右侧，同时眼睛回望镜头。她拥有柔和的颧骨轮廓、锥形的下颌、纤细的拱形眉、长长的杏仁眼、挺直精致的鼻子和轻轻闭合的暗玫瑰色嘴唇。她的表情平静而深沉。她的天然黑发在略偏离中心的位置分开，松松地聚集在颈背处，一缕柔和的波浪发丝飘过画面左侧的脸颊。保持细腻的毛孔和自然的暖肤色，面部皮肤光洁，没有明显的雀斑、痤疮痕迹或瑕疵。无纹身。\n\n赋予她娇小的成年身材，放松且宽度适中的肩膀以及自然的曲线。她的背部深陷在靠垫中。在画面左侧，她的右肘压在软垫扶手上的一层柔软的象牙色薄纱上。前臂近乎垂直抬起，手腕轻轻弯曲，手指轻放在小珍珠吊坠旁的锁骨上。保持手指清晰且放松，指甲短小且带有珍珠光泽。另一只手臂舒适地沿着座位延伸至右边缘，手部在裁剪范围之外。她的腿部顺着裙子的角度伸出画面。\n\n她穿着一件短款象牙色缎面吊带裙，带有完全不透明的里衬、散落的小束干枯玫瑰粉色花束、细肩带、精致的蕾丝边饰、纤细的装饰带和中心接缝处的一个小蝴蝶结。保留腰部浅浅的褶皱和裙摆柔和的光泽。靠背上布满了大得多的烟草棕色和褪色金色的编织花朵。在左侧留下一条窄窄的深色窗帘。柔和的暖光拂过脸颊、吊坠和褶皱，右下方的裙摆处有一抹更亮的光。保持深褐色的阴影、柔和的颗粒感和复古照片的柔和对比。无文字或标志。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797564095659-h0a7iid1-1797564096312-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797564095659-h0a7iid1-1797564096312-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/vintage-tapestry-chair-girl-portrait",
+      "reviewed_at": "2026-12-23T00:48:22.933Z",
+      "created_at": "2026-12-18T04:48:10.475Z",
+      "updated_at": "2026-12-23T00:48:22.933Z"
+    },
+    {
+      "id": 31046,
+      "slug": "chibi-girl-walking-on-storybook",
+      "title": "漫步童话书页的Q版少女梦幻剪贴簿",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@yeon__ing",
+      "source_url": "https://x.com/yeon__ing/status/2133555418567983543",
+      "tags": [
+        "Q版",
+        "童话",
+        "剪贴簿",
+        "魔法",
+        "绘本"
+      ],
+      "prompts": [
+        {
+          "text": "1character, 4::chibi, chibi style, SD, chibi only, full body::, top-down view, overhead view, side view, open illustrated storybook filling the frame, two large visible pages, slightly curved paper, visible book spine, layered paper edges, cozy scrapbook composition, entire scene viewed from above, walking across the open book pages, adorable proportions, mid-step walking pose, looking around curiously, character walking along a winding path across the pages, small footsteps trailing behind, clear separation between character and background,\n\nwhimsical illustrated storybook pages, handwritten scribbles, tiny hand-drawn stars, little hearts, clouds, flowers, moons, magical creatures, miniature fantasy houses, doodled maps, tiny castles, playful sketches,\n\n||tiny mushroom houses, butterflies, flower gardens|miniature castles, winding staircases, tiny flags|floating stars, crescent moons, little planets|magical potion bottles, spellbooks, crystal balls|teacups, cupcakes, miniature sweets|woodland animals, birdhouses, tiny nests|fairy lanterns, glowing flowers, magical keys|miniature carriages, treasure chests, golden crowns||,\n\ncolorful stickers scattered across the pages, star stickers, flower stickers, animal stickers, paper clips, washi tape, layered photo scraps, little paper decorations, charming handmade scrapbook details,\n\nmagical footprints along the character's walking path, tiny glowing footprints stamped on the paper, alternating left and right footprints, clearly visible trail following the character's route, sparkling star-shaped footprints, tiny paw-like magical marks, miniature glowing flowers appearing between steps, glittering dust, small floating stars, pastel magical particles, delicate luminous trail, enchanted footprints integrated into the book illustration,\n\naccents, washes, whimsical fairytale atmosphere, intricate paper textures, charming details, balanced composition, crisp readable silhouettes, cute and magical mood, dreamy fairytale aesthetic, colored pencil texture, delicate sketch lines, pastel colors, playful hand-drawn details",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "1个角色，4::Q版，Q版风格，SD，仅限Q版，全身::，俯视图，顶视图，侧视图，打开的插画故事书填满画面，两个清晰可见的页面，略微弯曲的纸张，可见的书脊，分层的纸张边缘，舒适的剪贴簿构图，从上方观看整个场景，穿过打开的书页行走，可爱的比例，迈步走路的姿势，好奇地环顾四周，角色沿着书页上蜿蜒的小径行走，身后留下一串小脚印，角色与背景之间有清晰的分隔，\n\n奇幻的插画故事书页，手写涂鸦，微小的手绘星星，小爱心，云朵，花朵，月亮，神奇生物，微型幻想房屋，涂鸦地图，小城堡，俏皮的素描，\n\n||微型蘑菇屋，蝴蝶，花卉花园|微型城堡，螺旋楼梯，小旗帜|漂浮的星星，新月，小行星|魔法药水瓶，魔法书，水晶球|茶杯，纸杯蛋糕，微型甜点|林地动物，鸟屋，微型鸟巢|仙女灯笼，发光的花朵，魔法钥匙|微型马车，宝箱，金王冠||，\n\n散落在书页上的彩色贴纸，星星贴纸，花朵贴纸，动物贴纸，回形针，和纸胶带，分层的照片碎片，小纸片装饰，迷人的手工剪贴簿细节，\n\n沿着角色行走路径的魔法脚印，盖在纸上的微小发光脚印，左右交替的脚印，跟随角色路线的清晰可见踪迹，闪闪发光的星形脚印，微小的爪状魔法标记，步履间出现的微型发光花朵，闪烁的尘埃，微小的漂浮星星，柔和的魔法粒子，精致的发光轨迹，融合在书籍插画中的迷人脚印，\n\n点缀，晕染，奇幻的童话氛围，复杂的纸张纹理，迷人的细节，平衡的构图，清晰易读的轮廓剪影，可爱且神奇的情调，梦幻的童话审美，彩色铅笔纹理，细腻的草图线条，柔和的色彩，俏皮的手绘细节",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797564115287-ld4mzqal-1797564116038-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797564115287-ld4mzqal-1797564116038-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/chibi-girl-walking-on-storybook",
+      "reviewed_at": "2026-12-23T00:48:22.760Z",
+      "created_at": "2026-12-18T04:48:10.466Z",
+      "updated_at": "2026-12-23T00:48:22.760Z"
+    },
+    {
+      "id": 31045,
+      "slug": "morning-light-lace-maid-portrait",
+      "title": "晨曦微光下的蕾丝诱惑女仆肖像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@BubbaArtwork",
+      "source_url": "https://x.com/BubbaArtwork/status/2133732849555566681",
+      "tags": [
+        "唯美",
+        "少女",
+        "写实",
+        "私房",
+        "电影感"
+      ],
+      "prompts": [
+        {
+          "text": "A photorealistic 8K portrait of a beautiful young woman in her early 20s with long dark brown hair styled in a thick braid, striking blue eyes, and a soft, knowing smile as she looks back over her shoulder. She kneels on a white bed in a bedroom, body angled away from the camera while her face turns toward the viewer. She wears a revealing black lace maid-style lingerie bodysuit with white lace trim, light blue satin bows at the waist and thighs, fishnet stockings with garter straps, a matching light blue and white ruffled headpiece, and a black lace choker with a small crescent moon pendant. Soft natural window light illuminates her skin and the delicate textures of the lace and satin. Shallow depth of field, creamy bokeh background with a beige upholstered headboard, cinematic lighting, ultra-detailed skin texture, high fashion photography style.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "一张写实 8K 肖像，主角是一位 20 岁出头的漂亮年轻女性，留着梳成粗大辫子的深棕色长发，拥有迷人的蓝色眼睛，在回头望向肩膀后方时带着温柔而会心的微笑。她跪在卧室的一张白色床上，身体侧对着相机，而脸部转向观众。她穿着一套性感的黑色蕾丝女仆风格内衣连体衣，带有白色蕾丝边饰，腰部和大腿处装饰有浅蓝色缎面蝴蝶结，搭配带有吊袜带的渔网袜，戴着配套的浅蓝色和白色荷叶边头饰，以及一条带有小新月吊坠的黑色蕾丝颈圈。柔和的窗户自然光照亮了她的皮肤以及蕾丝和缎面的细腻纹理。浅景深，奶油般的背景虚化效果中隐约可见米色软包床头板，电影感光效，超细腻皮肤纹理，高级时装摄影风格。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797564039135-aq57bibu-1797564040162-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797564039135-aq57bibu-1797564040162-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/morning-light-lace-maid-portrait",
+      "reviewed_at": "2026-12-23T00:48:22.764Z",
+      "created_at": "2026-12-18T04:48:10.457Z",
+      "updated_at": "2026-12-23T00:48:22.764Z"
+    },
+    {
       "id": 31044,
       "slug": "retro-digital-convenience-store-night",
       "title": "2003年复古数码相机便利店雨夜随拍",
@@ -122,6 +682,196 @@
       "reviewed_at": "2026-12-22T00:45:14.540Z",
       "created_at": "2026-12-18T04:48:10.438Z",
       "updated_at": "2026-12-22T00:45:14.540Z"
+    },
+    {
+      "id": 31043,
+      "slug": "horizontal-lily-girl-creamy-close-up",
+      "title": "侧躺百合少女梦幻奶油感极近特写",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@GrayNoteLab",
+      "source_url": "https://x.com/GrayNoteLab/status/2133575388450472366",
+      "tags": [
+        "奶油肌",
+        "公主切",
+        "荷兰角",
+        "百合花",
+        "娃娃妆"
+      ],
+      "prompts": [
+        {
+          "text": "Realistic photography, young adult Eastern woman, extreme close-up of face, aspect ratio fixed at 9:16. Large Dutch angle rotation: the entire screen content rotated counter-clockwise by about 90 degrees, the character is lying horizontally in the frame, the central axis of the body overlaps with the horizontal X-axis of the frame, forehead on the left side of the frame, chin towards the right side of the frame, face in the upper part of the frame, hair strands spreading towards the bottom of the frame, lily in the bottom-left corner of the frame; character pose is based on her lying down, head standing straight on her own central axis without tilting or leaning. Creamy skin: base rich creamy white, highlighted areas pushed to white creamy color, soft halo, details softened into creamy luster, eyes and lips remain clear; high saturation, hazy exposure, saturation simultaneously increased. Extremely shallow depth of field, background completely blurred into dark color blocks. 【Character and Pose】Woman lying on her back, side of face facing the camera, eyes looking down towards the camera, lazy and relaxed gaze, lips slightly parted and not smiling. Pure black long hair spread out, hair strands smooth and not frizzy, Hime cut hairstyle: straight bangs hanging on the forehead, side locks cut flat at the cheeks into a Hime cut, a few strands of hair falling beside the cheeks. 【Makeup】Doll-like exquisite makeup: big eyes, long and curled eyelashes, prominent aegyo-sal, pink and moist blush, lip color hydrated pink, lip surface with luster; a small mole on the side of the nose bridge, a small red decorative ornament under the eye. 【Props and Scene】A pink and white lily in the bottom-left corner of the frame, petals stretched out, long stamens hanging down, dotted with yellow anthers, the flower has hazy exposure and soft light enveloping the petals; a corner of green clothing material exposed at the shoulder. The background is deep and dark, almost completely black, only the character and the flower are illuminated by soft light. 【Negative Constraints】No facial distortion, no frizzy hair, no smiling, no low saturation, no grayish image, no landscape, 16:9 or square aspect ratio, no tilted head, no twisted neck, no extra people in the frame, no watermarks or text.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "真人摄影，东方成年年轻女子，面部极近特写，画幅写死9:16竖幅。相机大角度荷兰角翻转：整个画面内容逆时针旋转约90度，人物横躺在画面中，身体中轴与画面横向X轴重合，额头在画面左侧、下巴朝画面右方，脸部在画面上半部，发丝向画面下方铺散，百合花在画面左下角；人物姿势以她自身躺卧为准、头正立在自己中轴上不歪不侧。奶油肌肤：基底浓郁奶油白，受光处冲高发白成奶油色，光晕柔和，细节柔化成奶油光泽，眼睛与双唇保持清楚；高饱和、曝光朦胧，饱和度同步加码。极浅景深，背景完全虚化成深色色块。【人物与姿势】女子仰躺，侧脸朝向镜头，双眼向下看向镜头，眼神慵懒放松，双唇微微张开不笑。纯黑长发铺散开来，发丝柔顺不炸毛，齐刘海公主切发型：齐刘海垂在额前，两侧鬓发在脸颊边平切成公主切，几缕发丝落在脸颊边。【妆容】娃娃感精致妆容：大眼睛、长而卷翘的睫毛、卧蚕明显、腮红粉润，唇色水润粉红、唇面带光泽；鼻梁侧边有一颗小痣，眼下有一点红色小装饰。【道具与场景】画面左下角有一朵粉白色百合花，花瓣舒展、长长的花蕊垂落，黄色花药点缀，花朵带曝光朦胧、柔光笼罩花瓣；肩部露出绿色衣料一角。背景深暗，几乎全黑，只剩人物与花被柔光照亮。【负面约束】不要脸部变形，不要头发炸毛，不要笑，不要饱和度低、不要画面发灰，不要横幅、16:9或方形画幅，不要头歪、不要脖颈扭曲，不要多余人物入画，不要水印文字。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797563915885-lsosrpsd-1797563916638-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797563915885-lsosrpsd-1797563916638-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/horizontal-lily-girl-creamy-close-up",
+      "reviewed_at": "2026-12-23T00:48:22.901Z",
+      "created_at": "2026-12-18T04:48:10.421Z",
+      "updated_at": "2026-12-23T00:48:22.901Z"
+    },
+    {
+      "id": 31042,
+      "slug": "cream-hat-girl-cafe-portrait",
+      "title": "奶油色耳帽少女咖啡厅午后肖像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@Kunda623270",
+      "source_url": "https://x.com/Kunda623270/status/2133751111484125210",
+      "tags": [
+        "少女",
+        "咖啡厅",
+        "电影感",
+        "写实",
+        "穿搭"
+      ],
+      "prompts": [
+        {
+          "text": "Create a photorealistic cinematic portrait of a beautiful, attractive young woman, clearly an adult in her early twenties, around 20 years old, seated at a wooden café table. Frame her straight on from just above the hat to her upper thighs, with generous space above her head. She has a delicate, pretty oval face with soft, refined features, a small tapered chin, fair, smooth, glowing skin, and bright, clear dark-brown eyes looking directly into the lens. Natural light makeup defines her upper lashes; a soft pink flush warms her cheeks, and her rose-pink lips rest slightly parted in a gentle, charming expression. Her long, straight, dark-brown hair falls behind her shoulders, with wispy bangs sweeping across her forehead and slender strands framing her cheeks.\n\nReproduce her cream-colored hat with its thick, fluffy fleece band, finely ribbed crown, two large upright round ears, and tiny white label near one temple. She wears a fitted white button-front blouse with an open pointed collar, a loosely tied dark-brown plaid bow at the neckline, and a high-waisted, pleated brown plaid miniskirt. An open taupe cable-knit cardigan extends to her thighs, with broad folded edges, long ribbed cuffs covering part of her hands, and a small brown tab detail at chest level. A fine silver-colored necklace catches the light inside her collar. She sits upright with both elbows bent, holding a small pale golden cookie shaped like a round head with two round ears beside her cheek on image left. Her other hand lightly gathers the cardigan at her shoulder; show her coral-pink nails.\n\nBehind her, rough sandstone blocks meet a honey-colored textured plaster wall, with two partially cropped, dark-framed sepia photographs overhead. A narrow passage on the left reveals wooden chairs and a glowing pendant lamp. Include the curved wooden chair back on the right and a partially cropped clear dessert cup in the lower foreground, with cream, golden sauce, and a blue oval topper. Use a natural 40mm perspective, sharp focus on the face, and soft, flattering side light. Render highly detailed knit stitches and stone grain with the clarity of professional fashion photography, gently grading the shadows warm brown while keeping the blouse white and skin tones luminous. 3:4, beautiful attractive young woman, delicate pretty face with soft refined features, flawless smooth glowing skin, natural light makeup, bright clear eyes, gentle charming expression, soft flattering light, professional fashion photography, sharp focus on face, highly detailed, clearly an adult in her early twenties, large full breasts, ample bust, slim waist, curvy feminine figure",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "创建一个美丽迷人的年轻女性的写实电影感肖像，显然是一位二十出头的成年人，大约20岁，坐在木质咖啡桌旁。构图从帽子上方到大腿上部正对着她，头顶上方留有充裕的空间。她有一张精致漂亮的鹅蛋脸，五官柔和细腻，下巴小巧尖细，皮肤白皙光滑有光泽，明亮清澈的深褐色眼睛直视镜头。自然的淡妆勾勒出她的上睫毛；脸颊上泛着柔和的粉红色红晕，玫瑰粉色的嘴唇微张，表情温柔迷人。她深褐色的长直发垂在肩后，细碎的刘海扫过额头，纤细的发丝修饰着脸颊。还原她的奶油色帽子，帽子带有厚实蓬松的羊羔绒边、细罗纹帽顶、两只直立的大圆耳朵，以及太阳穴附近的一个微小白色标签。她穿着一件合身的白色扣子衬衫，配有敞开的尖领，领口处松松地系着一个深褐色格子蝴蝶结，以及一条高腰百褶棕色格子超短裙。一件敞开的灰褐色麻花针织开衫延伸至大腿，带有宽大的折叠边缘，长长的罗纹袖口遮住了部分手部，胸部位置有一个棕色的小标签细节。领口内一条纤细的银色项链捕捉着光线。她端坐着，双肘弯曲，在画面左侧的脸颊旁拿着一块浅金色的小饼干，形状像一个有两个圆耳朵的圆头。她的另一只手轻轻地在肩膀处拢着开衫；展示她珊瑚粉色的指甲。在她身后，粗糙的砂岩块与蜂蜜色的纹理灰泥墙相接，头顶上方有两张裁剪掉一部分的深色框深褐色照片。左侧的一条狭窄通道露出木椅和一盏发光的吊灯。包括右侧的曲线木椅靠背，以及前景下方一个裁剪掉一部分的透明甜点杯，里面有奶油、金色酱汁和一个蓝色椭圆形装饰。使用自然的40mm透视，面部焦点清晰，以及柔和讨喜的侧光。以专业时尚摄影的清晰度渲染高度精细的针织缝线和石材纹理，将阴影轻轻调为暖棕色，同时保持衬衫洁白，肤色透亮。3:4，美丽迷人的年轻女性，精致漂亮的脸庞，五官柔和细腻，完美光滑有光泽的皮肤，自然淡妆，明亮清澈的眼睛，温柔迷人的表情，柔和讨喜的光线，专业时尚摄影，面部焦点清晰，高度详细，显然是一位二十出头的成年人，丰满的乳房，丰满的胸部，纤细的腰肢，曼妙的女性身材。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797563964538-jdbbrr5y-1797563965322-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797563964538-jdbbrr5y-1797563965322-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/cream-hat-girl-cafe-portrait",
+      "reviewed_at": "2026-12-23T00:48:23.035Z",
+      "created_at": "2026-12-18T04:48:10.383Z",
+      "updated_at": "2026-12-23T00:48:23.035Z"
+    },
+    {
+      "id": 31041,
+      "slug": "korean-light-mature-home-selfie",
+      "title": "韩系轻熟风现代客厅居家自拍人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@jackchen1919",
+      "source_url": "https://x.com/jackchen1919/status/2133548843736387866",
+      "tags": [
+        "韩系美女",
+        "超写实",
+        "居家写真",
+        "轻熟风",
+        "人像摄影"
+      ],
+      "prompts": [
+        {
+          "text": "Real photography, 9:16 vertical composition, ultra-realistic high-definition portrait photography, Korean-style light mature sweet female style, realistic indoor mobile phone selfie video screenshot texture. An adult young East Asian woman, sitting upright on a modern living room sofa, body facing the camera directly, presenting a gentle, elegant, natural, and slightly intellectual Korean beauty image.\n\n【Facial Shape and Features】\nThe woman has a delicate and small oval face, wide at the top and narrow at the bottom, with a full and rounded forehead. The facial contour is smooth and soft, the jawline is clear but not overly sharp, and the chin is slender and rounded. The overall facial proportions are harmonious, with a natural Korean high-end feel. Eyebrows are naturally slender and flat, dark brown in color, light at the start and naturally tapering at the end. Eyes are slender almond-shaped, with delicate inner corners and slightly upturned outer corners. Natural and smooth double eyelids, bright and spirited eyes, dark brown pupils, gentle and calm gaze with a slight subtle smile. Light eye makeup, long and natural eyelashes. The bridge of the nose is slender and straight, the root is natural, the tip is small and exquisite, and the alae are narrow and natural. Lips are soft pink-coral, with clear upper lip lines and full, rounded lower lips. The lip surface has a faint watery luster, and the corners of the mouth are naturally slightly upturned, showing a gentle smile. The facial skin is fair and delicate, with an even skin tone and a natural soft pinkish flush. The makeup is clean and transparent. Overall features are exquisite and refined, not exaggerated, no heavy internet celebrity makeup.\n\n【Hairstyle and Hair Color】\nLong hair in deep chestnut brown to chocolate brown, with a natural brown luster. Natural side-parted hairstyle, fluffy and smooth at the top, natural lift at the roots. The front hair is naturally combed to both sides from the side part, forming a soft curved contour. The hair length exceeds the chest, featuring natural large wavy curls that are soft and loose, not neat small curls. Both sides of the hair fall naturally; a large amount of long hair on the right side extends down along the shoulder and chest, with the ends showing a natural fluffy wave arc. The hair on the left side gently fits the cheek and shoulder, with a few fine strands falling naturally near the collarbone. Distinct layers, smooth and shiny, presenting a realistic Korean long hair style.\n\n【Clothing and Accessories】\nWearing a black strapless tube-style slim-fit top with a simple horizontal straight neckline, exposing the full shoulders, collarbone, and neck line. The top is made of black soft elastic fabric, tightly fitting the body with a realistic and natural fabric texture. The upper edge of the tube top is decorated with a row of small horizontally arranged silver-white rhinestones or metal dot decorations, uniform in size, exquisite and low-key, producing subtle reflections under indoor light. The overall design is simple, elegant, and slightly refined. The bottom is paired with a black short slim-fit skirt and dark semi-transparent stockings, presenting a natural Korean light mature outfit. The clothing cut fits the body, the fabric is smooth, and details are realistic. Wearing an extremely thin silver necklace around the neck with a small, exquisite transparent crystal pendant in the center. Fingers have bright red nail polish, neatly trimmed with a delicate luster.\n\n【Sitting Posture and Hand Movements】\nThe character sits in the center of the sofa, body facing the camera, upper body naturally straight, shoulders relaxed, back maintaining a slight natural curve. Head tilted slightly to one side, face directly facing the camera, eyes naturally looking into the camera, showing a friendly and gentle expression. Hands are placed naturally in front of the thighs, in the center of the lower half of the frame. Both hands are gently overlapped and naturally held together, with fingers of one hand lightly resting on the other, fingers in a naturally relaxed curved state. Red manicure is clearly visible, wrists are naturally relaxed, no deliberate complex gestures. Legs are naturally together and slightly tilted to one side, sitting posture is dignified and relaxed, overall posture is elegant and natural, with a sense of daily life from a real selfie video.\n\n【Scene and Environment】\nModern warm living room, the character sits on a modern fabric sofa made of light gray and beige mixed woven fabric. The sofa back has a dense gray-white woven texture, with decorative pillows on both sides. The pillows feature a geometric color-blocking design, composed of simple geometric patterns in creamy white, dark blue-gray, caramel brown, and a small amount of orange-brown. To the left rear of the character's sofa back, there is a small white teddy bear toy wearing light brown clothes, serving as a lifelike decoration in the background. The background wall is clean light beige, the overall space is simple and tidy, without complex furniture or redundant decorations.\n\n【Photography Composition and Light】\n9:16 vertical mobile phone photography composition, the lens is located directly in front of the upper body, close to eye level, using a natural medium-close portrait perspective. The frame extends from the top of the head to the thighs, the character is centered, and the head, shoulders, hands, and legs are all clearly presented. Using bright and soft indoor diffuse light, the face is evenly lit, the hair has natural soft highlights, and the black clothing retains rich fabric details. Overall colors are natural and mild, with the light beige background forming a sharp contrast with the black clothing. Real mobile phone photography texture, high-definition facial details, real hair strands, real skin texture, accurate human proportions, real hand structure, Korean transparent makeup, soft and natural life-like photography effects.\n\n【Negative Prompt】\nAnime, illustration, 3D render, plastic face, European and American face, exaggerated internet celebrity face, round face, overly pointed chin, heavy makeup, thick eyebrows, exaggerated eyeliner, excessive skin smoothing, wig texture, short hair, black stiff straight hair, golden yellow hair, messy curls, clothing errors, shoulder straps, complex jewelry, wrong fingers, extra fingers, hand deformity, fused hands, distorted limbs, stiff sitting posture, disproportionate, overexposed, blurry, low resolution, over-sharpened, complex background, text, subtitles, watermark, logo.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "真人摄影，9:16竖幅构图，超写实高清人像摄影，韩系轻熟甜美女性风格，真实室内手机自拍视频截图质感。一位成年东亚年轻女性，端坐在现代客厅沙发上，身体正面朝向镜头，呈现温柔、优雅、自然、略带知性气质的韩系美女形象。\n\n【人物脸型与五官】\n\n女性拥有精致小巧的鹅蛋脸，脸型上宽下窄，额头饱满圆润，面部轮廓流畅柔和，下颌线清晰但不过分尖锐，下巴纤细圆润，整体面部比例协调，具有自然的韩系高级感。\n\n眉毛呈自然细长的平缓眉形，眉色为深棕色，眉头清淡，眉尾自然收细。眼睛为偏细长的杏仁形眼型，内眼角精致，外眼角微微上扬，双眼皮自然流畅，眼睛明亮有神，瞳孔深棕色，眼神温柔平静，带有轻微的含蓄笑意。眼妆清淡，睫毛纤长自然。\n\n鼻梁纤细挺直，山根自然，鼻尖小巧精致，鼻翼窄而自然。嘴唇呈柔和的粉珊瑚色，上唇线条清晰，下唇饱满圆润，唇面带有淡淡水润光泽，嘴角自然微微上扬，呈现温柔浅笑。\n\n面部肌肤白皙细腻，肤色均匀，带有自然柔和的粉润血色，妆容干净清透，整体五官精致秀气，不夸张，不要浓艳网红妆。\n\n【发型与发色】\n\n深栗棕色至巧克力棕色的长款头发，发丝具有自然的棕色光泽。采用自然偏分发型，顶部头发蓬松柔顺，发根自然隆起，额前头发从偏分位置向两侧自然梳开，形成柔和的弧形轮廓。\n\n头发长度超过胸部，整体为自然的大波浪卷发，卷度柔和松散，不是整齐的小卷。两侧头发自然垂落，右侧大量长发沿肩膀和胸前向下延伸，发尾呈现自然蓬松的波浪弧度。左侧头发轻轻贴合脸颊和肩部，几缕细碎发丝自然垂落在锁骨附近。发丝层次分明，柔顺有光泽，呈现真实的韩系长发造型。\n\n【服装与配饰】\n\n上身穿着黑色无肩带抹胸式修身上衣，采用简洁的横向平直领口设计，露出完整肩膀、锁骨和颈部线条。上衣采用黑色柔软弹力面料，紧密贴合身体，具有真实自然的面料质感。\n\n抹胸上衣胸口上缘装饰一排横向排列的小型银白色水钻或金属圆点装饰，大小均匀，精致低调，在室内光线下产生细微反光。整体设计简约、优雅、带有轻微精致感。\n\n下身搭配黑色短款修身裙装，搭配半透明深色丝袜，呈现自然的韩系轻熟穿搭。服装剪裁贴合身体，面料平整，细节真实。\n\n颈部佩戴一条极细的银色项链，中央悬挂一枚小巧精致的透明水晶吊坠。手指涂有鲜艳的红色指甲油，指甲修剪整齐，具有细腻光泽。\n\n【坐姿与手部动作】\n\n人物端坐在沙发中央，身体正面朝向镜头，上半身自然挺直，肩膀放松，腰背保持轻微自然弧度。头部微微向一侧倾斜，脸部正对镜头，眼睛自然注视镜头，呈现亲切温柔的表情。\n\n双手自然放在大腿前方，位于画面下半部分中央。两只手轻轻交叠并自然握在一起，一只手的手指轻轻搭在另一只手上，手指呈现自然放松的弯曲状态。红色美甲清晰可见，手腕自然放松，不刻意摆出复杂手势。\n\n双腿自然并拢并略微向一侧倾斜，坐姿端庄放松，整体姿态优雅自然，具有真实日常自拍视频的生活感。\n\n【场景与环境】\n\n现代温馨客厅，人物坐在一张浅灰色与米灰色混织面料的现代布艺沙发上。沙发靠背为细密的灰白色编织纹理，左右两侧摆放装饰靠枕。\n\n靠枕采用几何拼色设计，以米白色、深蓝灰色、焦糖棕色和少量橘棕色组成简洁的几何图案。人物左后方沙发靠背位置摆放一只小型白色泰迪熊玩偶，玩偶穿着浅棕色衣服，作为背景中的生活化装饰。\n\n背景墙为干净的浅米白色，整体空间简约整洁，没有复杂家具和多余装饰。\n\n【摄影构图与光线】\n\n9:16竖幅手机摄影构图，镜头位于人物上半身正前方，接近人物眼睛高度，采用自然的中近景人像视角。画面从人物头顶延伸至大腿位置，人物位于画面中央，头部、肩膀、双手及腿部均清晰呈现。\n\n采用明亮柔和的室内漫射光，面部受光均匀，头发具有自然柔和的高光，黑色服装保留丰富的面料细节。整体色彩自然温和，浅米白背景与黑色服装形成鲜明对比。\n\n真实手机摄影质感，高清面部细节，真实发丝，真实皮肤纹理，准确人体比例，真实手部结构，韩系清透妆容，柔和自然的生活化摄影效果。\n\n【负面提示词】\n\n动漫，插画，3D渲染，塑料脸，欧美脸，夸张网红脸，圆脸，过尖下巴，浓妆，粗眉毛，夸张眼线，过度磨皮，假发质感，短发，黑色死板直发，金黄色头发，凌乱卷发，服装错误，肩带，复杂首饰，错误手指，多余手指，手部畸形，双手融合，肢体扭曲，坐姿僵硬，比例失调，过度曝光，模糊，低清晰度，过度锐化，复杂背景，文字，字幕，水印，Logo，",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797564084699-okv5gax0-1797564087989-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797564084699-okv5gax0-1797564087989-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/korean-light-mature-home-selfie",
+      "reviewed_at": "2026-12-23T00:48:22.917Z",
+      "created_at": "2026-12-18T04:48:10.324Z",
+      "updated_at": "2026-12-23T00:48:22.917Z"
+    },
+    {
+      "id": 31040,
+      "slug": "morning-glow-eurasian-girl-close-up",
+      "title": "晨光微醺欧亚少女极近景写实抓拍",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@Aimi_kute",
+      "source_url": "https://x.com/Aimi_kute/status/2133449615265722804",
+      "tags": [
+        "极近景",
+        "雀斑妆",
+        "混血感",
+        "胶片感",
+        "真实感"
+      ],
+      "prompts": [
+        {
+          "text": "9:16 vertical shot, extreme close-up, the face occupies the vast majority of the frame, cropped from below the chin to the forehead, hair cropped by the top edge, framing shifted slightly to the right. 22-year-old Eurasian girl, small and exquisite perfect oval face, fair and rosy transparent skin, faint freckles on the bridge of the nose, flushed cheeks, light brown messy curly hair, a few strands sticking to the forehead. Large and watery blue-grey eyes, long and curled eyelashes, eyelids slightly drooping, gaze blurred and looking towards the camera. Small straight nose, pink and full lips slightly parted, moist and shiny, slightly trembling. Casual phone snapshot, morning oblique sunlight, slight soft focus, background completely blurred, pores, fine hairs, and freckles clearly visible, unedited, photorealistic snapshot.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "9:16竖图，极近景，脸部占据画面绝大部分，从下巴下方裁切至额头，头发被上边缘裁掉，画面偏右。22岁欧亚混血女孩，小巧精致的完美鹅蛋脸，白里透红的清透肌肤，鼻梁上有淡淡的雀斑，双颊泛红，浅棕色蓬乱卷发，几缕贴在额头上。大而水汪汪的蓝灰色眼睛，长而卷翘的睫毛，眼皮微垂，目光迷离地望向镜头。小巧挺直的鼻子，粉嫩饱满的嘴唇微微张开，湿润发亮，微微颤抖。手机随手匆忙拍摄的照片，清晨斜射的阳光，画面略微柔焦，背景完全虚化，毛孔、绒毛和雀斑清晰可见，未经修图，照片级写实的抓拍。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797564136387-gioim0ro-1797564138426-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797564136387-gioim0ro-1797564138426-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/morning-glow-eurasian-girl-close-up",
+      "reviewed_at": "2026-12-23T00:48:22.787Z",
+      "created_at": "2026-12-18T04:48:10.323Z",
+      "updated_at": "2026-12-23T00:48:22.787Z"
+    },
+    {
+      "id": 31039,
+      "slug": "midnight-earring-removal-moment",
+      "title": "凌晨微光下独自摘下耳环的静谧时刻",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@christosina",
+      "source_url": "https://x.com/christosina/status/2133613994598633967",
+      "tags": [
+        "胶片感",
+        "复古风",
+        "睡前",
+        "氛围感",
+        "写实"
+      ],
+      "prompts": [
+        {
+          "text": "At 12:15 AM inside a narrow bedroom dressing nook, an adult woman sits sideways on a padded wooden vanity stool, quietly removing a small gold hoop earring from her left earlobe. Her head tilts slightly toward her raised hand as she carefully works the earring clasp free, her heavy-lidded eyes looking downward with the unmistakable fatigue of someone preparing to go to bed. A half-opened velvet jewelry tray rests near her elbow on the dark oak vanity, marking the final moments of her nighttime routine.\n\nThis 25-year-old Caucasian woman has a heart-shaped face, delicate pointed chin, and warm ivory skin with soft neutral undertones. Her dark brown eyes appear heavy-lidded and slightly unfocused, framed by naturally full eyebrows, a straight nose, and softly curved lips. She has a soft athletic build and a faint dimple just outside the right corner of her mouth. Her long, wavy espresso-brown hair falls loosely forward over her left shoulder, leaving the nape and right side of her neck exposed. She has no tattoos.\n\nShe wears a heavy dark espresso velvet wrap robe, loosely belted at the waist, with its wide collar naturally slipping below her right shoulder and exposing part of her upper back. Beneath it, a fitted charcoal ribbed cotton bralette is partially visible along her side. Soft wide-leg lounge trousers complete her relaxed nighttime clothing. The plush velvet absorbs the surrounding darkness while catching subtle amber highlights along the folds of her sleeve, shoulder, and forearm. Her exposed collarbone and shoulder retain realistic skin texture and delicate natural body hair.\n\nThe vintage dark oak vanity occupies the left side of the composition. Its tabletop holds a clear glass perfume atomizer, a worn wooden bristle hairbrush, a small linen jewelry cloth, and an open burgundy velvet jewelry tray containing a few pieces of gold jewelry. An aged decorative wooden frame and muted plaster bedroom wall provide understated architectural detail in the background. No mirror or reflective surface is visible anywhere in the composition. The surrounding bedroom recedes into soft, natural darkness.\n\nThe camera is positioned approximately 1.5 meters in front of her, slightly to her left, at seated eye level, capturing a natural three-quarter side view. Her face, raised hand, and exposed shoulder are directly visible to the camera. The composition places her face near the upper-left intersection of the rule of thirds, while the dark velvet robe creates a substantial foreground shape along the lower-right portion of the frame. The vanity objects remain recognizable near the lower-left edge. An 85mm portrait lens at f/2.2 creates shallow optical depth, keeping her eyes and fingers near the earring in critical focus while allowing the distant bedroom background to dissolve into creamy defocus.\n\nA single low-wattage pleated tungsten table lamp positioned at the far left of the vanity serves as the sole practical light source. Its warm directional glow falls gently across her face, jawline, fingers, and bare right shoulder, creating soft dimensional shadows beneath her cheekbones and along her neck. The remaining room stays naturally dark, with no artificial fill, studio strobes, overhead fixtures, or additional lighting sources.\n\nPhotographed with a medium-format analog aesthetic inspired by Kodak Portra 800, the image features fine organic film grain, creamy highlight roll-off, subtle halation around the lampshade, and naturally muted shadow detail. The color palette emphasizes deep espresso browns, warm amber skin tones, antique oak, and subdued charcoal. Preserve authentic skin pores, faint imperfections, natural under-eye fatigue, delicate facial details, and realistic fabric texture. The overall photograph should feel like an intimate, unposed nighttime moment captured on genuine analog film rather than a polished commercial fashion portrait.\n\nNegative: mirrors, reflections, reflected faces, reflective glass surfaces, plastic skin, beauty filters, artificial skin smoothing, airbrushed skin, digital gloss, over-processing, unnatural glow, excessive saturation, artificial lighting, studio strobes, artificial-looking makeup, synthetic materials, modern swimsuits, deformed hands, deformed feet, extra fingers, extra limbs, duplicate limbs, distorted facial anatomy, unrealistic body proportions, unnatural symmetry, cartoon rendering, 3D rendering, digital illustration aesthetics, text, logos, trademarks, watermarks.\n\n--ar 2:3 --style raw --s 90",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "凌晨12:15分，在一个狭窄的卧室梳妆角落里，一位成年女性侧坐在有软垫的木制梳妆凳上，静静地从左耳垂上摘下一个小金圆环耳环。当她小心翼翼地解开耳环扣时，她的头微微向抬起的手倾斜，她沉重的眼睑向下看，带着准备睡觉的人特有的明显疲惫感。一个半开的丝绒珠宝盘放在深色橡木梳妆台上靠近她手肘的地方，标志着她夜间日常生活的最后时刻。\n\n这位25岁的白人女性拥有一张心形脸，精致的尖下巴，以及带有柔和中性底色的温暖象牙色皮肤。她的深褐色眼睛显得眼睑沉重且略显失焦，由自然丰满的眉毛、挺直的鼻子和柔和曲线的嘴唇勾勒。她体态匀称，在右嘴角外侧有一个淡淡的酒窝。她长而波浪状的浓缩咖啡棕色头发松散地垂在左肩上，露出了颈背和脖子右侧。她没有纹身。\n\n她穿着一件厚重的深浓缩咖啡色丝绒裹身袍，腰间松松地系着腰带，宽大的领子自然地滑落到右肩下方，露出部分上背部。在长袍下，侧面隐约可见一件贴身的木炭色罗纹棉质内衣。柔软的宽腿家居裤完成了她放松的夜间着装。华丽的丝绒吸收了周围的黑暗，同时在袖子、肩膀和前臂的褶皱处捕捉到了微妙的琥珀色高光。她裸露的锁骨和肩膀保留了真实的皮肤纹理和细腻的自然体毛。\n\n复古深色橡木梳妆台占据了构图的左侧。桌面上放着一个透明玻璃香水喷雾器、一把磨损的木柄鬃毛发梳、一块小亚麻珠宝布和一个装着几件金饰的敞开的勃艮第红色丝绒珠宝盘。背景中陈旧的装饰性木框和柔和的石膏卧室墙壁提供了低调的建筑细节。构图中任何地方都看不到镜子或反射面。周围的卧室退入柔和、自然的黑暗中。\n\n摄像机位于她正前方约1.5米处，稍微偏向她的左侧，处于坐姿视线高度，捕捉自然的四分之三侧面视图。她的脸、抬起的手和裸露的肩膀对摄像机直接可见。构图将她的脸置于三分法则的左上交点附近，而深色丝绒长袍在画面的右下部分创造了一个实质性的前景形状。梳妆台上的物体在左下边缘附近保持可辨认。f/2.2的85mm肖像镜头创造了浅光学深度，使她的眼睛和耳环附近的手指处于关键焦距，同时让远处的卧室背景溶解成奶油般的散焦。\n\n位于梳妆台最左侧的单盏低瓦数褶皱钨丝台灯是唯一实用的光源。它温暖的定向光芒轻轻洒在她的脸、下颌线、手指和裸露的右肩上，在颧骨下方和颈部创造出柔和的空间阴影。房间的其余部分保持自然黑暗，没有人工补光、影棚闪光灯、顶灯或其他额外光源。\n\n以受柯达Portra 800启发的感中画幅模拟美学拍摄，图像具有细腻的有机胶片颗粒、奶油般的高光衰减、灯罩周围微妙的光晕以及自然柔和的阴影细节。色调强调深浓缩咖啡棕色、温暖的琥珀色肤色、古董橡木和低沉的木炭色。保留真实的皮肤毛孔、淡淡的瑕疵、自然的眼下疲惫感、细腻的面部细节和真实的织物纹理。整体照片应该感觉像是一个捕捉在真实模拟胶片上的亲密、无摆拍的深夜时刻，而不是一张精修的商业时尚肖像。\n\nNegative: 镜子，反射，反射的脸，反光的玻璃表面，塑料皮肤，美颜滤镜，人工皮肤平滑，喷枪皮肤，数字光泽，过度处理，不自然的光泽，过度饱和，人工照明，影棚闪光灯，人造化妆感，合成材料，现代泳装，畸形的手，畸形的脚，多余的手指，多余的肢体，重复的肢体，扭曲的面部解剖，不真实的身体比例，不自然的对称，卡通渲染，3D渲染，数字插画美学，文字，标志，商标，水印。\n\n--ar 2:3 --style raw --s 90",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797563930387-3wsebccd-1797563931033-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797563930387-3wsebccd-1797563931033-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/midnight-earring-removal-moment",
+      "reviewed_at": "2026-12-23T00:48:22.751Z",
+      "created_at": "2026-12-18T04:48:10.302Z",
+      "updated_at": "2026-12-23T00:48:22.751Z"
     },
     {
       "id": 31036,
@@ -4061,7 +4811,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/tokyo-shibuya-sweet-cool-girl",
       "reviewed_at": "2026-12-16T01:24:44.472Z",
       "created_at": "2026-12-14T11:21:55.521Z",
-      "updated_at": "2026-12-16T01:24:44.472Z"
+      "updated_at": "2026-12-23T02:10:24.893Z"
     },
     {
       "id": 30893,
@@ -4414,7 +5164,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/realistic-young-woman-mirror-selfie-grainy-low-light",
       "reviewed_at": "2026-12-17T00:22:05.841Z",
       "created_at": "2026-12-13T10:52:51.075Z",
-      "updated_at": "2026-12-17T00:22:05.841Z"
+      "updated_at": "2026-12-22T12:16:24.371Z"
     },
     {
       "id": 30881,
@@ -5994,7 +6744,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/fox-like-woman-oriental-style-smartphone-selfie",
       "reviewed_at": "2026-12-16T01:24:20.675Z",
       "created_at": "2026-12-10T11:47:11.173Z",
-      "updated_at": "2026-12-16T01:24:20.675Z"
+      "updated_at": "2026-12-23T02:24:28.057Z"
     },
     {
       "id": 30830,
@@ -9131,7 +9881,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/xia-dynasty-imperial-consort-mo-xi-cinematic-portrait",
       "reviewed_at": "2026-12-13T02:31:22.603Z",
       "created_at": "2026-12-07T05:52:57.863Z",
-      "updated_at": "2026-12-13T02:31:22.603Z"
+      "updated_at": "2026-12-22T16:39:44.277Z"
     },
     {
       "id": 30725,
@@ -11083,7 +11833,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/shang-dynasty-priestess-photorealistic-portrait",
       "reviewed_at": "2026-12-12T03:23:09.336Z",
       "created_at": "2026-12-05T04:29:55.099Z",
-      "updated_at": "2026-12-12T03:23:09.336Z"
+      "updated_at": "2026-12-22T22:43:32.086Z"
     },
     {
       "id": 30662,
@@ -26061,7 +26811,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/hyper-realistic-commercial-portrait-heterochromia-silver-hair",
       "reviewed_at": "2026-11-30T08:26:36.858Z",
       "created_at": "2026-11-24T01:13:45.431Z",
-      "updated_at": "2026-11-30T08:26:36.858Z"
+      "updated_at": "2026-12-21T19:19:12.204Z"
     },
     {
       "id": 30174,
@@ -31721,7 +32471,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/invisible-ingredients-conceptual-art-poster",
       "reviewed_at": "2026-11-26T14:48:08.514Z",
       "created_at": "2026-11-23T01:32:23.325Z",
-      "updated_at": "2026-11-26T14:48:08.514Z"
+      "updated_at": "2026-12-20T09:39:44.890Z"
     },
     {
       "id": 29998,
@@ -51527,7 +52277,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/korean-style-ccd-flash-subway-date-cosplay",
       "reviewed_at": "2026-11-13T00:23:55.739Z",
       "created_at": "2026-11-09T08:38:39.274Z",
-      "updated_at": "2026-11-20T16:53:43.279Z"
+      "updated_at": "2026-12-22T06:23:16.809Z"
     },
     {
       "id": 29350,
@@ -64561,7 +65311,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/low-key-east-asian-woman-white-shirt-portrait",
       "reviewed_at": "2026-11-01T02:27:08.178Z",
       "created_at": "2026-10-27T15:59:42.894Z",
-      "updated_at": "2026-11-21T22:37:13.688Z"
+      "updated_at": "2026-12-23T16:07:34.666Z"
     },
     {
       "id": 28936,
@@ -67950,7 +68700,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/yuanye-kui-cyber-gothic-academy-character-sheet",
       "reviewed_at": "2026-10-29T01:10:52.911Z",
       "created_at": "2026-10-25T15:54:40.197Z",
-      "updated_at": "2026-12-05T17:18:35.173Z"
+      "updated_at": "2026-12-23T16:47:43.259Z"
     },
     {
       "id": 28829,
@@ -130198,7 +130948,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/korean-woman-fitting-room-mirror-selfie-cool-grey-style",
       "reviewed_at": "2026-09-17T14:54:50.326Z",
       "created_at": "2026-09-14T03:35:03.805Z",
-      "updated_at": "2026-11-18T13:06:10.391Z"
+      "updated_at": "2026-12-23T03:57:43.670Z"
     },
     {
       "id": 26653,
@@ -131862,7 +132612,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/tang-dynasty-noblewomen-night-gathering-shuanglu",
       "reviewed_at": "2026-09-16T01:38:41.446Z",
       "created_at": "2026-09-13T15:37:30.781Z",
-      "updated_at": "2026-11-14T02:18:31.017Z"
+      "updated_at": "2026-12-17T21:59:23.389Z"
     },
     {
       "id": 26598,
@@ -133244,7 +133994,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/high-fashion-editorial-ivory-satin-portrait-prompt",
       "reviewed_at": "2026-09-15T01:07:57.296Z",
       "created_at": "2026-09-13T15:17:16.716Z",
-      "updated_at": "2026-11-17T22:42:33.250Z"
+      "updated_at": "2026-12-20T22:38:07.024Z"
     },
     {
       "id": 26553,
@@ -133628,7 +134378,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/raiden-shogun-anime-editorial-poster-art",
       "reviewed_at": "2026-09-15T01:07:57.546Z",
       "created_at": "2026-09-13T15:17:16.621Z",
-      "updated_at": "2026-11-17T17:06:05.094Z"
+      "updated_at": "2026-12-22T02:48:13.430Z"
     },
     {
       "id": 26541,
@@ -139253,7 +140003,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/minimalist-closet-woman-still",
       "reviewed_at": "2026-09-18T00:42:28.431Z",
       "created_at": "2026-09-11T11:55:38.445Z",
-      "updated_at": "2026-11-20T01:37:34.635Z"
+      "updated_at": "2026-12-21T08:07:48.785Z"
     },
     {
       "id": 26317,
@@ -145797,7 +146547,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/korean-supermarket-cereal-shelf-date-snapshot",
       "reviewed_at": "2026-09-10T05:24:16.173Z",
       "created_at": "2026-09-08T05:26:21.854Z",
-      "updated_at": "2026-11-18T03:06:26.598Z"
+      "updated_at": "2026-12-19T13:55:08.071Z"
     },
     {
       "id": 26098,
@@ -147621,7 +148371,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/european-architecture-etching-comparison-poster",
       "reviewed_at": "2026-09-09T16:37:24.048Z",
       "created_at": "2026-09-08T05:00:21.363Z",
-      "updated_at": "2026-11-15T21:09:19.124Z"
+      "updated_at": "2026-12-23T00:48:02.612Z"
     },
     {
       "id": 26037,
@@ -151937,7 +152687,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/post-cosplay-fallen-angel-midnight-phone-snap",
       "reviewed_at": "2026-09-07T11:58:09.145Z",
       "created_at": "2026-09-06T12:51:34.318Z",
-      "updated_at": "2026-11-17T04:24:32.363Z"
+      "updated_at": "2026-12-22T15:01:25.374Z"
     },
     {
       "id": 25894,
@@ -156869,7 +157619,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/elevator-mirror-selfie-hourglass-east-asian-woman-editorial",
       "reviewed_at": "2026-09-08T16:01:54.464Z",
       "created_at": "2026-09-04T14:38:06.256Z",
-      "updated_at": "2026-11-16T17:45:18.990Z"
+      "updated_at": "2026-12-22T01:48:30.713Z"
     },
     {
       "id": 25714,
@@ -159019,7 +159769,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/high-definition-cold-tone-film-aesthetic-east-asian-woman-portrait",
       "reviewed_at": "2026-09-03T13:59:50.762Z",
       "created_at": "2026-09-03T13:37:45.642Z",
-      "updated_at": "2026-11-16T06:29:00.191Z"
+      "updated_at": "2026-12-19T16:27:04.913Z"
     },
     {
       "id": 25641,
@@ -169679,7 +170429,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/high-end-morning-luxury-fashion-editorial",
       "reviewed_at": "2026-09-08T16:01:54.475Z",
       "created_at": "2026-08-30T14:25:43.101Z",
-      "updated_at": "2026-11-17T02:38:03.333Z"
+      "updated_at": "2026-12-22T02:35:55.970Z"
     },
     {
       "id": 25267,
@@ -170479,7 +171229,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/retro-travel-montage-poster-design",
       "reviewed_at": "2026-08-31T01:48:22.395Z",
       "created_at": "2026-08-30T14:18:24.922Z",
-      "updated_at": "2026-11-11T23:24:29.126Z"
+      "updated_at": "2026-12-22T01:25:48.941Z"
     },
     {
       "id": 25240,
@@ -172463,7 +173213,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/korean-girlfriend-video-call-screenshot-vibe",
       "reviewed_at": "2026-08-30T02:03:44.937Z",
       "created_at": "2026-08-29T15:05:39.008Z",
-      "updated_at": "2026-11-14T14:45:35.387Z"
+      "updated_at": "2026-12-22T07:00:38.757Z"
     },
     {
       "id": 25173,
@@ -174770,7 +175520,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/ultra-realistic-iphone-17-pro-selfie-east-asian-woman",
       "reviewed_at": "2026-08-29T14:44:29.808Z",
       "created_at": "2026-08-28T15:35:06.793Z",
-      "updated_at": "2026-11-20T03:48:43.356Z"
+      "updated_at": "2026-12-21T04:49:06.796Z"
     },
     {
       "id": 25096,
@@ -175122,7 +175872,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/japanese-woman-hotel-morning-makeup-portrait",
       "reviewed_at": "2026-08-29T01:08:57.488Z",
       "created_at": "2026-08-28T15:34:45.022Z",
-      "updated_at": "2026-11-08T19:29:09.502Z"
+      "updated_at": "2026-12-18T13:09:52.319Z"
     },
     {
       "id": 25085,
@@ -178187,7 +178937,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/premium-minimalist-travel-poster-design",
       "reviewed_at": "2026-08-28T09:29:46.739Z",
       "created_at": "2026-08-27T12:37:06.562Z",
-      "updated_at": "2026-11-20T11:35:23.006Z"
+      "updated_at": "2026-12-11T00:33:17.766Z"
     },
     {
       "id": 24979,
@@ -183228,7 +183978,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/paris-minimalist-flat-vector-travel-poster",
       "reviewed_at": "2026-08-27T11:19:09.685Z",
       "created_at": "2026-08-26T13:55:21.878Z",
-      "updated_at": "2026-11-18T02:25:12.248Z"
+      "updated_at": "2026-12-13T08:58:14.897Z"
     },
     {
       "id": 24808,
@@ -184195,7 +184945,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/playful-korean-woman-beige-dress-wooden-bench",
       "reviewed_at": "2026-08-26T16:26:03.472Z",
       "created_at": "2026-08-25T14:16:03.739Z",
-      "updated_at": "2026-11-10T12:35:24.190Z"
+      "updated_at": "2026-12-12T07:19:44.757Z"
     },
     {
       "id": 24773,
@@ -185673,7 +186423,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/young-woman-vintage-gown-rustic-indoor-setting",
       "reviewed_at": "2026-08-29T14:43:32.020Z",
       "created_at": "2026-08-23T14:45:10.536Z",
-      "updated_at": "2026-11-19T07:18:23.096Z"
+      "updated_at": "2026-12-19T03:51:25.554Z"
     },
     {
       "id": 24723,
@@ -188077,7 +188827,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/pearl-apricot-draped-dress-sculpture-studio",
       "reviewed_at": "2026-09-02T14:50:57.782Z",
       "created_at": "2026-08-21T13:57:53.472Z",
-      "updated_at": "2026-11-19T02:57:07.016Z"
+      "updated_at": "2026-12-15T04:54:35.768Z"
     },
     {
       "id": 24620,
@@ -191560,7 +192310,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/epic-oriental-canyon-gate-ruins",
       "reviewed_at": "2026-09-01T01:20:37.923Z",
       "created_at": "2026-08-21T04:37:26.033Z",
-      "updated_at": "2026-11-09T02:16:44.099Z"
+      "updated_at": "2026-12-21T01:11:43.452Z"
     },
     {
       "id": 24474,
@@ -192557,7 +193307,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/beautiful-asian-woman-dunhuang-dreamcore-style",
       "reviewed_at": "2026-08-28T14:26:04.872Z",
       "created_at": "2026-08-20T15:03:32.715Z",
-      "updated_at": "2026-11-17T01:10:50.347Z"
+      "updated_at": "2026-12-17T07:38:48.942Z"
     },
     {
       "id": 24441,
@@ -193261,7 +194011,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/photo-to-hand-drawn-2d-storybook-character",
       "reviewed_at": "2026-08-28T01:24:36.127Z",
       "created_at": "2026-08-20T14:52:05.080Z",
-      "updated_at": "2026-11-18T08:28:54.289Z"
+      "updated_at": "2026-12-22T15:44:22.523Z"
     },
     {
       "id": 24419,
@@ -193869,7 +194619,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/japanese-woman-window-selfie-portrait",
       "reviewed_at": "2026-08-26T14:13:00.671Z",
       "created_at": "2026-08-20T14:45:26.180Z",
-      "updated_at": "2026-11-12T10:43:23.324Z"
+      "updated_at": "2026-12-20T04:13:50.752Z"
     },
     {
       "id": 24398,
@@ -198655,7 +199405,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/mini-singer-on-clothespin-stage",
       "reviewed_at": "2026-09-03T13:57:02.244Z",
       "created_at": "2026-08-20T05:00:12.142Z",
-      "updated_at": "2026-11-08T14:29:14.004Z"
+      "updated_at": "2026-12-22T04:50:30.459Z"
     },
     {
       "id": 24212,
@@ -204036,7 +204786,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/summer-palace-durex-vibrator-design-1787122845265",
       "reviewed_at": "2026-08-25T01:22:56.772Z",
       "created_at": "2026-08-19T07:00:45.370Z",
-      "updated_at": "2026-11-17T13:38:41.784Z"
+      "updated_at": "2026-12-10T15:31:55.313Z"
     },
     {
       "id": 24017,
@@ -215337,7 +216087,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/modern-editorial-visual-chushu-solar-term",
       "reviewed_at": "2026-08-22T01:39:27.913Z",
       "created_at": "2026-08-17T14:33:38.060Z",
-      "updated_at": "2026-11-18T14:26:30.497Z"
+      "updated_at": "2026-12-16T05:47:42.415Z"
     },
     {
       "id": 23589,
@@ -216265,7 +217015,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/realistic-japanese-woman-night-riverside-smartphone-photo",
       "reviewed_at": "2026-08-22T01:39:27.894Z",
       "created_at": "2026-08-17T14:21:57.649Z",
-      "updated_at": "2026-11-19T10:02:51.655Z"
+      "updated_at": "2026-12-22T21:15:09.282Z"
     },
     {
       "id": 23557,
@@ -224111,7 +224861,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/vibrant-travel-paper-cutout-collage-poster",
       "reviewed_at": "2026-08-20T01:35:40.338Z",
       "created_at": "2026-08-16T15:36:16.144Z",
-      "updated_at": "2026-11-19T08:07:52.731Z"
+      "updated_at": "2026-12-18T12:23:37.290Z"
     },
     {
       "id": 23270,
@@ -242515,7 +243265,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/east-asian-woman-bedroom-lifestyle-boudoir-photography",
       "reviewed_at": "2026-08-27T01:00:34.767Z",
       "created_at": "2026-08-11T14:26:17.303Z",
-      "updated_at": "2026-11-20T04:44:09.614Z"
+      "updated_at": "2026-12-21T15:36:56.782Z"
     },
     {
       "id": 22609,
@@ -243987,7 +244737,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/korean-woman-hanfu-ancient-style-portrait",
       "reviewed_at": "2026-08-15T02:31:01.888Z",
       "created_at": "2026-08-11T14:08:54.164Z",
-      "updated_at": "2026-11-21T14:14:16.092Z"
+      "updated_at": "2026-12-21T02:57:34.100Z"
     },
     {
       "id": 22560,
@@ -252619,7 +253369,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/adult-women-fresh-nautical-summer-outfit",
       "reviewed_at": "2026-08-16T01:15:31.071Z",
       "created_at": "2026-08-10T14:10:20.891Z",
-      "updated_at": "2026-11-16T05:17:21.030Z"
+      "updated_at": "2026-12-21T09:15:09.450Z"
     },
     {
       "id": 22241,
@@ -253803,7 +254553,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/ultra-realistic-vintage-boxing-gym-fashion-portrait",
       "reviewed_at": "2026-08-12T16:04:00.186Z",
       "created_at": "2026-08-10T13:59:20.315Z",
-      "updated_at": "2026-11-18T06:08:23.834Z"
+      "updated_at": "2026-12-17T11:54:27.646Z"
     },
     {
       "id": 22201,
@@ -255787,7 +256537,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/mist-warmth-early-clear-skies-east-asian-beauty-hotel-portrait",
       "reviewed_at": "2026-08-11T02:58:46.126Z",
       "created_at": "2026-08-07T14:56:10.719Z",
-      "updated_at": "2026-11-17T18:00:29.129Z"
+      "updated_at": "2026-12-21T18:18:47.313Z"
     },
     {
       "id": 22138,
@@ -269281,7 +270031,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/minimalist-food-opening-poster",
       "reviewed_at": "2026-08-07T15:18:46.363Z",
       "created_at": "2026-08-05T05:31:17.080Z",
-      "updated_at": "2026-11-21T08:02:10.719Z"
+      "updated_at": "2026-12-18T18:47:35.254Z"
     },
     {
       "id": 21647,
@@ -293349,7 +294099,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/high-tang-dynasty-court-beauty-dawn-makeup-removal-cg-illustration",
       "reviewed_at": "2026-08-06T15:02:27.482Z",
       "created_at": "2026-08-02T15:15:08.602Z",
-      "updated_at": "2026-11-20T22:49:09.521Z"
+      "updated_at": "2026-12-18T13:58:46.769Z"
     },
     {
       "id": 20770,
@@ -297238,7 +297988,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/surreal-city-rooftop-sneaker-billboard",
       "reviewed_at": "2026-08-03T10:48:47.945Z",
       "created_at": "2026-08-02T01:37:31.188Z",
-      "updated_at": "2026-11-17T09:27:50.377Z"
+      "updated_at": "2026-12-16T20:48:49.095Z"
     },
     {
       "id": 20629,
@@ -300915,7 +301665,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/xianxia-lotus-lamp-goddess-portrait",
       "reviewed_at": "2026-08-06T01:32:10.767Z",
       "created_at": "2026-08-01T15:36:29.127Z",
-      "updated_at": "2026-11-20T07:48:05.060Z"
+      "updated_at": "2026-12-22T23:28:12.259Z"
     },
     {
       "id": 20493,
@@ -302073,7 +302823,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/velora-luxury-real-estate-interior-sales-poster",
       "reviewed_at": "2026-08-05T09:32:47.162Z",
       "created_at": "2026-08-01T15:23:18.647Z",
-      "updated_at": "2026-11-17T11:35:03.745Z"
+      "updated_at": "2026-12-23T04:48:27.164Z"
     },
     {
       "id": 20454,
@@ -319856,7 +320606,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/cinematic-athletic-editorial-portrait-east-asian-woman",
       "reviewed_at": "2026-08-02T01:53:56.338Z",
       "created_at": "2026-07-30T15:47:36.383Z",
-      "updated_at": "2026-11-16T03:07:14.267Z"
+      "updated_at": "2026-12-22T08:36:43.734Z"
     },
     {
       "id": 19816,
@@ -320531,7 +321281,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/cinematic-vintage-portrait-exhibition-room-japanese-mural",
       "reviewed_at": "2026-08-02T01:50:01.413Z",
       "created_at": "2026-07-30T15:31:57.940Z",
-      "updated_at": "2026-11-13T18:31:16.989Z"
+      "updated_at": "2026-12-14T19:40:19.681Z"
     },
     {
       "id": 19795,
@@ -322626,7 +323376,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/tiny-animal-pov-rooftop-phone-chase",
       "reviewed_at": "2026-08-01T14:33:32.448Z",
       "created_at": "2026-07-29T16:03:06.293Z",
-      "updated_at": "2026-11-06T21:24:37.713Z"
+      "updated_at": "2026-12-22T15:09:33.979Z"
     },
     {
       "id": 19720,
@@ -329292,7 +330042,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/high-end-nev-brand-kv",
       "reviewed_at": "2026-08-01T14:29:46.945Z",
       "created_at": "2026-07-29T04:16:25.149Z",
-      "updated_at": "2026-11-16T15:54:36.704Z"
+      "updated_at": "2026-12-19T05:00:09.624Z"
     },
     {
       "id": 19487,
@@ -332297,7 +333047,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/realistic-ancient-style-portrait-new-chinese-lifestyle",
       "reviewed_at": "2026-07-31T14:48:51.882Z",
       "created_at": "2026-07-28T14:40:32.902Z",
-      "updated_at": "2026-11-20T16:14:17.811Z"
+      "updated_at": "2026-12-21T20:51:50.044Z"
     },
     {
       "id": 19377,
@@ -337215,7 +337965,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/hyper-realistic-fashion-editorial-east-asian-woman-black-satin-dress",
       "reviewed_at": "2026-07-30T16:23:21.091Z",
       "created_at": "2026-07-27T15:21:30.878Z",
-      "updated_at": "2026-11-13T07:05:11.661Z"
+      "updated_at": "2026-12-21T15:06:01.901Z"
     },
     {
       "id": 19203,
@@ -337408,7 +338158,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/cheerful-east-asian-woman-portrait-yellow-plaid-shirt",
       "reviewed_at": "2026-07-30T02:38:38.271Z",
       "created_at": "2026-07-27T15:18:14.453Z",
-      "updated_at": "2026-11-20T08:07:53.969Z"
+      "updated_at": "2026-12-17T20:23:16.259Z"
     },
     {
       "id": 19197,
@@ -345510,7 +346260,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/young-east-asian-woman-kitchen-lifestyle-portrait",
       "reviewed_at": "2026-07-29T15:23:22.835Z",
       "created_at": "2026-07-25T14:54:40.976Z",
-      "updated_at": "2026-11-20T13:16:48.958Z"
+      "updated_at": "2026-12-16T14:47:49.425Z"
     },
     {
       "id": 18900,
@@ -356527,7 +357277,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/korean-high-end-fashion-portrait-photography-prompt",
       "reviewed_at": "2026-07-28T02:14:16.526Z",
       "created_at": "2026-07-23T15:09:34.968Z",
-      "updated_at": "2026-11-15T01:32:40.506Z"
+      "updated_at": "2026-12-19T21:45:11.266Z"
     },
     {
       "id": 18510,
@@ -356945,7 +357695,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/one-piece-female-characters-aquarium-tunnel-photography",
       "reviewed_at": "2026-07-28T02:07:02.812Z",
       "created_at": "2026-07-23T15:02:58.920Z",
-      "updated_at": "2026-11-19T16:24:01.965Z"
+      "updated_at": "2026-12-12T12:27:50.714Z"
     },
     {
       "id": 18495,
@@ -367635,7 +368385,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/luxury-korean-beauty-chocolate-campaign-editorial",
       "reviewed_at": "2026-07-24T15:11:44.622Z",
       "created_at": "2026-07-20T14:47:03.086Z",
-      "updated_at": "2026-11-17T08:38:58.470Z"
+      "updated_at": "2026-12-23T01:17:40.637Z"
     },
     {
       "id": 18121,
@@ -367699,7 +368449,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/ultra-realistic-japanese-woman-motorcycle-selfie-golden-hour",
       "reviewed_at": "2026-07-24T15:11:48.765Z",
       "created_at": "2026-07-20T14:45:30.121Z",
-      "updated_at": "2026-11-16T03:27:04.737Z"
+      "updated_at": "2026-12-22T05:01:15.046Z"
     },
     {
       "id": 18119,
@@ -368918,7 +369668,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/ice-skating-lifestyle-phone-gallery-collage",
       "reviewed_at": "2026-07-24T08:56:16.745Z",
       "created_at": "2026-07-20T14:15:55.624Z",
-      "updated_at": "2026-11-17T21:20:36.599Z"
+      "updated_at": "2026-12-22T14:43:38.242Z"
     },
     {
       "id": 18081,
@@ -370109,7 +370859,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/joyful-rainy-day-kids-advertisement-poster",
       "reviewed_at": "2026-07-22T14:52:28.226Z",
       "created_at": "2026-07-18T15:26:22.264Z",
-      "updated_at": "2026-11-16T12:56:19.465Z"
+      "updated_at": "2026-12-20T00:43:58.317Z"
     },
     {
       "id": 18042,
@@ -370815,7 +371565,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/lululemon-impact-type-riot-sports-bra-campaign-poster",
       "reviewed_at": "2026-07-22T14:51:53.959Z",
       "created_at": "2026-07-18T14:53:50.050Z",
-      "updated_at": "2026-11-20T14:07:25.084Z"
+      "updated_at": "2026-12-19T13:53:40.155Z"
     },
     {
       "id": 18020,
@@ -372235,7 +372985,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/intellectual-bookstore-girl-cold-white-ccd-lifestyle",
       "reviewed_at": "2026-07-21T14:48:21.335Z",
       "created_at": "2026-07-16T15:33:08.443Z",
-      "updated_at": "2026-11-18T16:28:17.419Z"
+      "updated_at": "2026-12-22T12:37:08.007Z"
     },
     {
       "id": 17971,
@@ -374164,7 +374914,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/ultra-realistic-luxury-fashion-portrait-woman-silk-shirt",
       "reviewed_at": "2026-07-19T17:33:40.842Z",
       "created_at": "2026-07-16T01:10:09.855Z",
-      "updated_at": "2026-11-16T00:21:28.028Z"
+      "updated_at": "2026-12-15T19:33:23.861Z"
     },
     {
       "id": 17904,
@@ -377269,7 +378019,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/vintage-indoor-black-lace-fashion-east-asian-woman-portrait",
       "reviewed_at": "2026-07-17T12:56:26.447Z",
       "created_at": "2026-07-14T16:23:34.898Z",
-      "updated_at": "2026-11-14T21:17:13.457Z"
+      "updated_at": "2026-12-15T11:06:36.726Z"
     },
     {
       "id": 17795,
@@ -377463,7 +378213,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/3d-miniature-national-day-minimalist-architecture-poster",
       "reviewed_at": "2026-07-17T12:56:26.437Z",
       "created_at": "2026-07-14T16:22:31.666Z",
-      "updated_at": "2026-11-20T01:33:23.600Z"
+      "updated_at": "2026-12-23T01:42:06.378Z"
     },
     {
       "id": 17789,
@@ -384772,7 +385522,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/ultra-realistic-matte-blueberry-energy-drink-ad",
       "reviewed_at": "2026-07-10T14:55:50.800Z",
       "created_at": "2026-07-08T10:52:26.369Z",
-      "updated_at": "2026-11-18T08:55:49.103Z"
+      "updated_at": "2026-12-16T20:39:06.805Z"
     },
     {
       "id": 17550,
@@ -384902,7 +385652,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/ultra-realistic-korean-lifestyle-morning-selfie-prompt",
       "reviewed_at": "2026-07-10T14:55:57.281Z",
       "created_at": "2026-07-08T10:51:44.706Z",
-      "updated_at": "2026-11-20T03:41:59.788Z"
+      "updated_at": "2026-12-22T07:17:12.624Z"
     },
     {
       "id": 17546,
@@ -387347,7 +388097,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/cozy-slice-of-life-watercolor-christmas-illustration",
       "reviewed_at": "2026-07-09T05:09:12.703Z",
       "created_at": "2026-07-06T15:04:01.758Z",
-      "updated_at": "2026-11-18T21:45:04.716Z"
+      "updated_at": "2026-12-10T07:55:15.049Z"
     },
     {
       "id": 17467,
@@ -389876,7 +390626,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/giant-bell-pepper-micro-landscape-photography",
       "reviewed_at": "2026-07-07T10:22:34.830Z",
       "created_at": "2026-07-04T09:04:53.205Z",
-      "updated_at": "2026-11-18T14:28:45.862Z"
+      "updated_at": "2026-12-16T18:57:18.868Z"
     },
     {
       "id": 17387,
@@ -394222,7 +394972,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/photorealistic-anime-to-real-life-cosplay-portrait",
       "reviewed_at": "2026-07-05T13:52:45.233Z",
       "created_at": "2026-07-01T11:12:54.514Z",
-      "updated_at": "2026-11-15T10:17:24.023Z"
+      "updated_at": "2026-12-19T16:32:25.181Z"
     },
     {
       "id": 17248,
@@ -395355,7 +396105,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/korean-editorial-fashion-pink-bob-portrait",
       "reviewed_at": "2026-07-04T14:02:30.930Z",
       "created_at": "2026-07-01T10:38:06.743Z",
-      "updated_at": "2026-11-16T22:18:55.427Z"
+      "updated_at": "2026-12-22T11:16:07.806Z"
     },
     {
       "id": 17208,
@@ -396266,7 +397016,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/3d-anamorphic-billboard-miniature-woman-creative-street-scene",
       "reviewed_at": "2026-07-03T14:05:15.643Z",
       "created_at": "2026-07-01T10:09:38.661Z",
-      "updated_at": "2026-12-14T06:41:48.540Z"
+      "updated_at": "2026-12-21T22:47:25.975Z"
     },
     {
       "id": 17178,
@@ -400966,7 +401716,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/young-japanese-girl-school-uniform-smartphone-selfie",
       "reviewed_at": "2026-07-01T15:33:27.235Z",
       "created_at": "2026-06-29T13:48:30.960Z",
-      "updated_at": "2026-11-15T04:44:12.642Z"
+      "updated_at": "2026-12-15T10:40:59.134Z"
     },
     {
       "id": 17022,
@@ -406323,7 +407073,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/minimalist-watercolor-urban-fashion-woman-illustration",
       "reviewed_at": "2026-06-30T11:39:05.991Z",
       "created_at": "2026-06-28T03:37:48.146Z",
-      "updated_at": "2026-11-15T08:25:51.872Z"
+      "updated_at": "2026-12-20T00:02:11.624Z"
     },
     {
       "id": 16851,
@@ -406811,7 +407561,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/premium-urban-street-volleyball-editorial-poster",
       "reviewed_at": "2026-06-29T15:31:36.903Z",
       "created_at": "2026-06-28T03:32:41.090Z",
-      "updated_at": "2026-11-28T22:52:18.389Z"
+      "updated_at": "2026-12-23T00:34:07.023Z"
     },
     {
       "id": 16834,
@@ -409079,7 +409829,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/cute-japanese-teen-girl-cherry-blossom-tokyo",
       "reviewed_at": "2026-06-28T15:50:36.084Z",
       "created_at": "2026-06-25T16:02:59.871Z",
-      "updated_at": "2026-11-16T09:25:09.159Z"
+      "updated_at": "2026-12-20T16:35:20.483Z"
     },
     {
       "id": 16762,
@@ -423523,7 +424273,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/photorealistic-east-asian-schoolgirl-locker-room-portrait",
       "reviewed_at": "2026-06-21T02:20:31.853Z",
       "created_at": "2026-06-18T13:23:07.074Z",
-      "updated_at": "2026-11-14T19:03:07.802Z"
+      "updated_at": "2026-12-23T10:40:01.732Z"
     },
     {
       "id": 16295,
@@ -425181,7 +425931,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/female-creator-fifa-world-cup-2026-travel-poster",
       "reviewed_at": "2026-06-20T04:22:44.756Z",
       "created_at": "2026-06-17T13:44:24.387Z",
-      "updated_at": "2026-11-06T06:54:17.077Z"
+      "updated_at": "2026-12-14T09:14:10.709Z"
     },
     {
       "id": 16242,
@@ -429441,7 +430191,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/pixar-style-cafe-couple-collectible-toy-diorama",
       "reviewed_at": "2026-06-18T03:20:44.292Z",
       "created_at": "2026-06-16T14:41:30.132Z",
-      "updated_at": "2026-11-17T10:44:06.633Z"
+      "updated_at": "2026-12-13T21:12:26.720Z"
     },
     {
       "id": 16094,
@@ -430801,7 +431551,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/world-cup-stadium-fan-photo-transformation",
       "reviewed_at": "2026-06-18T03:20:44.281Z",
       "created_at": "2026-06-16T02:27:46.490Z",
-      "updated_at": "2026-11-08T20:36:12.577Z"
+      "updated_at": "2026-12-19T11:26:24.382Z"
     },
     {
       "id": 16047,
@@ -431385,7 +432135,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/ultra-realistic-luxury-beauty-editorial-collage",
       "reviewed_at": "2026-06-17T08:05:06.254Z",
       "created_at": "2026-06-16T02:03:56.640Z",
-      "updated_at": "2026-11-19T10:39:09.227Z"
+      "updated_at": "2026-12-22T01:48:37.928Z"
     },
     {
       "id": 16028,
@@ -433106,7 +433856,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/indian-woman-powder-blue-anarkali-collage-poster",
       "reviewed_at": "2026-06-16T01:44:40.385Z",
       "created_at": "2026-06-12T13:18:43.766Z",
-      "updated_at": "2026-11-17T22:20:03.813Z"
+      "updated_at": "2026-12-20T22:54:46.526Z"
     },
     {
       "id": 15970,
@@ -435275,7 +436025,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/fisheye-world-cup-bar-reservation-design",
       "reviewed_at": "2026-06-13T09:21:47.194Z",
       "created_at": "2026-06-12T12:00:18.744Z",
-      "updated_at": "2026-11-17T01:27:47.506Z"
+      "updated_at": "2026-12-21T01:24:50.537Z"
     },
     {
       "id": 15894,
@@ -437319,7 +438069,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/indian-woman-enchanted-forest-cinematic-portrait-strip",
       "reviewed_at": "2026-06-12T04:27:55.222Z",
       "created_at": "2026-06-11T12:12:45.297Z",
-      "updated_at": "2026-11-21T22:58:44.900Z"
+      "updated_at": "2026-12-17T19:15:57.881Z"
     },
     {
       "id": 15823,
@@ -437351,7 +438101,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/minimalist-photography-lighting-tutorial-infographic",
       "reviewed_at": "2026-06-12T04:27:55.325Z",
       "created_at": "2026-06-11T12:12:32.700Z",
-      "updated_at": "2026-11-13T12:57:11.483Z"
+      "updated_at": "2026-12-20T14:50:31.628Z"
     },
     {
       "id": 15822,
@@ -438712,7 +439462,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/cyberpunk-red-bull-neon-city-commercial-shot",
       "reviewed_at": "2026-06-12T04:27:39.123Z",
       "created_at": "2026-06-10T12:01:53.316Z",
-      "updated_at": "2026-11-16T23:40:35.481Z"
+      "updated_at": "2026-12-19T13:41:49.890Z"
     },
     {
       "id": 15772,
@@ -438970,7 +439720,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/premium-technical-infographic-blueprint-overlay",
       "reviewed_at": "2026-06-11T11:24:57.141Z",
       "created_at": "2026-06-10T11:56:51.366Z",
-      "updated_at": "2026-11-03T01:47:19.300Z"
+      "updated_at": "2026-12-16T19:08:03.237Z"
     },
     {
       "id": 15764,
@@ -444236,7 +444986,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/ultra-realistic-football-legend-spotify-apple-music-style-wallpaper",
       "reviewed_at": "2026-06-10T01:02:58.781Z",
       "created_at": "2026-06-07T12:46:06.246Z",
-      "updated_at": "2026-11-10T02:54:17.117Z"
+      "updated_at": "2026-12-11T07:07:42.407Z"
     },
     {
       "id": 15576,
@@ -449318,7 +450068,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/stylish-woman-on-giant-transparent-luxury-watch-illusion",
       "reviewed_at": "2026-06-06T15:09:49.542Z",
       "created_at": "2026-06-02T15:35:58.903Z",
-      "updated_at": "2026-11-17T15:05:56.116Z"
+      "updated_at": "2026-12-18T02:25:04.359Z"
     },
     {
       "id": 15401,
@@ -449448,7 +450198,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/summer-rural-road-ccd-retro-girl-portrait",
       "reviewed_at": "2026-06-06T15:09:49.595Z",
       "created_at": "2026-06-02T15:33:25.605Z",
-      "updated_at": "2026-11-16T03:18:43.153Z"
+      "updated_at": "2026-12-22T20:02:18.449Z"
     },
     {
       "id": 15396,
@@ -451623,7 +452373,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/minimalist-vintage-watercolor-lotus-temple-new-delhi",
       "reviewed_at": "2026-06-03T11:39:52.057Z",
       "created_at": "2026-06-02T14:09:03.346Z",
-      "updated_at": "2026-11-10T21:16:35.796Z"
+      "updated_at": "2026-12-20T18:08:31.429Z"
     },
     {
       "id": 15321,
@@ -452271,7 +453021,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/argentina-national-soccer-team-digital-promo-poster",
       "reviewed_at": "2026-06-03T15:35:42.022Z",
       "created_at": "2026-05-30T13:42:15.788Z",
-      "updated_at": "2026-11-18T05:54:09.576Z"
+      "updated_at": "2026-12-23T00:23:45.802Z"
     },
     {
       "id": 15296,
@@ -454807,7 +455557,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/stylish-anime-fashion-girl-mirror-selfie-streetwear",
       "reviewed_at": "2026-06-01T13:06:23.004Z",
       "created_at": "2026-05-29T16:23:23.007Z",
-      "updated_at": "2026-11-18T22:15:55.607Z"
+      "updated_at": "2026-12-19T17:11:34.103Z"
     },
     {
       "id": 15211,
@@ -462687,7 +463437,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/high-end-masculine-visual-portrait-prompt",
       "reviewed_at": "2026-05-24T16:20:34.001Z",
       "created_at": "2026-05-22T12:54:40.655Z",
-      "updated_at": "2026-12-17T13:51:21.749Z"
+      "updated_at": "2026-12-23T15:47:35.414Z"
     },
     {
       "id": 14952,
@@ -463046,7 +463796,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/brand-concept-kv-poster-generator",
       "reviewed_at": "2026-05-24T16:20:12.095Z",
       "created_at": "2026-05-22T12:35:37.397Z",
-      "updated_at": "2026-11-17T09:24:35.868Z"
+      "updated_at": "2026-12-22T12:40:50.453Z"
     },
     {
       "id": 14940,
@@ -493890,7 +494640,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/rolex-luxury-architecture-poster",
       "reviewed_at": "2026-05-01T16:17:43.455Z",
       "created_at": "2026-05-01T16:16:51.558Z",
-      "updated_at": "2026-11-08T02:35:06.818Z"
+      "updated_at": "2026-12-20T12:49:51.313Z"
     },
     {
       "id": 13941,
@@ -495708,7 +496458,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/restaurant-brand-promo-poster",
       "reviewed_at": "2026-04-30T09:12:42.275Z",
       "created_at": "2026-04-30T09:12:25.249Z",
-      "updated_at": "2026-11-14T16:02:37.743Z"
+      "updated_at": "2026-12-22T22:21:03.755Z"
     },
     {
       "id": 13892,
@@ -496964,7 +497714,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/professional-hair-style",
       "reviewed_at": "2026-04-27T12:03:14.987Z",
       "created_at": "2026-04-26T15:42:00.567Z",
-      "updated_at": "2026-11-18T15:39:19.362Z"
+      "updated_at": "2026-12-22T05:43:48.228Z"
     },
     {
       "id": 13857,
@@ -509648,7 +510398,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/ultra-realistic-beach-selfie",
       "reviewed_at": "2026-04-21T15:14:23.395Z",
       "created_at": "2026-04-21T15:09:02.746Z",
-      "updated_at": "2026-11-19T14:57:00.205Z"
+      "updated_at": "2026-12-20T01:47:23.169Z"
     },
     {
       "id": 13504,
