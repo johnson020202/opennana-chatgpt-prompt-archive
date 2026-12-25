@@ -2,13 +2,180 @@
   "source": "https://opennana.com/awesome-prompt-gallery?model=ChatGPT",
   "api_base": "https://api.opennana.com/api/prompts",
   "model": "ChatGPT",
-  "fetched_at": "2026-12-24T22:48:43.717Z",
-  "total_reported": 16860,
-  "total_pages": 843,
-  "total_archived": 16860,
+  "fetched_at": "2026-12-25T22:19:32.341Z",
+  "total_reported": 16883,
+  "total_pages": 845,
+  "total_archived": 16883,
   "total_failed": 0,
   "failed": [],
   "items": [
+    {
+      "id": 31221,
+      "slug": "east-asian-woman-christmas-outfit-mirror-selfie",
+      "title": "圣诞装东亚美女手机自拍照片",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@kkkm2238",
+      "source_url": "https://x.com/kkkm2238/status/2136060507996234109",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Create four vertical smartphone photographs of the same young East Asian woman with one consistent identity wearing a Christmas outfit at home. She has a small oval face, softly tapered chin, fair smooth skin, large brown almond eyes with slightly upturned outer corners, straight soft brows, a small straight nose, natural rose-pink lips with the lower lip slightly fuller, and a faint natural blush. Clean light makeup, natural lashes, real skin texture with a soft sheen, and relaxed lips with no visible teeth except for a gentle pout in the mirror image. Her hair is pure black and loosely gathered up with soft volume at the crown, fine wispy strands escaping around her forehead, cheeks and neck, a few loose strands falling beside her face. It must not become a sleek ponytail, a tight bun, brown hair, wavy hair, or long straight hair worn fully down. She wears exactly the same outfit in all four images: a strapless deep-red velvet Christmas mini dress with a thick white faux-fur trim along the straight neckline, two round white faux-fur pom-poms on the front bodice, a fitted waist, a flared short skirt with white lace trim peeking below the hem, and a white faux-fur cuff around one wrist. Around her neck is a deep-red velvet choker with one small gold bell pendant at the front. Bare shoulders and collarbones, no straps, no sleeves, no Santa hat, no other jewellery, no scarf and no second person. Realistic phone photography, believable hands with five natural fingers, correct arms, no readable text, no logos, no phone interface, no watermark and no collage borders. Each image is a separate full-frame vertical photograph of the same woman, same dress, same choker and same loose updo.\n\nImage one is a close mirror selfie in a bright living room. She holds a gold smartphone with a clear case and a large visible triple-camera module in her raised hand beside her face, the phone occupying the right side of the frame, long decorated nails visible on her fingers. She looks into the mirror with a soft pout, lips gently pursed, brown eyes toward the lens. Her other hand rests lightly against her chest above the white fur trim. The red velvet dress, two white pom-poms and red bell choker are clearly visible. Behind her reflection are a pale lavender-grey sofa with cushions, cream walls, white cabinets and warm ceiling spotlights, with a faint purple light glow in the upper corner. Keep one woman, one believable reflection, the triple-camera module correctly placed, and no readable signs.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "创建四张同一位年轻东亚女性的垂直智能手机照片，具有一致的身份，在家里穿着圣诞装。她有一张小巧的鹅蛋脸，下巴线条柔和，皮肤白皙光滑，大而深邃的褐色杏仁眼，眼角微挑，眉毛平直柔和，鼻子小而挺，嘴唇呈天然的玫瑰粉色且下唇略显丰满，带着淡淡的自然红晕。妆容清透，睫毛自然，皮肤质感真实并带有柔和的光泽，双唇放松且不露齿，仅在镜面图像中带有轻微的嘟嘴表情。她的头发是纯黑色的，蓬松地盘在头顶，发顶饱满，额头、脸颊和脖子周围有细碎的碎发，几缕散落的发丝垂在脸旁。绝对不能是整齐的马尾、紧致的圆髻、棕色头发、卷发或完全披散的长直发。她在所有四张照片中穿着完全相同的服装：一件抹胸深红色天鹅绒圣诞迷你连衣裙，平直的领口处有厚厚的白色人造毛皮边饰，前胸有两个白色的圆形人造毛皮毛绒球，收腰设计，下摆露出白色蕾丝边装饰的短款蓬松裙摆，一只手腕上戴着白色人造毛皮袖扣。脖子上戴着一条深红色天鹅绒项圈，前面挂着一个小金铃铛吊坠。裸露的双肩和锁骨，没有肩带，没有袖子，没有圣诞帽，没有其他首饰，没有围巾，也没有第二个人。真实的手机摄影，自然的五指，正确的手臂，没有可读文字，没有标志，没有手机界面，没有水印，也没有拼图边界。每张图片都是同一名女性、同一件连衣裙、同一个项圈和同一个蓬松盘发的独立全画幅垂直照片。第一张照片是在明亮客厅里的近景镜面自拍。她举起手在脸旁拿着一部带透明壳和显眼大型三摄模组的金色智能手机，手机占据画面右侧，手指上可以看到修长的装饰指甲。她对着镜子轻轻嘟嘴，双唇微抿，褐色的眼睛看向镜头。她的另一只手轻轻贴在白色毛皮边饰上方的胸口。红色天鹅绒连衣裙、两个白色毛绒球和红铃铛项圈清晰可见。镜中倒影的背景是一个带有靠垫的淡紫灰色沙发、奶油色墙壁、白色柜子和温暖的天花板射灯，角落上方有淡淡的紫色光晕。保持一个人，一个真实的倒影，正确的三摄模组位置，没有可读标志。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1798119231118-ucrahwc6-1798119236072-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1798119231118-ucrahwc6-1798119236072-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/east-asian-woman-christmas-outfit-mirror-selfie",
+      "reviewed_at": "2026-12-25T00:23:07.821Z",
+      "created_at": "2026-12-24T13:34:08.506Z",
+      "updated_at": "2026-12-25T00:23:07.821Z"
+    },
+    {
+      "id": 31220,
+      "slug": "scarlet-phantom-silver-fringe-rebellion",
+      "title": "猩红魅影：银色流苏与圣诞树的时尚叛逆",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": null,
+      "source_url": null,
+      "tags": [
+        "时尚大片",
+        "奢侈品牌",
+        "东亚女性",
+        "金属质感",
+        "圣诞限定"
+      ],
+      "prompts": [],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1798114116140-6bqvp7iw-1798114133037-1.png"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1798114116140-6bqvp7iw-1798114133037-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/scarlet-phantom-silver-fringe-rebellion",
+      "reviewed_at": "2026-12-25T00:21:51.276Z",
+      "created_at": "2026-12-24T12:10:35.977Z",
+      "updated_at": "2026-12-25T00:21:51.276Z"
+    },
+    {
+      "id": 31218,
+      "slug": "eastern-papercut-christmas-hanfu",
+      "title": "东方纸雕与圣诞驯鹿的冬日汉服礼赞",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": null,
+      "source_url": null,
+      "tags": [
+        "汉服",
+        "国风",
+        "圣诞",
+        "剪纸",
+        "构图"
+      ],
+      "prompts": [],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1798114123236-renga8dn-1798114165806-1.png"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1798114123236-renga8dn-1798114165806-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/eastern-papercut-christmas-hanfu",
+      "reviewed_at": "2026-12-25T00:21:48.942Z",
+      "created_at": "2026-12-24T12:10:32.742Z",
+      "updated_at": "2026-12-25T00:21:48.942Z"
+    },
+    {
+      "id": 31212,
+      "slug": "skyscraper-christmas-symphony",
+      "title": "摩天大楼之巅的圣诞交响序曲",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": null,
+      "source_url": null,
+      "tags": [
+        "圣诞节",
+        "时尚感",
+        "建筑风",
+        "大场景",
+        "电影感"
+      ],
+      "prompts": [],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1798114147651-lp0p0qlc-1798114190363-1.png"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1798114147651-lp0p0qlc-1798114190363-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/skyscraper-christmas-symphony",
+      "reviewed_at": "2026-12-25T00:21:41.171Z",
+      "created_at": "2026-12-24T12:10:21.906Z",
+      "updated_at": "2026-12-25T00:21:41.171Z"
+    },
+    {
+      "id": 31201,
+      "slug": "ruby-reindeer-shadow-jewelry",
+      "title": "红宝石之吻：光影交错的圣诞鹿影珠宝大片",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": null,
+      "source_url": null,
+      "tags": [
+        "珠宝大片",
+        "圣诞氛围",
+        "极简奢华",
+        "光影错觉",
+        "东亚面孔"
+      ],
+      "prompts": [],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1798100104953-4pap79el-1798100106543-1.png"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1798100104953-4pap79el-1798100106543-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/ruby-reindeer-shadow-jewelry",
+      "reviewed_at": "2026-12-25T00:21:33.120Z",
+      "created_at": "2026-12-24T08:19:07.830Z",
+      "updated_at": "2026-12-25T00:21:33.120Z"
+    },
+    {
+      "id": 31199,
+      "slug": "christmas-nutcracker-captain-and-clockwork-conductor",
+      "title": "圣诞剧场中的胡桃夹子卫队长与发条指挥官",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": null,
+      "source_url": null,
+      "tags": [
+        "圣诞风",
+        "胡桃夹子",
+        "复古风",
+        "时尚摄影",
+        "戏剧感"
+      ],
+      "prompts": [],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1798100130184-3kfunvei-1798100131189-1.png"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1798100130184-3kfunvei-1798100131189-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/christmas-nutcracker-captain-and-clockwork-conductor",
+      "reviewed_at": "2026-12-25T00:21:38.351Z",
+      "created_at": "2026-12-24T08:19:02.219Z",
+      "updated_at": "2026-12-25T00:21:38.351Z"
+    },
     {
       "id": 31192,
       "slug": "holy-descent-christmas-archangel",
@@ -494,6 +661,102 @@
       "updated_at": "2026-12-24T06:44:21.944Z"
     },
     {
+      "id": 31144,
+      "slug": "christmas-burgundy-velvet-fashion-portrait",
+      "title": "圣诞酒红丝绒时装写真",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@momocon_ai",
+      "source_url": "https://x.com/momocon_ai/status/2135379833936810057",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Generate a 1:1 Christmas fashion portrait. A 20-year-old adult female, black straight bangs, long hair tied in low twin tails with white bows. Wearing a red velvet Christmas hat and snowflake earrings, tilting her head slightly and winking at the camera. The hand on the left side of the frame lightly lifts the hem of the skirt, while the other hand rests on her waist. Burgundy velvet halterneck minidress with thin straps, a deep curved neckline, and 3D tailoring that fits the natural curves of the chest and waist. A small white bow is tied at the neck, a white pom-pom in the center of the neckline, and two more below the diamond-shaped cutout at the front waist. Crisscross white ropes on the sides of the waist, a fluffy skirt hem trimmed with double-layered white fur, paired with white over-the-knee socks. Eye-level shot, captured from the top of the hat to the thighs, leaving a little gap at the top of the hat. On the left is a gold-framed mirror, a cream-colored stone platform, and a bottle of red berry branches; on the right is a light-colored marble wall, white towels, and a wicker basket. Warm wall lamps illuminate the hair strands and velvet folds from the left, preserving realistic skin texture with slight background blur. A single photo, no text, no watermark.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "生成一张 1:1 圣诞时装写真。20 岁成年女性，黑色齐刘海，长发扎成低双马尾，系白色蝴蝶结。戴红丝绒圣诞帽和雪花耳坠，轻轻歪头，朝镜头眨一只眼。画面左侧的手轻提裙边，另一手搭在腰间。\n\n酒红丝绒挂脖短裙，细肩带、深弧形领口、立体剪裁，贴合自然胸腰曲线。颈间系白色小蝴蝶结，领口中央一枚白绒球，腰前菱形镂空下方再缀两枚。腰侧交叉白绳，蓬松裙摆镶双层白绒边，搭配白色过膝袜。\n\n平视拍摄，从帽顶拍到大腿，帽顶留一点空隙。左边是金框镜、奶油色石台和一瓶红果枝，右边是浅色大理石墙、白毛巾和藤篓。暖壁灯从左侧照亮发丝和丝绒褶皱，保留真实肤质，背景轻微虚化。单张照片，无字无水印。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1798035400850-b22he0ln-1798035403568-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1798035400850-b22he0ln-1798035403568-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/christmas-burgundy-velvet-fashion-portrait",
+      "reviewed_at": "2026-12-25T00:22:34.786Z",
+      "created_at": "2026-12-23T14:17:00.131Z",
+      "updated_at": "2026-12-25T00:22:34.786Z"
+    },
+    {
+      "id": 31143,
+      "slug": "christmas-papercraft-miniature-theater-card",
+      "title": "圣诞纸艺小剧场贺卡上下拼图",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@daaihq",
+      "source_url": "https://x.com/daaihq/status/2135710008444866654",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Output a vertical 3:4 dual-panel image, with top and bottom sections of equal height, each being a 3:2 horizontal orientation. The upper half completely preserves the uploaded original image, without cropping, redrawing, or color adjustments; if the aspect ratio does not match, scale proportionally with borders. The lower half is an independent Christmas card graphic, recreated according to the original image's perspective, subject count, posture, positional relationship, and signature details.\n\nTurn the original image into a multi-layered cardstock Christmas miniature theater. Cut out two irregular white snow slopes for the foreground; the middle layer uses the colors of the original image to assemble the subject; behind that are a cutout pine forest and a twilight blue sky in sequence. Maintain the subject's most recognizable outline, with patterns and accessories cut from separate layers of paper and pasted on. Fold two pieces of wine-red cardstock into accordion pleats to create a theater curtain that has just been drawn open. A paper star is suspended among the trees by a thin thread. Light sweeps across from the upper left, revealing paper cross-sections, creases, narrow shadows between layers, and the slightly upturned tip of the star. From the front, see a complete papercraft illustration, letting the shadows of each layer convey the thickness of the paper.\n\nUse cutout paper letters to make the title into the theater's lintel, the blessing is written on the foreground snow slope, and the remaining information is like being printed on a small theater ticket.\n\nThe greeting card only includes the following six English items, once each, preserving case and punctuation; long sentences can wrap. Use a vintage serif font for the title and a clear handwritten font for the blessing. Freely arrange text position, font size, and color scheme based on the composition to ensure completeness and readability without obscuring the subject.\nNo. 025\nMerry Christmas\nTo: Eby\nWishing you a Christmas filled with love, warmth and joy.\nDate: Dec 25, 2026\nFrom: Da_",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "输出一张竖版 3:4 上下双拼图，上下等高，各为横版 3:2。上半幅完整保留上传的原图，不裁切、不重绘、不调色，比例不符时等比缩放并留边。下半幅是一张独立的圣诞贺卡平面图，按原图的视角、主体数量、姿态、位置关系和标志性细节重新创作。\n\n把原图做成一幅多层卡纸搭建的圣诞小剧场。前景剪出两道不规则白雪坡，中层用原图色彩拼出主体，背后依次是镂空松林和一片暮蓝天空。保持主体最有辨识度的轮廓，花纹和配件单独裁一层纸贴上去。把两片酒红卡纸折成手风琴褶，做成刚拉开的剧场帷幕。一颗纸星星用细线悬在林间。光从左上方掠过，露出纸张断面、折痕、层间细窄的阴影和微微翘起的星尖。正面看见完整纸艺插画，让每一层的投影交代纸张厚度。\n\n用镂空纸字把标题做成剧场的门楣，祝福写在前景雪坡上，其余信息像印在一张小小的戏票上。\n\n贺卡只写以下六项英文，各一次，保留大小写与标点，长句可换行。标题用复古衬线体，祝福语用清晰手写体。根据画面自由安排文字位置、字号和配色，保证完整易读，不遮挡主体。\nNo. 025\nMerry Christmas\nTo: Eby\nWishing you a Christmas filled with love, warmth and joy.\nDate: Dec 25, 2026\nFrom: Da",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1798035411897-p2xrv8jd-1798035415553-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1798035411897-p2xrv8jd-1798035415553-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/christmas-papercraft-miniature-theater-card",
+      "reviewed_at": "2026-12-25T00:22:36.320Z",
+      "created_at": "2026-12-23T14:17:00.130Z",
+      "updated_at": "2026-12-25T00:22:36.320Z"
+    },
+    {
+      "id": 31140,
+      "slug": "japanese-woman-christmas-red-mini-dress-reindeer-horns-studio",
+      "title": "红色抹胸短裙圣诞装日本女性人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@Kunda623270",
+      "source_url": "https://x.com/Kunda623270/status/2135560297683501140",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "adult East Asian woman in her twenties, Japanese ethnicity, long straight black hair with blunt bangs, seductive expression looking over shoulder, standing pose, wearing a very short red strapless mini dress with white faux-fur trim at the hem, featuring two horizontal cut-outs on the side held together by thin silver chains, a red and white Santa hat with small reindeer horns attached, red and white scrunchies on her wrist, soft studio lighting, solid red background with a decorated Christmas tree partially visible on the right, medium shot, high resolution.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "二十多岁的成年东亚女性，日本裔，黑色直发配齐刘海，越过肩膀的回眸诱人表情，站姿，穿着一件裙摆带有白色人造毛皮饰边的极短红色抹胸迷你裙，侧面有两个由细银链连接的横向镂空，一顶附有小鹿角的红白圣诞帽，手腕上戴着红白相间的发圈，柔和的影棚灯光，纯红色背景，右侧部分可见一棵装饰好的圣诞树，中景，高分辨率。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1798035394506-zzp2tmci-1798035397108-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1798035394506-zzp2tmci-1798035397108-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/japanese-woman-christmas-red-mini-dress-reindeer-horns-studio",
+      "reviewed_at": "2026-12-25T00:22:42.514Z",
+      "created_at": "2026-12-23T14:17:00.113Z",
+      "updated_at": "2026-12-25T00:22:42.514Z"
+    },
+    {
       "id": 31135,
       "slug": "chibi-vertical-comic-falling-catch-bouquet",
       "title": "Q版四格垂直漫画电影感公主抱",
@@ -620,6 +883,102 @@
       "reviewed_at": "2026-12-24T00:57:27.521Z",
       "created_at": "2026-12-23T13:27:40.412Z",
       "updated_at": "2026-12-24T00:57:27.521Z"
+    },
+    {
+      "id": 31125,
+      "slug": "christmas-funny-character-mirror-selfie-shaving-foam",
+      "title": "圣诞搞怪角色对镜自拍剃须泡胡子",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@iliIiMignon",
+      "source_url": "https://x.com/iliIiMignon/status/2135666536157442323",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Mirror selfie of a character—a large amount of white shaving foam around the lips pretending to be Santa's big beard, wearing a Santa hat, wearing Christmas element pajamas, with a funny expression. 3:4, iPhone 8 photo texture, the flash on the back of the phone presents a starburst light effect.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "角色的对镜自拍——嘴唇四周有一大堆洁白的剃须泡假装是圣诞老人的大胡子，头戴一顶圣诞帽，穿着圣诞元素睡衣，表情搞怪。3:4，iPhone8手机拍照质感，手机背面的闪光灯呈现星芒射光效果。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1798032445750-e394rxvl-1798032448324-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1798032445750-e394rxvl-1798032448324-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/christmas-funny-character-mirror-selfie-shaving-foam",
+      "reviewed_at": "2026-12-25T00:20:31.183Z",
+      "created_at": "2026-12-23T13:27:40.252Z",
+      "updated_at": "2026-12-25T00:20:31.183Z"
+    },
+    {
+      "id": 31119,
+      "slug": "indoor-christmas-rabbit-ear-double-ponytail-portrait",
+      "title": "室内圣诞主题兔耳双马尾女性写真",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@momocon_ai",
+      "source_url": "https://x.com/momocon_ai/status/2135232361331835046",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Indoor Christmas-themed realistic portrait, a 25-year-old adult female, with long straight black hair tied in high double ponytails hanging in front of both shoulders and paired with air bangs, wearing a red and white plush rabbit ear headband with the rabbit ear on the left side of the screen bent toward the upper left and the rabbit ear on the right side of the screen slightly folded down, wearing a red velvet choker with small gold bells, dressed in a white tube-top one-piece red velvet short skirt with white plush edges and a red velvet bow on the chest, wearing pure white matte tights on both legs and barefoot; she naturally closes her lips, looks at the camera with both eyes, her head tilted slightly to the right side of the screen, using a high-angle top-down full-body sitting pose, sitting on an off-white fringed round carpet and a wrinkled brown cloth pad spread on a wooden floor, her upper body leaning slightly forward, her arms on both sides of the screen naturally drawn inward, her hands held together and lightly sandwiched downward between her knees with her fingertips naturally extending downward and lightly touching the brown cloth pad, her knees slightly closed, her leg on the left side of the screen extending diagonally toward the bottom left of the screen with the bottom left toe lightly resting on the edge of the off-white round carpet, her leg on the right side of the screen extending forward and slightly to the left with her foot stretched out on the off-white round carpet centered to the right at the bottom of the screen; the background on the upper left of the screen is a dark brown wooden multi-layer cabinet, arranged in sequence with a teddy bear doll, a wooden desk calendar ornament, a small green can, a rattan box, a rattan chest, and a biscuit-shaped throw pillow, the upper right of the screen is a simulated Christmas tree decorated with white snow; soft diffuse light from the front top indoors evenly illuminates the character and the set, the focus clearly falls on the character's head and the main body of the outfit, the background wooden cabinet and Christmas tree show slight natural shallow depth-of-field blurring but the outlines are discernible, single image without text or watermark.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "室内圣诞主题实拍人像，一名25岁的成年女性，黑色长直发扎高双马尾垂于双肩前侧并配空气齐刘海，头戴红白毛绒兔耳发箍且画面左侧兔耳向左上弯折、画面右侧兔耳微微下折，颈戴带金色小铃铛的红色丝绒颈圈，身穿带白色毛绒边与胸前红色丝绒蝴蝶结的白色抹胸连衣红色丝绒短裙，双腿穿纯白色哑光连裤袜且赤脚；她自然闭唇，双眼同看镜头，头部微向画面右侧倾斜，采用高机位俯拍全身坐姿，坐在铺于木地板上的米白色流苏圆毯与褶皱棕色布垫上，上身微前倾，画面左右两侧手臂自然内收、双手并拢向下轻夹于双膝之间且指尖自然向下伸出轻触棕色布垫，双膝微拢，画面左侧腿斜向画面左下方伸展、左下方脚尖轻落于米白圆毯边缘，画面右侧腿向前微偏左伸展、脚部舒展于画面底端居中偏右的米白圆毯上；背景画面左上方为深棕色木质多层柜，依次摆放泰迪熊玩偶、木质台历摆件、小绿罐、藤编盒、藤编箱及饼干造型抱枕，画面右上方为覆白雪装饰的仿真圣诞树；室内前上方柔和漫射光均匀照亮人物与布景，焦点清晰落在人物头部与穿搭主体，背景木柜与圣诞树呈轻微自然浅景深虚化但轮廓可辨，单张无字无水印。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797952965350-893ywb1q-1797952966137-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797952965350-893ywb1q-1797952966137-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/indoor-christmas-rabbit-ear-double-ponytail-portrait",
+      "reviewed_at": "2026-12-25T00:20:43.805Z",
+      "created_at": "2026-12-22T15:22:50.915Z",
+      "updated_at": "2026-12-25T00:20:43.805Z"
+    },
+    {
+      "id": 31117,
+      "slug": "ultra-realistic-iphone-christmas-candy-cane-woman",
+      "title": "圣诞糖果仙境写实人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@AlisoCoast",
+      "source_url": "https://x.com/AlisoCoast/status/2135046017330692530",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Ultra-realistic iPhone photograph of a beautiful young adult woman standing in a whimsical Christmas wonderland filled with oversized red-and-white candy canes. She wears a festive candy cane-inspired dress featuring red-and-white stripes, delicate white ruffles, decorative ribbons, and matching fur-trimmed boots.\n\nHer blonde hair is styled in a loosely arranged, messy updo adorned with oversized red bows and white feather accents. Loose strands naturally frame her face. She playfully leans against a giant candy cane, holding a smaller candy cane between her fingers near her lips, looking directly at the camera with a mischievous smile.\n\nThe surrounding environment features dozens of oversized candy canes scattered throughout a lightly snow-covered woodland, with subtle Christmas lights woven through the trees.\n\nPhotographic Treatment: Authentic handheld iPhone photography, natural winter sunlight, realistic exposure, believable shadows, natural colors, realistic fabric textures, visible environmental details, and slightly imperfect framing.\n\nHuman Realism: Natural skin texture, visible pores, subtle freckles, delicate facial asymmetry, individual hair strands, believable anatomy, natural expressions, and unretouched skin. She must look like a real human being photographed in a physical environment.\n\nImportant: The environment should feel like an elaborate, physically constructed Christmas attraction rather than a digitally rendered fantasy world. Whimsical, playful, festive, and slightly surreal, but completely photorealistic.\n\nAspect Ratio: 3:4 vertical portrait.\n\nNegative Prompt: Bokeh, excessive shallow depth of field, glossy skin, oily sheen, artificial rim lighting, HDR, oversaturation, beauty retouching, skin smoothing, studio lighting, airbrushed skin, waxy skin, plastic appearance, porcelain skin, CGI, 3D render, Octane, Unreal Engine, doll face, perfect symmetry, artificial anatomy, illustration, digital painting, cinematic color grading, nudity.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "一位美丽的年轻女性站在充满超大红白相间糖果棒的奇幻圣诞仙境中的极致真实 iPhone 照片。她穿着一件节日气氛浓厚的糖果棒灵感连衣裙，带有红白条纹、精致的白色褶边、装饰性丝带和配套的人造毛边靴子。\n\n她的金色头发梳成松散、凌乱的盘发，点缀着超大的红色蝴蝶结和白色羽毛装饰。松散的发丝自然地勾勒出她的脸庞。她顽皮地靠在一根巨大的糖果棒上，指间拿着一根较小的糖果棒靠近嘴唇，带着调皮的微笑直视镜头。\n\n周围环境中有几十根超大糖果棒散落在覆盖着薄雪的林地中，树木间穿插着微妙的圣诞灯饰。\n\n摄影处理：真实的掌上 iPhone 摄影，自然冬季阳光，真实的曝光，可信的阴影，自然的色彩，真实的织物纹理，可见的环境细节，以及略微不完美的构图。\n\n人体真实感：皮肤纹理自然，毛孔清晰可见，有微妙的雀斑，面部轻微不对称，发丝分明，解剖结构可信，表情自然，皮肤未经修饰。她必须看起来像是一个在物理环境中拍摄的真实人类。\n\n重要提示：环境应该感觉像是一个精心制作的物理构建的圣诞景点，而不是数字渲染的幻想世界。奇幻、俏皮、充满节日气氛且略带超现实感，但完全写实。\n\n纵横比：3:4 垂直肖像。\n\n负面提示：虚化，过度的浅景深，油光皮肤，油腻光泽，人造轮廓光，HDR，过度饱和，美容修图，皮肤磨皮，摄影棚照明，喷枪皮肤，蜡质皮肤，塑料感，瓷肌，CGI，3D 渲染，Octane，Unreal Engine，洋娃娃脸，完美对称，人造解剖，插图，数字绘画，电影级调色，裸露。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797952408042-4qz8o50h-1797952409090-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797952408042-4qz8o50h-1797952409090-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/ultra-realistic-iphone-christmas-candy-cane-woman",
+      "reviewed_at": "2026-12-25T00:20:47.904Z",
+      "created_at": "2026-12-22T15:22:50.772Z",
+      "updated_at": "2026-12-25T00:20:47.904Z"
     },
     {
       "id": 31113,
@@ -846,6 +1205,134 @@
       "updated_at": "2026-12-23T00:49:32.091Z"
     },
     {
+      "id": 31096,
+      "slug": "christmas-holiday-polaroid-photo-frame",
+      "title": "圣诞节日拍立得相纸装饰",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@gisa_70ong",
+      "source_url": "https://x.com/gisa_70ong/status/2135012454664953962",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "🎄📸\n\n1.55::holiday_polaroid_photo, limited_edition_christmas_cheki_frame, thick_white_photo_border, slight_angle::,\n1.5::decorated_with_gold_foil_snowflake_stickers, tiny_holly_berry_and_red_ribbon_stickers, glittery_star_decals_and_plaid_washi_tape_on_corners, subtle_holographic_confetti_sparkles_around_border::,\n1.45::upper_body, wearing_cozy_winter_outfit_or_santa_magical_girl_attire, cute_smiling_or_pouting_expression, making_a_finger_heart_or_holding_a_tiny_gift_box, soft_camera_flash_effect, warm_christmas_fairy_lights_bokeh_inside_photo, resting_on_cozy_white_knit_blanket_background::,\n-2.0::text, letters, signature, handwriting, gibberish_text, watermark, logo, date_stamp::,",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "🎄📸\n\n1.55::节日拍立得照片，限量版圣诞拍立得相框，厚白色照片边框，微小倾角::,\n1.5::装饰有金箔雪花贴纸，微型冬青浆果和红缎带贴纸，角落处有闪亮的星形贴纸和格纹纸胶带，边框周围有微妙的全息五彩纸屑火花::,\n1.45::上半身，穿着舒适的冬季服装或圣诞魔法少女装扮，可爱微笑或嘟嘴表情，做手指爱心或拿着一个小礼品盒，柔和的相机闪光灯效果，照片内部温暖的圣诞串灯虚化，放置在舒适的白色针织毯背景上::,\n-2.0::文本，字母，签名，手写，乱码文字，水印，标志，日期戳::,",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797928084101-0wahse1z-1797928086622-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797928084101-0wahse1z-1797928086622-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/christmas-holiday-polaroid-photo-frame",
+      "reviewed_at": "2026-12-25T00:19:54.156Z",
+      "created_at": "2026-12-22T08:40:37.890Z",
+      "updated_at": "2026-12-25T00:19:54.156Z"
+    },
+    {
+      "id": 31095,
+      "slug": "winter-christmas-scrapbook-collage-plushies",
+      "title": "圣诞冬日手账拼贴巨大玩偶双人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@yeon__ing",
+      "source_url": "https://x.com/yeon__ing/status/2134972905364791373",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "[🦊🎄]\n2people, full body, walking side by side, slightly diagonal walking direction, dynamic walking pose, close together,\n\nrandom coordinated winter casual outfits, trendy winter streetwear, cozy layered fashion, oversized wool coats, chunky knit sweaters, turtlenecks, layered scarves, mufflers, padded jackets, wool cardigans, warm knitwear, gloves, earmuffs, winter boots, thick socks, seasonal accessories,\n\ncharacter A carrying an enormous {animal} plushie in both arms, giant fluffy {animal} stuffed toy, oversized plush animal, character B carrying an enormous {animal} plushie in both arms, giant fluffy {animal} stuffed toy, oversized plush animal, both plushies nearly as large as their upper bodies, cuddling plush toys while walking,\n\nwarm muted ivory background, dusty red and forest green accents, muted winter pastel palette, layered vintage wrapping paper, textured handmade paper, soft knitted fabric textures, cozy wool patterns, delicate snowy patterns, layered paper patches,\n\nwinter scrapbook diary aesthetic, Christmas year-end collage, decorative washi tape, satin ribbons, tiny gift bows, wrapped present stickers, snowflake stickers, holly leaves, mistletoe, Christmas ornaments, miniature bells, stars, handwritten holiday notes, hand-drawn hearts, tiny snowmen doodles, cute animal doodles, sparkling snowflakes, paper confetti, decorative labels, postage stamps, calendar scraps, year-end diary decorations, layered collage composition, playful handwritten notes, youthful cozy festive atmosphere",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "[🦊🎄]\n2人，全身，并肩行走，略微对角线的行走方向，动态行走姿势，紧靠在一起，\n\n随机协调的冬季休闲装，潮流冬季街头服饰，舒适的层叠时尚，超大羊毛大衣，粗针织毛衣，高领毛衣，层叠围巾，围巾，羽绒夹克，羊毛开衫，温暖的针织品，手套，耳罩，冬靴，厚袜子，季节性配饰，\n\n人物 A 双臂抱着一个巨大的{动物}毛绒玩具，巨大的毛茸茸的{动物}填充玩具，超大号毛绒动物，人物 B 双臂抱着一个巨大的{动物}毛绒玩具，巨大的毛茸茸的{动物}填充玩具，超大号毛绒动物，两个毛绒玩具几乎和他们的上半身一样大，在行走时搂着毛绒玩具，\n\n温暖柔和的象牙白背景，灰红色和森林绿点缀，柔和的冬日粉彩色调，层叠的复古包装纸，有纹理的手工纸，柔软的针织面料纹理，舒适的羊毛图案，精致的雪花图案，层叠的纸张补丁，\n\n冬季剪贴簿日记美学，圣诞年末拼贴画，装饰性纸胶带，缎带，小礼品蝴蝶结，包装礼物贴纸，雪花贴纸，冬青叶，槲寄生，圣诞装饰品，微型铃铛，星星，手写节日笔记，手绘爱心，小雪人涂鸦，可爱动物涂鸦，闪烁的雪花，纸屑，装饰标签，邮票，日历碎片，年末日记装饰，层叠拼贴构图，俏皮的手写笔记，年轻舒适的节日气氛",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797928817603-87tzx6m8-1797928820141-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797928817603-87tzx6m8-1797928820141-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/winter-christmas-scrapbook-collage-plushies",
+      "reviewed_at": "2026-12-25T00:19:56.987Z",
+      "created_at": "2026-12-22T08:40:37.711Z",
+      "updated_at": "2026-12-25T00:19:56.987Z"
+    },
+    {
+      "id": 31089,
+      "slug": "east-asian-woman-tropical-beach-sunset-fashion",
+      "title": "热带海滩夕阳下的东亚时尚女性",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@Kunda623270",
+      "source_url": "https://x.com/Kunda623270/status/2135285621392642338",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "adult East Asian woman in her twenties, long straight dark brown hair flowing over shoulders, soft smile, looking slightly away from camera, wearing a tight white ribbed spaghetti strap tank top and an oversized brown knit cardigan draped off her shoulders, topped with a brown baseball cap. Accessories include small silver hoop earrings and a delicate gold necklace with a tiny flower pendant. Lighting is the warm, golden glow of sunset. Setting is a tropical beach at dusk with sandy ground, green coastal plants, thatched-roof huts in the background, and a vibrant orange and purple sky over the ocean. Medium shot, soft focus background, high resolution, beautiful attractive young woman, delicate pretty face with soft refined features, flawless smooth glowing skin, natural light makeup, bright clear eyes, gentle charming expression, soft flattering light, professional fashion photography, sharp focus on face, highly detailed, clearly an adult in her early twenties, large full breasts, ample bust, slim waist, curvy feminine figure",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "二十多岁的成年东亚女性，深棕色长直发披落在肩上，柔和的微笑，视线略微移开镜头，穿着一件紧身的白色螺纹细肩带背心和一件从肩上滑落的大号棕色针织开襟衫，头戴一顶棕色棒球帽。饰品包括小小的银色耳环以及一条带有微型花朵吊坠的精致金项链。光线是落日的温暖金色余晖。背景是黄昏时的热带海滩，有着沙地、绿色沿海植物、背景中有茅草屋顶的小屋，以及海洋上空充满活力的橙色和紫色天空。中景，背景柔焦，高分辨率，美丽迷人的年轻女性，精致漂亮的脸庞，具有柔和细致的五官，无瑕光滑闪耀的皮肤，自然淡妆，明亮清澈的眼睛，温柔迷人的表情，柔和讨喜的光线，专业时尚摄影，脸部焦点清晰，高度细节，显然是一个二十出头的成年人，丰满的大乳房，丰满的胸部，纤细的腰部，曲线玲珑的女性身材",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797928094282-mm0es67r-1797928097047-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797928094282-mm0es67r-1797928097047-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/east-asian-woman-tropical-beach-sunset-fashion",
+      "reviewed_at": "2026-12-25T00:20:04.179Z",
+      "created_at": "2026-12-22T08:40:37.552Z",
+      "updated_at": "2026-12-25T00:20:04.179Z"
+    },
+    {
+      "id": 31086,
+      "slug": "christmas-eve-living-tree-fantasy-fashion-portrait",
+      "title": "圣诞夜活体圣诞树奇幻时装肖像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@huahuansfw1",
+      "source_url": "https://x.com/huahuansfw1/status/2134994290799513761",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Character Reference: Strictly refer to the adult female's facial features, body proportions, and basic hairstyle in the character reference image. A small amount of loose hair moves naturally as the arms are raised and the head is tilted. Recommended Aspect Ratio: 9:16 vertical. Full Prompt: Subject: A \"living Christmas tree\" fashion portrait on Christmas Eve. The adult female performer's body constitutes the trunk, with pine branches growing outward along her figure, from the star ornament on the top of her head to the branches spreading at her hips, forming a lightweight Christmas tree. Clothing Structure: A slender copper-brown main branch climbs from the side hip along the waist and abdomen to the chest, splitting into several thin branches with pine needles following the body's flow. The upper pine branches split into several clusters from both sides of the collarbone, slanting outward along the shoulder line, with the branch tips staggered from each other. Shorter pine branches connect the upper and lower branch layers at the waist, and two layers of longer branch clusters spread out from the hips to both sides, forming a Christmas tree silhouette that is narrow at the top and wide at the bottom. Each cluster of pine branches is slightly denser at the base and gradually thins out toward the tips, still leaving gaps between clusters where the single layer of tulle and body lines can be seen. Only a single layer of light pine-green tulle is used for local transitions between adjacent branches; the tulle surface is gently pulled open along the branches, showing fine weave textures where it touches the skin, and the tulle edges away from the body reveal the background light. The front of the chest and hips are still naturally transitioned by overlapping pine needles and small pieces of tulle, with natural skin exposure at the shoulders, neck, side waist, and side legs. Only two or three narrow, irregular pieces of light gauze hang from the hips, their edges fluttering with movement, keeping the branches sparse and the torso outline clear. Hairstyle and Hair Accessories: Retain the hair color, hair length, and iconic bangs from the reference image, with the side hair bundles loosely tied back halfway. One side is braided with two thin braids overlapping behind the ear, while the other side has an original hair strand hanging naturally beside the face. Small pine branches and two small red berries are tucked into the braid knots, letting pine needles poke out from between the hair strands, and a small champagne gold star ornament lights up the top of the head. When she tilts her head slightly, the loose hair ends sway slightly to one side, revealing a shaking small gold bell by her ear, playful and festive. Charms: Red and gold glass balls, small gold bells, candy canes, and velvet bows are hung scattered on the branch tips, each hanging below the hanging points of the thin branches. Warm white micro-lights wind along the main branch across the waist, with only a few scattered points lit, leaving large spaces between the branches for light to pass through. Action and Expression: She stands naturally with her weight on one side and her arms extended upwards, mimicking the feeling of growing upwards, like two branches stretching up. Her wrists are slightly lowered; one hand's fingertips lightly flick a small bell on a branch tip, and the other hand holds a small packet of Durex (for contraception). She tilts her head slightly and looks directly at the camera, her eyes smiling with a sense of seduction and ambiguity. Camera and Lighting: Frontal slightly low angle, capturing from the star ornament on the head to the middle of the thighs, leaving space on both sides for the branches to stretch. The background is a dark wooden porch on a snowy night, with warm lights in the distance slightly blurred. Cold blue ambient light passes through the gaps in the single-layer tulle and pine branches, while warm gold side-backlighting highlights the pine needles, tulle edges, and the edges of the glass balls. Soft frontal light preserves clear eyebrows, eyes, and natural skin texture. Semi-realistic fantasy fashion portrait.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "{\n  \"角色参考\": \"严格参考人物参考图中成年女性的容貌、身材比例与基础发型。少量碎发随抬臂和偏头自然移动。\",\n  \"建议画幅\": \"9:16 竖幅\",\n  \"完整提示词\": {\n    \"主题\": \"圣诞夜的「活圣诞树」时装肖像。成年女性表演者的身体构成树干，松枝沿她的身形向外生长，从头顶的星饰到髋侧展开的枝梢，形成一棵轻盈的圣诞树。\",\n    \"服装结构\": \"一条细长的铜棕色主枝从侧髋沿腰腹攀到胸前，贴着身体的走向分出数根带松针的细枝。上层松枝从锁骨两侧分成几簇，沿肩线斜向外挑，枝梢彼此错开。腰侧用较短的松枝接续上下枝层，髋侧分出两层更长的枝簇，向两边展开，形成上窄下宽的圣诞树轮廓。每簇松枝在根部略密，向枝尖逐渐疏开，枝簇之间仍留出能看见单层薄纱和身体线条的空隙。仅用单层浅松绿色薄纱在相邻枝条之间做局部过渡，纱面沿枝条轻轻牵开，贴肤处看得见细密织纹，离开身体的纱缘透出背景光。胸前与髋前依然由自然交叠的松针和小片纱片巧妙过渡，肩颈、侧腰与腿侧自然露肤。髋侧只垂下两三片窄而不规则的轻纱，边缘随动作飘开，保持枝条疏朗、躯干轮廓清楚。\",\n    \"发型与发饰\": \"保留参考图的发色、发长和标志性刘海，将两侧发束松松向后半束。一侧编入两股细辫，沿耳后交叠，另一侧留一缕原有发束自然垂在脸旁。把细松枝和两颗小红果别在辫结处，让松针从发丝间探出来，再用一枚小巧的香槟金星饰点亮头顶。她微微歪头时，松散的发梢向一侧轻扬，露出耳边一颗晃动的小金铃，俏皮又有圣诞感。\",\n    \"挂件\": \"枝梢错落挂着红金玻璃球、小金铃、糖果手杖和丝绒蝴蝶结，每一件都垂在细枝的挂点下方。暖白微灯沿主枝绕过腰侧，只亮起零星几点，留出大片可以透光的枝间空隙。\",\n    \"动作与表情\": \"她自然站立，重心落在一侧，双臂向上方展开，模仿向上生长的感觉，像两根向上舒展的枝条。手腕微垂，一手指尖轻拨一枚枝梢的小铃铛，另一只手捏着一小包杜蕾斯（避孕用）。她略偏头直视镜头，眼里含笑，带着诱惑带着暧昧。\",\n    \"镜头与光线\": \"正面略低机位，从头顶星饰拍到大腿中段，两侧留出枝梢舒展的空间。背景是雪夜里一段深色木质门廊，远处暖灯轻微虚化。冷蓝环境光透过单层薄纱和松枝空隙，暖金侧逆光勾亮松针、纱缘与玻璃球边缘，柔和正面光保留清楚的眉眼和自然肤质。半写实奇幻时装肖像。\"\n  }\n}",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797928809906-w4dwucgm-1797928812515-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797928809906-w4dwucgm-1797928812515-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/christmas-eve-living-tree-fantasy-fashion-portrait",
+      "reviewed_at": "2026-12-25T00:20:07.728Z",
+      "created_at": "2026-12-22T08:40:37.505Z",
+      "updated_at": "2026-12-25T00:20:07.728Z"
+    },
+    {
       "id": 31085,
       "slug": "chinese-solar-term-winter-paper-relief-design",
       "title": "中國節氣立冬紙浮雕藝術書籍設計",
@@ -1006,6 +1493,38 @@
       "updated_at": "2026-12-24T00:56:36.879Z"
     },
     {
+      "id": 31073,
+      "slug": "lavender-walls-and-tied-up-hair-woman-portrait",
+      "title": "薰衣草色墙壁与束发成年女性",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@CyberTotal2026",
+      "source_url": "https://x.com/CyberTotal2026/status/2135215248797991132",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Theme:\nLavender walls and tied-up hair\n\nSubject:\nAn adult woman in her 20s. Sitting, leaning slightly forward, facing the camera. Arms raised high above the head, spreading wide to the sides, with the thigh portions of the jeans spreading to the left and right at the bottom of the frame.\n\nPerson/Expression:\nSmall chin, oval face, brown eyes and thin eyebrows, straight nose bridge, pink lips slightly upturned in a faint smile. Gathering shoulder-length dark brown curly hair toward the top of the head. Thin bangs, long hair strands hanging down both sides of the cheeks, with ends curling backward. Bright neutral beige skin, cheeks with a light pink glow. Softly and brightly illuminating the face and shoulders.\n\nClothing/Pose:\nOff-white spaghetti strap ribbed crop top. Deep V-neck and thin strings on the sides, blue low-rise jeans with a thin off-white belt and gold buckle. Gold dangling hoop earrings and a thin bracelet. Arms bent upwards, the hand on the left side of the frame and the hand in the top center are pinching the hair on top of the head, gathering them together. Left elbow pointing sideways, right elbow pointing toward the right side outside the frame. The frame only shows the thighs separated to the left and right, with the bottom cropped.\n\nBackground/Lighting:\nThe background is a solid pale lavender wall. Only a diagonal white window light and shadow in the bottom right, not adding any objects.\n\nComposition/Shot:\nFrontal slightly high-angle close-up vertical shot. Keeping the raised hands within the top edge of the frame, the framing range is to the waist and upper legs. The silhouette of the arms fills the left and right edges of the frame.\n\nTexture/Style:\nSoft photo interweaving pale purple and off-white. Smooth skin gradients, fine vertical lines of the ribbing and fading effects of the denim, delicate hair strands.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "主题：\n薰衣草色墙壁与束起的头发\n\n主体：\n20多岁的成年女性。坐着，上身略微前倾，面向镜头。双臂高高举过头顶，向两侧大幅张开，牛仔裤的大腿部分在画面下方向左右展开。\n\n人物・表情：\n小巧的下巴，鹅蛋脸，棕色眼睛和细眉，挺直的鼻梁，粉嫩的嘴唇微微上扬，露出浅浅的微笑。将齐肩的深棕色卷发向头顶拢起。薄薄的刘海，脸颊两侧垂下长长的发束，发梢向后卷曲。明亮的中性米色肌肤，双颊泛着淡淡的粉色。柔和明亮地照亮脸庞和肩膀。\n\n服装・姿势：\n本白色细肩带罗纹短款上衣。深V领口和两侧的细绳，蓝色低腰牛仔裤配细本白色腰带和金色扣头。金色摇曳的圆环耳环和细手链。双臂向上弯曲，画面左侧的手和上方中央的手捏住头顶的头发，将它们拢在一起。左肘朝向侧面，右肘朝向画面右侧外侧。画面只显示到左右分开的大腿，下方被裁切。\n\n背景・光线：\n背景是纯色的淡薰衣草色墙壁。右下方只有一道斜向的白色窗光和阴影，不添加任何物体。\n\n构图・镜头：\n正面略微偏高的近景竖拍。将举起的双手收在画面上沿，画面范围至腰部和双腿上半部。双臂的轮廓向左右两侧铺满画面边缘。\n\n质感・风格：\n淡紫色与本白色交织的柔和照片。肌肤平滑的明暗层次、罗纹的细密竖纹和牛仔布的褪色效果、细腻的发束。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797927905862-c2rqogxi-1797927908368-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797927905862-c2rqogxi-1797927908368-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/lavender-walls-and-tied-up-hair-woman-portrait",
+      "reviewed_at": "2026-12-25T00:19:39.990Z",
+      "created_at": "2026-12-22T08:25:33.058Z",
+      "updated_at": "2026-12-25T00:19:39.990Z"
+    },
+    {
       "id": 31072,
       "slug": "xue-baochai-oriental-classical-portrait-cinematic-hanfu",
       "title": "超写实东方古风薛宝钗坐姿人像",
@@ -1131,7 +1650,7 @@
       "url": "https://opennana.com/awesome-prompt-gallery/1990s-hong-kong-style-attic-east-asian-girl-portrait",
       "reviewed_at": "2026-12-24T00:56:06.600Z",
       "created_at": "2026-12-22T08:25:32.812Z",
-      "updated_at": "2026-12-24T00:56:06.600Z"
+      "updated_at": "2026-12-25T08:24:46.062Z"
     },
     {
       "id": 31067,
@@ -2610,6 +3129,38 @@
       "updated_at": "2026-12-24T00:56:06.734Z"
     },
     {
+      "id": 31021,
+      "slug": "fine-art-night-portrait-east-asian-woman-jade-silk",
+      "title": "22岁东亚女性翡翠丝绸夜景艺术肖像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@listudio",
+      "source_url": "https://x.com/listudio/status/2133271642382168149",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Create a vertical 2:3 fine-art photographic portrait of a fictional, clearly adult 22-year-old East Asian woman in pale jade silk at night. Frame her close at eye level, from just above her arranged hair to just below the decorated waist sash. Let her face occupy the upper middle, with a narrow band of night sky to the left and a dark wooden wall to the right. Keep a small clear margin around the crown, the raised hand and the curve of the sleeve.\n\nShe faces the viewer, her head inclined slightly toward the viewer's right, her chin gently lowered, meeting the lens with quiet, slightly wistful eyes. Give her an elegant tapered oval face, slim softly arched brows, dark elongated almond eyes with muted rose shading at the outer corners, a delicate straight nose and softly closed coral-red lips. Clear skin with fine natural texture, no visible freckles, acne marks, blemishes or tattoos. Her long natural black hair is parted slightly off center, lifted into a loose half-up style and falling behind her shoulders. A small cluster of white blossoms is pinned above her left ear on the viewer's right. A silver floral drop earring catches the light just below it.\n\nHer right forearm rises along the viewer's left, with a fine gold bracelet at the wrist. Her wrist curves slightly as relaxed fingertips brush the hair just behind her right ear. Keep the fingers naturally separated and partly concealed by hair. The other arm lies diagonally across her waist, the hand hidden in the wide sleeve. Keep relaxed slim shoulders, a petite adult frame and natural proportions.\n\nShe wears a traditional Chinese-inspired celadon wrap dress with a fully opaque lined crossover bodice, a darker jade sash with a small pale floral ornament, and a gauzy matching robe draped over her shoulders and arms. The broad sleeve sweeps from the viewer's right toward the lower left. Layer fine pearl and crystal necklaces at the collarbones, with a tiny blue drop on the longest strand.\n\nA small round moon hangs high on the left. A larger glowing cream paper lantern sits lower on the right beside the wood paneling. Warm backlight rims the raised fingers and hair, while soft cool light shapes her face. Scatter a few pale pink petals through the dark air and across the translucent sleeves. Keep the eyes crisp, the background gently out of focus and the atmosphere still and intimate. No lettering, logos or graphics.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "创建一张垂直2:3的艺术摄影肖像，主角是一位虚构的、明显成年的22岁东亚女性，她身着淡翡翠色丝绸，身处夜晚。在视平线高度进行近景构图，从她打理好的头发上方一直到装饰腰带的下方。让她的脸部占据中上部，左侧有一条窄窄的夜空，右侧是一堵深色木墙。在头顶、抬起的手和袖子的弧度周围保持一小段清晰的间隙。\n\n她面对着观众，头部向观众的右侧微微倾斜，下巴轻轻放低，以安静、略带忧郁的眼神注视着镜头。赋予她优雅的锥形鹅蛋脸、纤细柔软的拱形眉、深色修长的杏仁眼（眼角带有柔和的玫瑰色阴影）、精致挺直的鼻子和轻轻闭合的珊瑚红色嘴唇。皮肤白皙，具有细腻的天然纹理，没有可见的雀斑、痤疮印记、瑕疵或纹身。她长长的黑色天然头发稍微偏离中心分缝，梳成蓬松的半扎发型，落在肩后。在观众右侧的她左耳上方别着一小簇白花。在其下方，一只银色花卉坠饰耳环捕捉到了光线。\n\n她的右前臂沿观众左侧抬起，手腕上戴着一只精美的金手镯。她的手腕微微弯曲，放松的指尖轻抚右耳后的头发。保持手指自然分开，并部分被头发遮挡。另一只手臂斜放在腰间，手隐藏在宽大的袖子里。保持放松且纤细的双肩，娇小的成年骨架和自然的比例。\n\n她穿着一件受中国传统启发的青瓷色裹身裙，带有完全不透明的内衬交叉上衣，一条带有淡色小花饰的深翡翠色腰带，以及一件披在肩膀和手臂上的薄纱配套长袍。宽大的袖子从观众的右侧扫向左下方。在锁骨处叠戴精美的珍珠和水晶项链，最长的一串上有一个微小的蓝色吊坠。\n\n一轮圆圆的小月亮高高挂在左侧。一个更大的发光奶油色纸灯笼位于右侧较低处，靠在木板旁。暖色背光勾勒出抬起的手指和头发的轮廓，而柔和的冷光塑造了她的脸庞。在黑暗的空气中和半透明的袖子上散落几片淡粉色的花瓣。保持眼睛清晰，背景轻微失焦，氛围宁静而亲密。无文字、徽标或图形。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797495525027-s24mzkav-1797495527690-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797495525027-s24mzkav-1797495527690-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/fine-art-night-portrait-east-asian-woman-jade-silk",
+      "reviewed_at": "2026-12-25T00:19:41.684Z",
+      "created_at": "2026-12-17T08:19:09.133Z",
+      "updated_at": "2026-12-25T00:19:41.684Z"
+    },
+    {
       "id": 31020,
       "slug": "photorealistic-japanese-woman-pink-bob-street-photography",
       "title": "25岁粉发日本女性扭蛋机前街头自拍",
@@ -2640,6 +3191,70 @@
       "reviewed_at": "2026-12-22T00:44:55.046Z",
       "created_at": "2026-12-17T08:19:09.106Z",
       "updated_at": "2026-12-22T00:44:55.046Z"
+    },
+    {
+      "id": 31019,
+      "slug": "gray-pleats-heart-buckle-mirror-selfie-aesthetic",
+      "title": "灰色褶裥与心形饰品人像摄影",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@CyberTotal2026",
+      "source_url": "https://x.com/CyberTotal2026/status/2133401799524491533",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Theme:\nGray pleats and small hearts\n\nSubject:\nAn adult female in her 20s. Standing in front of a mirror, the torso is almost facing forward, with the waist slightly tilted. The top of the head is outside the frame, the center of the face is obscured by a device, and the chest, mini skirt hem, thighs, and the upper edge of the lace occupy most of the frame.\n\nPerson · Expression:\nThe center of the face is obscured by a silver-white device, with only part of the left cheek visible. The visible skin contour is small and smooth, with the mouth and expression not visible. Shoulder-length light brown hair, with wavy ends and fine strands of hair on the sides of the face. Small silver drop earrings are worn on the ears. The skin tone is light, with a slightly neutral tone, and the shoulders, chest, and thighs are softly illuminated by window light. Reflections from the gray clothing and white curtains make the shadows look elegant and light.\n\nClothing · Pose:\nA light gray thin ribbed wrap-style mini dress. One shoulder is slipped down, revealing white thin strings and lace, forming a deep V-neck; there are fine horizontal pleats on the torso, an opening and ties at the waist side, and a diagonal skirt hem. White lace stockings, a white thin belt on the left leg with a silver heart-shaped metal buckle. A silver branch-flower necklace. The arm on the right side of the frame is bent, holding the device vertically in front of the face, with long pale pink nails displayed on the back. The other arm hangs down, hidden behind the torso. The legs are close together, with the area below the knees outside the frame.\n\nBackground · Lighting:\nThe mirror frame on the left extends diagonally. To the left rear, there is a marble-textured countertop, white flowers in a transparent vase, a small amber bottle, and a round gold lamp. To the right rear is a white sheer curtain, with a white long-pile carpet spread below.\n\nComposition · Camera:\nA close-up shot through a long vertical mirror. Shot from a frontal-diagonal angle slightly above chest level, the frame is cut from above the head and extends to above the knees. The screen proportion of clothing, accessories, and thighs is larger than that of the face.\n\nTexture · Style:\nA soft photo dominated by light gray and white tones. Skin transitions are smooth, and the fine pleats, transparent lace, and the hard luster of the heart-shaped metal buckle are each distinct.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "主题：\n灰色褶裥与小爱心\n\n主体：\n20多岁的成年女性。站在镜子前，躯干几乎正对前方，腰部微微倾斜。头顶在画面外，脸部中央被设备遮住，胸部、迷你裙摆、大腿和蕾丝上缘占据画面大部分。\n\n人物·表情：\n脸部中央被银白色设备遮住，仅露出画面左侧的部分脸颊。可见的皮肤轮廓小而光滑，看不到嘴部和表情。齐肩的浅棕色头发，发梢呈波浪状，脸侧有细细的发束。耳朵上戴着小巧的银色垂饰。肤色偏浅，略带中性色调，肩部、胸口和大腿被窗光柔和照亮。灰色衣物和白色窗帘的反射让阴影也显得淡雅。\n\n服装·姿势：\n浅灰色薄罗纹裹身式迷你连衣裙。一侧肩部滑落，露出白色细绳和蕾丝，形成深V领口；躯干上有细密的横向褶裥，腰侧有开口和系带，裙摆呈斜向。白色蕾丝长筒袜，左腿上有白色细腰带，配有银色心形金属扣。银色枝花状项链。画面右侧的手臂弯曲，将设备竖着举到脸前，背面展开修长的淡粉色指甲。另一侧手臂下垂，藏在躯干后方。双腿靠拢，膝盖以下在画面外。\n\n背景·光线：\n左侧镜框斜向延伸。左后方有大理石质感的台面、透明花瓶中的白花、琥珀色小瓶和圆形金色灯具。右后方是白色薄纱窗帘，下方铺着白色长毛地毯。\n\n构图·相机：\n透过竖长镜子近距离拍摄。从略高于胸部的位置正面斜拍，画面从头部上方裁切，延伸至膝盖上方。服装、配饰和大腿的画面占比大于脸部。\n\n质感·风格：\n以浅灰和白色为主调的柔和照片。皮肤过渡平滑，细密褶裥、透亮蕾丝和心形金属扣的硬朗光泽各有区分。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797494983698-rzh6pzm0-1797494986235-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797494983698-rzh6pzm0-1797494986235-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/gray-pleats-heart-buckle-mirror-selfie-aesthetic",
+      "reviewed_at": "2026-12-25T00:19:33.068Z",
+      "created_at": "2026-12-17T08:09:52.675Z",
+      "updated_at": "2026-12-25T00:19:33.068Z"
+    },
+    {
+      "id": 31018,
+      "slug": "coastal-resort-hotel-morning-french-portrait",
+      "title": "海滨度假酒店清晨法式浪漫人像写真",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@xiasan532",
+      "source_url": "https://x.com/xiasan532/status/2133447259220287767",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Image Type\n\n9:16 vertical orientation, hyper-realistic photography style, photorealistic, high-definition full-body female portrait photography, natural light lifestyle photo, a combination of Japanese aesthetic photography and French romantic home photography, morning time at a seaside resort hotel, bright and transparent, warm and soft, fresh and natural, with a mature, elegant, subtly sexy, quiet, and romantic atmosphere of life.\n\nCharacter Setting\n\nA young adult Chinese female, about 170cm tall, with a mature and gentle Eastern temperament, tall and slender figure, plump and well-proportioned, natural and realistic female body proportions.\n\nExquisite and soft classical Eastern oval face, full forehead, smooth and soft jawline, exquisite and rounded chin, naturally stretched willow-leaf eyebrows, slender and gentle almond eyes, long eyelashes, slightly upturned eye tails, high and elegant bridge of the nose, exquisite and rounded tip of the nose, full and soft light pink lips, corners of the mouth slightly upturned, showing a gentle and natural light smile.\n\nFair and delicate warm white skin, with a slight natural peach tint, real and subtle skin texture, skin showing a soft and transparent warm glow under morning light, elegant and natural nude makeup, clean and clear facial texture.\n\nHairstyle\n\nThick and smooth deep chocolate brown-black long hair, naturally fluffy roots, slightly parted, forming naturally stretched big wavy curls starting from near the ears, with soft irregular S-shaped waves, long hair naturally draped over the back, mainly concentrated on the back-left side, hair ends reaching above the waist, right shoulder and part of the back exposed.\n\nRich layers of hair strands, a small amount of fine stray hairs naturally scattered around the cheeks, sunlight shining from the front of the character, forming exquisite and bright golden-brown rim light on the top of the head, hair edges, and wavy hair ends, hair strands having real and natural luster and transparency.\n\nBody and Posture\n\nNatural slender proportions, rounded and soft shoulders, moderate shoulder width, slender and stretched neck, smooth lines at the junction of shoulder and neck, scapulae with slight natural undulations, flat and delicate back, with mature and natural female body curves.\n\nSlender waist, visual waist circumference about 67cm, flat abdomen with a slight sense of mature plumpness, waist naturally narrowing from top to bottom, lower back with a soft inward curve, obvious waist-to-hip ratio.\n\nNatural and moderate pelvis width, rounded, full, naturally perky buttocks, with a clear and soft curved outline, forming a continuous and smooth S-shaped curve from the lower back to the buttocks, buttocks having a natural and mature sense of volume, smooth transition between the lower edge of the buttocks and the thighs.\n\nLong legs, plump and well-proportioned thighs, soft knee outlines, slender and smooth calves, exquisite ankles, overall figure is plump but not bloated, with a real and natural sense of gravity and body proportions.\n\nClothing Design\n\nWearing a French romantic style ivory white off-the-shoulder light chiffon long nightgown, pure white leaning towards warm cream white tone, simple and elegant, no print, no obvious belt, no complex decorations.\n\nThe neckline adopts a wide off-the-shoulder design, extending horizontally to both upper arms, fully exposing both shoulders, the neck, and the upper back, the back neckline presents a slight and soft downward curve, using narrow elastic shirring craftsmanship, the edges are decorated with continuous fine white small ruffles, with real and natural wrinkle undulations.\n\nOn both sides are light and fluffy short translucent bubble sleeves, the length covering half of the upper arm, cuffs using elastic tightening design, with exquisite small ruffles, each cuff decorated with a white bow respectively, two slender and soft white satin ribbons naturally falling from the cuffs, length about 25cm, presenting a real gravitational drooping state.\n\nGauze Dress Fabric and Light Transmission Details\n\nThe nightgown uses light, soft, delicate and smooth white thin chiffon fabric, with a natural translucent texture, good light transmission, and soft draping, capable of clearly presenting real textile textures and subtle longitudinal wrinkles.\n\nThe dress body naturally hangs down from the off-the-shoulder neckline, fine and soft longitudinal wrinkles forming on the upper back, the waist fabric naturally cinching according to the body, with slight air gaps on both sides of the waist.\n\nThe white gauze dress gently spreads out at the buttocks following the natural and rounded body curves, forming a softly fitting curved fabric outline, with real fabric tension and natural gravitational sense. After passing the buttocks, the fabric gradually leaves the body, forming a loose and elegant drooping state around the thighs and calves, the hem spreading in a slight A-line shape.\n\nWarm morning sunlight passes through the white gauze dress from in front of the character, producing a delicate and hazy translucent effect. Overlapping fabric areas present a richer milky white, while thin areas have a soft and transparent luster, vaguely showing the natural outline and soft edges of the light pink base undergarment, the undergarment completely covering the body, a hazy natural silhouette of long legs appearing beneath the gauze dress.\n\nThe sides of the hem present bright white transparent edges because light penetrates directly, different positions of the dress body have delicate and rich light and shadow changes, real fabric wrinkles, light transmission layers, airiness, and lightness.\n\nDress length reaches the lower part of the calf, about 10 to 15cm from the ankle, the bottom has a narrow white rolled edge, the hem hangs down naturally, with slight soft undulations.\n\nWearing a pair of milky white soft plush home slippers on the feet, rounded and loose toe caps, open-back heel, light beige sole, soft and delicate plush texture.\n\nCharacter Actions and Orientation\n\nThe camera is located directly behind the character, the character stands in front of a huge ocean-view floor-to-ceiling glass window, back to the camera, facing the blue sea outside the window.\n\nThe character's body maintains a visual relationship of about 80% back and 20% side, the pelvis slightly tilted to the left side of the frame, the upper body naturally rotating to the right side of the frame, the waist slightly twisted, shoulders and pelvis forming a natural angle difference, waist and back stretched, body weight naturally falling on one leg, forming a smooth and beautiful S-shaped standing posture.\n\nBoth arms naturally stretch out to the left and right sides, arms slightly lower than shoulders, upper arms extending diagonally downwards, elbows slightly bent, forearms nearly horizontal, left hand gently holding the white curtain on the left side of the frame, right hand gently holding the white curtain on the right side of the frame, both hands are pulling the curtains open to both sides.\n\nFingers naturally curved, realistically holding the soft curtain fabric, wrists relaxed, arm movements stretched and elegant, retaining a slight natural asymmetry.\n\nHead turned about 75 degrees to the right side of the frame, chin slightly lifted, clearly revealing the beautiful and exquisite right side of the face, nose tip pointing towards the right side of the frame, eyes looking tenderly at the sea view outside the right window, a faint smile on the corners of the mouth, expression relaxed and happy, with the natural laziness of just waking up and enjoying the morning sun.\n\nLegs naturally close, feet slightly staggered front and back, toes slightly pointing towards the right side of the frame, knees relaxed, feet realistically stepping on the light-colored floor.\n\nScene Environment\n\nBright and clean high-end seaside resort hotel bedroom, modern minimalist cream style decoration, warm white walls, light beige smooth floor, clean and comfortable living environment.\n\nIn front of the character is a whole huge white-framed floor-to-ceiling glass door and window, the center is a wide rectangular glass window, with narrower glass windows on both sides, the outside of the glass has regular deep gray horizontal and vertical metal grilles, the left window frame has a silver-gray metal door handle, the top has a light gray curtain track.\n\nPure white and soft floor-to-ceiling curtains are hung on the left and right sides respectively, drooping from the ceiling to the floor, with naturally wide longitudinal wavy folds, the curtains on both sides are pulled open outwards by the character's hands, forming a natural symmetrical frame border.\n\nThrough the clear and transparent glass window, one can see the clear light blue sky, a clear and flat sea level, the distant deep blue sea, the near clear turquoise sea water, layers of white waves rolling towards the shore, the sea surface having a large amount of silver-white sparkling sunlight reflections, light golden fine sand beach, and a small amount of green coastal plants.\n\nPart of a light-colored raw wood bed frame is revealed in the bottom right corner of the frame, clean white and soft mattress and duvet, a cream-colored thick knit blanket naturally draped over the bedside and hanging down, a small round raw wood bedside table placed next to it, with a transparent glass aromatherapy bottle and a creamy white aromatherapy candle on the table.\n\nA soft milky white thick woven carpet is laid beside the bed, light beige smooth floor tiles have slight natural reflections, blurred reflections of the character's slippers and legs can be seen.\n\nNatural Light and Shadow\n\nLow-angle warm natural sunlight from early morning shines into the bedroom from outside the floor-to-ceiling glass window, forming a large area of backlighting relative to the camera, the light source slightly biased to the left side of the frame.\n\nSunlight illuminates the top of the character's head, hair edges, facial outlines, shoulders, arms, and the edges of the white gauze dress, forming bright and soft golden rim light.\n\nSunlight penetrates the thin white curtains, bubble sleeves, and chiffon hem, producing a soft transmitted light with an airy feel, the gauze dress presenting a delicate and transparent luminous texture.\n\nIndoor white walls, curtains, bedding, and light-colored floors provide natural and soft diffuse reflection fill light, keeping the character's back and skin bright and warm, retaining real skin texture and 3D sense.\n\nThe metal grilles of the floor-to-ceiling windows cast regular rectangular sunlight spots on the floor, bright areas and soft shadows are interleaved, having a real and natural sense of spatial depth.\n\nComposition and Photography\n\n9:16 vertical full-body composition, the character is located in the center of the frame, arms spread out to the left and right sides, forming a stretched horizontal visual structure, left and right curtains forming a natural framing box.\n\nThe character is fully in frame from the top of the head to the bottom of the slippers, the character occupies about 87% of the frame height, about 5% space reserved at the top of the head, and about 8% floor and light/shadow space reserved below the feet. The sea level is located at about 42% of the frame height.\n\nCamera height about 110cm, eye-level to slightly low angle, lens kept horizontal, full-frame 50mm standard portrait photography lens, F4.5 aperture, natural perspective relationship, real human body proportions, medium depth of field, character's face, hair, gauze dress, and body outlines are clear, the sea view outside the window retains rich identifiable details.\n\nImage Texture\n\nHigh-end natural light photography, bright high-key exposure, cream white tone, soft light golden morning light, warm and natural skin tone, clear light blue ocean background, harmonious cold and warm colors, low to medium contrast, soft highlight transitions, real shadow layers, slight dreamy soft focus effect.\n\nHyper-realistic, photorealistic, real skin pores, delicate hair strands, real chiffon fabric, real fabric light transmission effect, real physical lighting, real gravitational drape, rich details, 8K high-definition texture, professional portrait photography, cinematic natural light and shadow, fresh, romantic, gentle, mature, elegant, peaceful, subtly sexy.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "画面类型\n\n9:16竖幅画面，超写实摄影风格，照片级真实感，高清全身女性人像摄影，自然光生活写真，日系唯美摄影与法式浪漫居家摄影相结合，海滨度假酒店的清晨时光，明亮通透，温暖柔和，清新自然，具有成熟优雅、含蓄性感、安静浪漫的生活气息。\n\n人物设定\n\n一位年轻的中国成年女性，身高约170cm，拥有成熟温婉的东方气质，身材高挑修长，丰润匀称，自然真实的女性身体比例。\n\n精致柔和的古典东方鹅蛋脸，额头饱满，下颌线流畅柔和，下巴精致圆润，自然舒展的柳叶眉，修长温柔的杏仁眼，纤长睫毛，眼尾轻微上扬，高挺秀气的鼻梁，精致圆润的鼻尖，饱满柔软的淡粉色嘴唇，嘴角微微上扬，露出温柔自然的浅笑。\n\n白皙细腻的暖白色肌肤，略带自然蜜桃色，真实细微的皮肤纹理，肌肤在晨光照射下呈现柔和通透的暖色光泽，淡雅自然的裸妆，干净清透的面部质感。\n\n发型\n\n浓密柔顺的深巧克力棕黑色长发，发根自然蓬松，轻微偏分，从耳朵附近开始形成自然舒展的大波浪卷发，具有柔和不规则的S形波浪，长发自然披散在背部，主要集中在背部偏左的位置，发尾接近腰部上方，右侧肩膀及背部部分露出。\n\n发丝层次丰富，少量细小碎发自然散落在脸颊周围，阳光从人物前方照射过来，使头顶、发丝边缘及波浪发尾形成细腻明亮的金棕色轮廓光，发丝具有真实自然的光泽和透明感。\n\n身材体态\n\n自然修长比例，肩部圆润柔美，肩宽适中，颈部修长舒展，肩颈交界处线条流畅，肩胛骨具有轻微自然起伏，背部平整细腻，具有成熟自然的女性身体曲线。\n\n腰部纤细，视觉腰围约67cm，腰腹平坦而略有成熟丰润感，腰部从上至下自然收窄，后腰具有柔和的内收弧度，腰臀比例明显。\n\n骨盆宽度自然适中，臀部圆润、丰满、自然挺翘，具有清晰柔和的弧形轮廓，从后腰到臀部形成连续流畅的S形曲线，臀部具有自然成熟的体积感，臀部下缘与大腿之间过渡平滑。\n\n双腿修长，大腿丰润匀称，膝盖轮廓柔和，小腿纤细流畅，脚踝精致，整体身材丰润而不臃肿，具有真实自然的重力感与身体比例。\n\n服装设计\n\n身穿一件法式浪漫风格的象牙白色一字肩轻薄雪纺长睡裙，纯白偏暖的奶油白色调，简洁优雅，没有印花，没有明显腰带，没有复杂装饰。\n\n领口采用宽大的一字肩露肩设计，横向延伸至两侧上臂，完整露出双肩、肩颈以及上背部，后背领口呈轻微柔和的下弯弧形，采用窄幅弹力松紧收褶工艺，边缘装饰连续细密的白色小荷叶边，具有真实自然的褶皱起伏。\n\n两侧为轻盈蓬松的短款半透明泡泡袖，长度覆盖上臂的一半，袖口采用弹力收紧设计，具有精致的小荷叶边，每侧袖口分别装饰白色蝴蝶结，两条细长柔软的白色缎带从袖口自然垂落，长度约25cm，呈现真实的重力垂坠状态。\n\n纱裙面料与透光细节\n\n睡裙采用轻盈柔软、细腻顺滑的白色薄雪纺面料，具有自然的半透明质感、良好的透光性和柔和的垂坠感，能够清晰呈现真实纺织物纹理以及细微的纵向褶皱。\n\n裙身从一字肩领口自然向下垂落，上背部形成细密而柔和的纵向褶皱，腰部面料顺应身体自然内收，腰部两侧具有轻微的空气间隙。\n\n白色纱裙在臀部位置顺着自然圆润的身体曲线轻柔展开，形成柔和贴合的弧形面料轮廓，具有真实的织物张力和自然重力感。面料经过臀部之后逐渐离开身体，在大腿及小腿周围形成宽松飘逸的垂坠状态，裙摆呈轻微A字形展开。\n\n清晨温暖的阳光从人物前方穿过白色纱裙，产生细腻朦胧的半透明效果。面料重叠区域呈现较为浓郁的乳白色，轻薄区域具有柔和通透的光泽，隐约呈现浅粉色贴身内搭的自然轮廓和柔和边缘，内搭完整遮盖身体，纱裙下方呈现修长双腿朦胧的自然剪影。\n\n裙摆两侧因为光线直接穿透而呈现明亮的白色透明边缘，裙身不同位置具有细腻丰富的明暗变化，真实的织物褶皱、透光层次、空气感和轻盈感。\n\n裙子长度至小腿下端，距离脚踝约10至15cm，底部具有细窄的白色卷边，裙摆自然下垂，略有柔和起伏。\n\n脚穿一双奶白色柔软毛绒居家拖鞋，圆润宽松的鞋头，开放式后跟，浅米白色鞋底，柔软细腻的毛绒质感。\n\n人物动作与朝向\n\n摄影机位于人物正后方，人物站在巨大的海景落地玻璃窗前，背对摄影机，面对窗外蔚蓝的大海。\n\n人物身体保持约百分之八十背面、百分之二十侧面的视觉关系，骨盆轻微偏向画面左侧，上半身自然向画面右侧转动，腰部轻微扭转，肩膀与骨盆形成自然的角度差，腰背舒展，身体重心自然落在一条腿上，形成流畅优美的S形站姿。\n\n双臂自然向左右两侧舒展开来，手臂略低于肩膀，上臂向斜下方延伸，肘部轻微弯曲，前臂接近水平，左手轻轻握住画面左侧的白色窗帘，右手轻轻握住画面右侧的白色窗帘，双手正在将窗帘向左右两侧拉开。\n\n手指自然弯曲，真实握住柔软窗帘布料，手腕放松，双臂动作舒展优雅，保留轻微自然的不对称感。\n\n头部向画面右侧转动约75度，下巴轻微抬起，清晰露出优美精致的右侧脸，鼻尖朝向画面右侧，目光温柔地望向右侧窗外的海景，嘴角带着淡淡的微笑，神态轻松愉悦，具有刚刚睡醒后享受清晨阳光的自然慵懒感。\n\n双腿自然靠近，双脚前后轻微错开，脚尖略微朝向画面右侧，双膝放松，双脚真实踩在浅色地板上。\n\n场景环境\n\n明亮整洁的高级海滨度假酒店卧室，现代简约奶油风装修，温暖的白色墙壁，浅米色光滑地板，干净舒适的居住环境。\n\n人物面前是一整面巨大的白色框架落地玻璃门窗，中央为宽大的矩形玻璃窗，两侧具有较窄的玻璃窗，玻璃外侧带有规则的深灰色横向和纵向金属格栅，左侧窗框具有银灰色金属门把手，顶部具有浅灰色窗帘轨道。\n\n左右两侧分别悬挂洁白柔软的落地窗帘，从天花板一直垂落到地面，具有自然宽大的纵向波浪褶皱，两侧窗帘被人物双手向外拉开，形成天然的对称画面边框。\n\n透过清澈透明的玻璃窗能够看见晴朗的浅蓝色天空，清晰平直的海平面，远处蔚蓝的大海，近处清澈的青蓝色海水，一层层向岸边涌来的白色浪花，海面上具有大量银白色闪烁的阳光反射，浅金色细沙海滩以及少量绿色滨海植物。\n\n画面右下角露出部分浅色原木床架，洁白柔软的床垫和羽绒被，奶油色粗针织毛毯自然搭在床边并向下垂落，旁边摆放一张小型圆形原木床头桌，桌面上放置透明玻璃香薰瓶和米白色香薰蜡烛。\n\n床边铺设柔软的奶白色粗织地毯，浅米色光滑地砖具有轻微的自然反射，能够看见人物拖鞋和腿部模糊的倒影。\n\n自然光影\n\n清晨低角度的温暖自然阳光从落地玻璃窗外照射进卧室，相对于摄影机形成大面积正逆光，光源略微偏向画面左侧。\n\n阳光照亮人物头顶、发丝边缘、脸部轮廓、肩膀、手臂和白色纱裙边缘，形成明亮柔和的金色轮廓光。\n\n阳光穿透轻薄的白色窗帘、泡泡袖以及雪纺裙摆，产生具有空气感的柔和透射光，纱裙呈现细腻通透的发光质感。\n\n室内白色墙壁、窗帘、床品及浅色地板提供自然柔和的漫反射补光，使人物背部和皮肤保持明亮温暖，保留真实的皮肤纹理和立体感。\n\n落地窗的金属格栅在地板上投射出规则的矩形阳光光斑，明亮区域与柔和阴影交错分布，具有真实自然的空间纵深感。\n\n构图与摄影\n\n9:16竖幅完整全身构图，人物位于画面中央，双臂向左右两侧展开，形成舒展的横向视觉结构，左右窗帘形成天然的取景框。\n\n人物从头顶至拖鞋底部完整入镜，人物占据画面高度约87%，头顶保留约5%的空间，脚底下方保留约8%的地板及光影空间。海平面位于画面高度约42%的位置。\n\n摄影机高度约110cm，平视略低机位，镜头保持水平，全画幅50mm标准人像摄影镜头，F4.5光圈，自然透视关系，真实人体比例，中等景深，人物面部、发丝、纱裙及身体轮廓清晰，窗外海景保留可辨识的丰富细节。\n\n画面质感\n\n高级自然光摄影，明亮高调曝光，奶油白色调，柔和浅金色晨光，温暖自然的肤色，清澈淡蓝色海洋背景，冷暖色彩协调，低至中等对比度，柔和高光过渡，真实阴影层次，轻微梦幻柔焦效果。\n\n超写实，照片级真实感，真实皮肤毛孔，细腻发丝，真实雪纺面料，真实织物透光效果，真实物理光照，真实重力垂坠，细节丰富，8K高清质感，专业人像摄影，电影级自然光影，清新、浪漫、温柔、成熟、优雅、宁静、含蓄性感。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797494980835-f591mcps-1797494983364-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797494980835-f591mcps-1797494983364-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/coastal-resort-hotel-morning-french-portrait",
+      "reviewed_at": "2026-12-25T00:19:31.133Z",
+      "created_at": "2026-12-17T08:09:52.510Z",
+      "updated_at": "2026-12-25T00:19:31.133Z"
     },
     {
       "id": 31017,
@@ -4644,6 +5259,38 @@
       "updated_at": "2026-12-17T07:35:15.213Z"
     },
     {
+      "id": 30951,
+      "slug": "late-night-hotel-bathroom-hk-girl-video-call-screenshot",
+      "title": "深夜酒店浴室港风女孩视频通话截图",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@LeviAIMuse",
+      "source_url": "https://x.com/LeviAIMuse/status/2132470663529304400",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Subject: Late-night hotel bathroom, she just finished showering and is on a video call with you wearing newly bought lingerie, the entire image is a screenshot of a mobile phone video call interface.\nSubject: A clearly adult 24-year-old Hong Kong style girl, well-proportioned and extremely full-bodied, the upper body has significant volume and a soft, rounded natural drape, the chest-to-waist ratio is obvious but not exaggerated or artificial-looking, slim waist, long legs.\nPerson and Expression: Top-tier beautiful Hong Kong style exquisite face: oval face, clear jawline, large and slightly long almond eyes, slightly upturned eyeliner, thick eyelashes, straight bridge of the nose, retro classic red matte lips, a small tear mole under the left eye, features are natural and slightly asymmetrical; black slightly damp chest-length hair brushed to one side over the shoulder; looking directly at the screen, chin slightly raised, with a half-smile asking you if she looks good.\nClothing and Pose: Ivory white French lace triangle cup bra, scalloped edges, thin straps, paired with matching high-waisted lace panties; the phone is leaning against the bathroom mirror on the vanity, she is standing in front of the vanity, one hand leaning on the counter, the other hand pinching one side strap, body facing the camera directly.\nBackground and Lighting: Warm white makeup mirror light illuminates her face, there is a bit of steam in the bathroom, marble walls, a lipstick on the counter.\nComposition and Lens: Vertical 2:3 ratio, phone front camera perspective, chest height, distance about 70 cm, she fills the screen from the top of her head to the upper thighs; the screen is overlaid with a video call interface: a small window in the top right corner shows a blurry boy's room on the other side, a row of hang-up and mute buttons at the bottom, the top displays call time 00:47, the head is fully in the frame.\nTexture and Style: Real mobile phone video call screenshot texture, slight image compression and night noise, three colors of ivory white, warm white light, and marble gray, skin is translucent preserving natural skin texture.\nNegative Constraints: Garbled interface text, extra arms, deformed fingers, AI-looking influencer face, head being cropped.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "主题：深夜酒店浴室，她刚洗完澡穿着新买的内衣跟你视频通话，整张图就是手机视频通话界面的截图\n主体：一位明确成年的24岁港风女孩，身材匀称且极为丰满，上半身具有显著的饱满体量与柔和圆润的自然垂坠感，胸腰差明显但不夸张、不假体感，纤细腰部，双腿修长\n人物与表情：顶级美貌的港风精致脸：鹅蛋脸，下颌线清晰，大而略长的杏仁眼，眼线微微上挑，浓密睫毛，鼻梁挺直，复古正红哑光唇，左眼下一颗小泪痣，五官自然略不对称；黑色微湿的及胸长发拨到一侧肩前；正面看屏幕，下巴微抬，似笑非笑问你好不好看\n服装与姿势：象牙白法式蕾丝三角杯文胸，杯缘扇贝边，细肩带，配同色高腰蕾丝内裤；手机靠在洗手台的镜子上，她站在洗手台前，一只手扶着台面，另一只手捏着一侧肩带，身体正面朝镜头\n背景与光线：暖白色化妆镜灯照亮她的脸，浴室里还有一点水汽，大理石墙面，台面上一支口红\n构图与镜头：竖版2:3比例，手机前置镜头视角，胸口高度，距离约70厘米，她从头顶到大腿上段撑满屏幕；画面上叠着视频通话界面：右上角一个小窗是对面模糊的男生房间，底部一排挂断和静音按钮，顶部显示通话时间 00:47，头部完整入镜\n质感与风格：真实手机视频通话截图质感，轻微画面压缩和夜间噪点，象牙白、暖白光、大理石灰三色，皮肤通透保留自然肤质\n负向约束：界面文字乱码，多余手臂，手指畸形，AI感网红脸，头部被裁切",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797304945181-qfc1ltrt-1797304947918-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797304945181-qfc1ltrt-1797304947918-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/late-night-hotel-bathroom-hk-girl-video-call-screenshot",
+      "reviewed_at": "2026-12-25T00:19:29.210Z",
+      "created_at": "2026-12-15T03:22:41.286Z",
+      "updated_at": "2026-12-25T00:19:29.210Z"
+    },
+    {
       "id": 30950,
       "slug": "90s-hong-kong-cinema-vintage-film-emerald-dress",
       "title": "九十年代港风电影复古胶片墨绿丝裙美女",
@@ -6018,6 +6665,70 @@
       "reviewed_at": "2026-12-18T01:08:06.609Z",
       "created_at": "2026-12-14T11:28:50.112Z",
       "updated_at": "2026-12-18T01:08:06.609Z"
+    },
+    {
+      "id": 30904,
+      "slug": "hyper-realistic-east-asian-woman-backless-dress-studio-portrait",
+      "title": "超写实东亚女性露背黑裙影棚人像",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@aytacaltintepe",
+      "source_url": "https://x.com/aytacaltintepe/status/2132305828216754245",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "A hyper-realistic 8K photograph of a beautiful East Asian woman, standing in three-quarter back view against a cool light-blue studio backdrop, looking over her left shoulder directly at the camera. Long wavy dark-brown hair cascades down the back, individual strands catching a warm red rim light on the right side while the left side stays cooler; a few flyaways cross the cheek and eye. Fair realistic skin with visible pores and a soft sheen, brown eyes with a steady, slightly narrowed gaze, defined brows, glossy muted rose lips. A long dangling earring on the visible ear.\n\nOutfit construction is precise: a fitted black high-neck sleeveless dress with a deep open back. Thin black strings cross in an X pattern across the upper and mid-back, anchored at the sides, with a small butterfly detail at the lower cross. The front neckline is high and closed; the back is fully open from the neck to the waist. One hand rests on the hip with fingers spread, the other hand lower on the thigh, manicured nails visible. Body weight shifted to the left leg, spine slightly arched.\n\nLighting is the core: a cool blue key from camera-left wraps the left shoulder, the side of the neck and the left cheek, creating soft penumbra along the spine. A warmer red rim light from the right catches the outer edge of the hair, the right shoulder and the outer arm. Thin speculars run along the string edges and the collarbone; gentle gradient shadow in the open back. Shot on an 85mm f/2, shallow depth of field, photorealistic skin, peach fuzz, fabric micro-texture, cinematic editorial look.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "一张超写实的8K照片，一位美丽的东亚女性，在冷色调淡蓝色影棚背景下，呈四分之三后视图站立，左肩回眸直视镜头。长长的深褐色波浪发垂在背后，单根发丝在右侧捕捉到温暖的红色轮廓光，而左侧则保持较冷的色调；几根碎发穿过脸颊和眼睛。白皙真实的皮肤，毛孔可见，带有柔和的光泽，棕色的眼睛，目光坚定且略微眯起，眉毛分明，嘴唇呈现光泽且低调的玫瑰色。可见的耳朵上戴着一个长长的坠饰耳环。\n\n服装结构精准：一件贴身的黑色高领无袖连衣裙，带有深露背设计。细黑绳在背部中上方交叉成X型，锚定在身体两侧，下方的交叉处有一个小蝴蝶细节。前领口高而封闭；背部从颈部到腰部完全敞开。一只手放在臀部，手指张开，另一只手较低地放在大腿上，美甲可见。身体重心移至左腿，脊柱微拱。\n\n灯光是核心：来自相机左侧的冷蓝色主光包围了左肩、颈侧和左脸颊，沿着脊柱形成柔和的半影。来自右侧的暖红色轮廓光捕捉到了头发的外缘、右肩和外臂。细小的镜面反射沿着绳索边缘和锁骨分布；露背处有柔和的渐变阴影。使用85mm f/2拍摄，浅景深，写实的皮肤，面部绒毛，面料微观纹理，电影社论感。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797247721808-c9k790zo-1797247722242-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797247721808-c9k790zo-1797247722242-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/hyper-realistic-east-asian-woman-backless-dress-studio-portrait",
+      "reviewed_at": "2026-12-25T00:19:26.969Z",
+      "created_at": "2026-12-14T11:28:50.099Z",
+      "updated_at": "2026-12-25T00:19:26.969Z"
+    },
+    {
+      "id": 30903,
+      "slug": "nefer-night-car-selfie-fantasy-cosplay-photography",
+      "title": "奈芙尔夜间车内手机自拍全身幻想COS摄影",
+      "description": "",
+      "model": "ChatGPT",
+      "media_type": "image",
+      "source_name": "@ImagiflyAI",
+      "source_url": "https://x.com/ImagiflyAI/status/2132300800336830738",
+      "tags": [],
+      "prompts": [
+        {
+          "text": "Nefer, night car interior mobile phone selfie fantasy COS photography, adult female, 9:16 vertical composition, full body shot, the character appears completely from the top of the head to the tips of the shoes in the frame, realistic photography feel. Mobile phone main camera perspective, 24–26mm equivalent wide angle, arm extended for selfie, the lens maintains a medium-close distance from the character, forming a slight near-large-far-small perspective, but still able to capture the full body completely.\n\nCharacter sitting in the back row of the car, body naturally leaning back and slightly reclining on the seat, shoulders relaxed and lowered, head slightly forward, slightly lowered head, head slightly tilted to the side, chin slightly tucked, looking directly up at the camera from below the eyebrows and eyes, forming a quiet, lazy, mysterious gaze, with an exquisite doll-like, porcelain doll-like, ball-jointed doll-style eye expression.\n\nComposition emphasizes a complete full body: upper body, waist, legs, knees, calves, and shoes are all fully visible, no cropping of the feet. Character's legs extend together diagonally forward, forming a natural full-body posture suitable for the back seat of a car.\n\nExquisite makeup, retaining strong character-specific eye makeup: cold white delicate skin tone, base makeup clean and transparent; upper eyeliner is thin and clearly extended towards the end of the eye, with the corner of the eye drooping slightly; lower eyelid with soft pink-brown or red-brown smudging, clear and highlighted aegyosal; eyelashes are in fine clusters, distinct and curled; eyes are large and clear, with slight moist highlights; bridge of the nose is clean and slender, nose tip is small; lip makeup is low-saturation bean-paste pink, gray-pink, or peach nude pink, lip edges are soft, lips naturally relaxed and slightly parted. The overall makeup presents an exquisite feeling of translation from 2D to real person, but still remains real and natural.\n\nHairstyle automatically adapted according to the character, medium-short to medium-long wig styling, thick fragmented bangs, with curled fragmented hair and face-framing strands retained on both sides, hair accessories can include bead chains, metal pendants, transparent gemstones, small pearls and other light luxury details. Clothing is classical fantasy or Lolita-style clothing, mainly white, cream white, light gray-white, or pink-white, with details such as lace, high collar, bows, pearls, ruffles, embroidery, etc., which can be automatically adjusted according to the character theme. Bottoms, skirts, socks, and shoes should be coordinated with the overall look and fully presented.\n\nLighting is a mobile phone direct flash effect in a dark night environment, coaxial hard flash from the lens, the face and the front of the clothing are illuminated by the frontal flash, clear highlights in the eyes, skin highlights are clean, white clothing locally slightly brightened, background quickly darkened. A small amount of cyan-green, blue-green, or cool-colored ambient light is retained outside the car window, forming a color contrast of 'warm white character × cool color background × dark car carriage'. The background is a real car interior space, with dark seats, roof, doors, windows, and the blurred night view outside the window together forming a daily environment, no gorgeous studio sets, emphasizing a realistic snapshot feel and private selfie atmosphere. The image is clean and clear, low noise, restrained grain effects, natural and accurate hand structure, natural leg proportions, complete foot structure, realistic photography feel.\n\nNegative: Half-body composition, head and shoulder close-up, cropped legs, cropped feet, missing feet, deformed legs, deformed hands, incomplete character, composition too close, excessive skin smoothing, photo studio style, studio feel, background too bright, exaggerated expressions.",
+          "type": "en",
+          "label": "英文提示词"
+        },
+        {
+          "text": "奈芙尔 夜间车内手机自拍感幻想 COS 摄影，成年女性，9:16 竖构图，全身入镜，人物从头顶到鞋尖完整出现在画面中，真实摄影感。手机主摄视角，24–26mm 等效广角，手臂伸直自拍，镜头与人物保持中近距离，形成轻微近大远小透视，但仍能完整拍到全身。\n人物坐在车内后排，身体自然后靠并略微斜倚在座椅上，肩膀放松下沉，头部微微前探，轻度低头，头部略侧倾，下巴微收，从眉眼下方向上直视镜头，形成安静、慵懒、神秘的凝视感，带有精致人偶感、瓷偶感、球体关节人偶式目光表现。\n构图强调完整全身：上半身、腰部、腿部、膝盖、小腿与鞋子均完整可见，不裁切脚部。人物双腿斜向前方并拢延伸，形成适合车后排的自然全身姿态。\n妆容精致，保留强角色化眼妆：冷白细腻肤色，底妆干净通透；上眼线纤细并明显向眼尾延长，眼尾略微下垂；下眼睑带柔和粉棕或红棕晕染，卧蚕清晰提亮；睫毛细束状、分明卷翘；眼睛大而清透，带微湿润高光；鼻梁干净纤细，鼻尖小巧；唇妆为低饱和豆沙粉、灰粉或蜜桃裸粉，唇缘柔和，嘴唇自然放松微张。整体妆面呈现二次元转译到真人的精致感，但依然真实自然。\n发型根据角色自动适配，中短至中长假发造型，厚碎刘海，两侧保留卷曲碎发与贴脸发丝，发饰可加入珠链、金属坠饰、透明宝石、小珍珠等轻奢细节。服装为古典幻想感或洛丽塔感服饰，白色、奶油白、浅灰白、粉白为主，带蕾丝、高领、蝴蝶结、珍珠、褶边、刺绣等细节，可根据角色主题自动调整。下装、裙摆、袜子与鞋履应与整体造型协调，并完整呈现。\n光线为夜间暗环境中的手机直闪效果，镜头同轴硬闪，脸部与服装前侧被正面闪光照亮，眼中有明显高光，皮肤高光干净，白色服装局部轻微提亮，背景快速压暗。车窗外保留少量青绿色、蓝绿色或冷色环境光，形成“暖白人物 × 冷色背景 × 深色车厢”的色彩反差。背景为真实车内空间，深色座椅、车顶、车门、车窗与窗外模糊夜景共同构成日常环境，不做华丽棚拍布景，强调真实抓拍感与私密自拍氛围。画面干净清晰，低噪声，颗粒特效克制，手部结构自然准确，腿部比例自然，脚部结构完整，真实摄影感。\n负面：半身构图，头肩特写，裁切腿部，裁切脚部，脚缺失，腿部畸形，手部畸形，人物不完整，构图过近，过度磨皮，影楼风，棚拍感，背景过亮，表情夸张。",
+          "type": "zh",
+          "label": "中文提示词"
+        }
+      ],
+      "images": [
+        "https://img.opennana.com/prompts/assets/202612/1797247716302-y84x7vnj-1797247716819-1.jpg"
+      ],
+      "video_urls": [],
+      "thumbnail": "pthumbs/prompts/assets/202612/1797247716302-y84x7vnj-1797247716819-1-480.jpg",
+      "url": "https://opennana.com/awesome-prompt-gallery/nefer-night-car-selfie-fantasy-cosplay-photography",
+      "reviewed_at": "2026-12-25T00:19:25.123Z",
+      "created_at": "2026-12-14T11:28:50.097Z",
+      "updated_at": "2026-12-25T00:19:25.123Z"
     },
     {
       "id": 30902,
