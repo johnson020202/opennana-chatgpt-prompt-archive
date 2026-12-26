@@ -5,10 +5,10 @@ An open archive of all prompts currently exposed by OpenNana's ChatGPT gallery.
 - Source page: https://opennana.com/awesome-prompt-gallery?model=ChatGPT
 - Source API: `https://api.opennana.com/api/prompts`
 - Sync schedule: every day at **00:00 Asia/Shanghai** via GitHub Actions
-- Reported by source: **16883**
-- Archived in this snapshot: **16883**
+- Reported by source: **16922**
+- Archived in this snapshot: **16922**
 - Failed this run: **0**
-- Fetched at: **2026-12-25T22:19:32.341Z**
+- Fetched at: **2026-12-26T21:36:49.402Z**
 
 ## Files
 
@@ -22,12 +22,29 @@ An open archive of all prompts currently exposed by OpenNana's ChatGPT gallery.
 
 | Title | Tags | Source | Link |
 |---|---|---|---|
+| 颠倒时空的圣诞星辰争夺战 | 超现实, 圣诞节, 脑洞大, 唯美风 | - | [detail](https://opennana.com/awesome-prompt-gallery/upside-down-christmas-star-rivalry) |
+| 深蓝天鹅绒上的六角雪晶时尚大片 | 时尚大片, 俯拍视角, 雪花构图, 欧根纱 | - | [detail](https://opennana.com/awesome-prompt-gallery/snowflake-fashion-velvet) |
+| 圣诞旋律的华丽一刻：黑胶舞台上的红裙舞者 | 创意舞台, 圣诞风格, 动感瞬间, 黑胶唱片 | - | [detail](https://opennana.com/awesome-prompt-gallery/christmas-melody-red-dress-dancer) |
+| 冬日银盐胶片双重曝光雪林少女肖像 | 银盐胶片, 双重曝光, 冬日氛围, 圣诞树 | - | [detail](https://opennana.com/awesome-prompt-gallery/winter-film-double-exposure-snow-forest-girls) |
+| 冰封礼堂中的奇迹：掌心融出的圣诞树影 | 冰雪风, 圣诞树, 氛围感, 高定裙 | - | [detail](https://opennana.com/awesome-prompt-gallery/ice-hall-christmas-miracle) |
+| 圣诞信件幻化的红丝绒礼服 | 圣诞风, 唯美感, 时尚感, 东方美 | - | [detail](https://opennana.com/awesome-prompt-gallery/christmas-letter-velvet-gown) |
+| 雪夜温室琴键婚纱的浪漫奇遇 | 雪夜, 婚礼, 超现实, 温室 | - | [detail](https://opennana.com/awesome-prompt-gallery/snowy-greenhouse-piano-wedding) |
+| 极地雪原揭开月亮金箔的时尚奇遇 | 超现实, 圣诞节, 高定, 电影感 | - | [detail](https://opennana.com/awesome-prompt-gallery/moon-gold-foil-fashion-adventure) |
+| 圣诞舞台魔术师与奇幻礼盒之影 | 圣诞, 魔术师, 影子, 奇幻 | - | [detail](https://opennana.com/awesome-prompt-gallery/christmas-magician-shadow-magic) |
+| 粉色影棚里的超现实伞下初雪 | 超现实, 粉色系, 圣诞节, 高级感 | - | [detail](https://opennana.com/awesome-prompt-gallery/pink-studio-surreal-snow) |
+| 搞怪圣诞风：双人同穿一件超大毛衣时尚大片 | 圣诞节, 针织衫, 时尚感, 搞怪风 | - | [detail](https://opennana.com/awesome-prompt-gallery/quirky-christmas-giant-sweater-fashion) |
+| 圣诞钟情：墨绿天鹅绒上的永恒指针 | 圣诞, 婚纱, 俯拍, 创意 | - | [detail](https://opennana.com/awesome-prompt-gallery/christmas-love-clock-pointer) |
 | 圣诞装东亚美女手机自拍照片 |  | @kkkm2238 | [detail](https://opennana.com/awesome-prompt-gallery/east-asian-woman-christmas-outfit-mirror-selfie) |
 | 猩红魅影：银色流苏与圣诞树的时尚叛逆 | 时尚大片, 奢侈品牌, 东亚女性, 金属质感 | - | [detail](https://opennana.com/awesome-prompt-gallery/scarlet-phantom-silver-fringe-rebellion) |
+| 午夜冰晶宫殿里的梦幻圣诞婚礼 | 婚纱照, 冰雪风, 氛围感, 电影感 | - | [detail](https://opennana.com/awesome-prompt-gallery/midnight-ice-palace-wedding) |
 | 东方纸雕与圣诞驯鹿的冬日汉服礼赞 | 汉服, 国风, 圣诞, 剪纸 | - | [detail](https://opennana.com/awesome-prompt-gallery/eastern-papercut-christmas-hanfu) |
+| 千禧复古酒店圣诞派对后与猫的幽默瞬间 | 千禧风, 圣诞节, 宠物猫, 氛围感 | - | [detail](https://opennana.com/awesome-prompt-gallery/millennium-retro-hotel-christmas-cat-moment) |
+| 梦幻深海圣诞：珍珠白长裙与巨型花环的水下华章 | 水下摄影, 高定女装, 圣诞艺术, 唯美梦幻 | - | [detail](https://opennana.com/awesome-prompt-gallery/ethereal-underwater-christmas-fashion) |
 | 摩天大楼之巅的圣诞交响序曲 | 圣诞节, 时尚感, 建筑风, 大场景 | - | [detail](https://opennana.com/awesome-prompt-gallery/skyscraper-christmas-symphony) |
 | 红宝石之吻：光影交错的圣诞鹿影珠宝大片 | 珠宝大片, 圣诞氛围, 极简奢华, 光影错觉 | - | [detail](https://opennana.com/awesome-prompt-gallery/ruby-reindeer-shadow-jewelry) |
+| 红色缎带与白色宫殿的圣诞奢华盛宴 | 圣诞, 奢华, 建筑, 礼服 | - | [detail](https://opennana.com/awesome-prompt-gallery/luxury-christmas-palace-ribbon) |
 | 圣诞剧场中的胡桃夹子卫队长与发条指挥官 | 圣诞风, 胡桃夹子, 复古风, 时尚摄影 | - | [detail](https://opennana.com/awesome-prompt-gallery/christmas-nutcracker-captain-and-clockwork-conductor) |
+| 红白撞色圣诞派对巨型拐杖糖时尚大片 | 圣诞风, 波普风, 漆皮装, 撞色感 | - | [detail](https://opennana.com/awesome-prompt-gallery/red-white-christmas-candy-cane-fashion) |
 | 圣洁降临：雪夜教堂露台的璀璨圣诞大天使 | 圣诞, 天使, 雪景, 唯美 | - | [detail](https://opennana.com/awesome-prompt-gallery/holy-descent-christmas-archangel) |
 | 剧院史诗黑天鹅：金色星光下的圣诞之舞 | 黑天鹅, 芭蕾舞, 圣诞节, 歌剧院 | - | [detail](https://opennana.com/awesome-prompt-gallery/epic-black-swan-christmas-dance) |
 | 黄金电梯里的千禧复古圣诞狂欢时刻 | 圣诞节, 复古风, 派对感, 时尚感 | - | [detail](https://opennana.com/awesome-prompt-gallery/golden-elevator-christmas-party) |
@@ -45,32 +62,15 @@ An open archive of all prompts currently exposed by OpenNana's ChatGPT gallery.
 | 九宫格自然人像表情反差摄影提示词 |  | @paipiange | [detail](https://opennana.com/awesome-prompt-gallery/nine-grid-portrait-expression-contrast-prompt) |
 | 露天中庭雪地中的红丝绒圣诞装女子 |  | @christosina | [detail](https://opennana.com/awesome-prompt-gallery/red-velvet-santa-woman-snowy-atrium) |
 | 韩国偶像风胶片质感少女人像 |  | @kkkm2238 | [detail](https://opennana.com/awesome-prompt-gallery/korean-idol-style-ccd-snapshot-portrait) |
+| 西斜阳光下的深红蕾丝镜前女性 |  | @CyberTotal2026 | [detail](https://opennana.com/awesome-prompt-gallery/mirror-shot-woman-deep-red-lace-sunset) |
+| 摄影与几何插画对比海报 |  | @Sairah_0 | [detail](https://opennana.com/awesome-prompt-gallery/photography-geometric-illustration-comparison-poster) |
 | 圣诞酒红丝绒时装写真 |  | @momocon_ai | [detail](https://opennana.com/awesome-prompt-gallery/christmas-burgundy-velvet-fashion-portrait) |
 | 圣诞纸艺小剧场贺卡上下拼图 |  | @daaihq | [detail](https://opennana.com/awesome-prompt-gallery/christmas-papercraft-miniature-theater-card) |
 | 红色抹胸短裙圣诞装日本女性人像 |  | @Kunda623270 | [detail](https://opennana.com/awesome-prompt-gallery/japanese-woman-christmas-red-mini-dress-reindeer-horns-studio) |
+| 超写实酒红丝绒旗袍女性新春摄影 |  | @sty0603 | [detail](https://opennana.com/awesome-prompt-gallery/hyper-realistic-wine-red-velvet-qipao-new-year-fashion-photography) |
 | Q版四格垂直漫画电影感公主抱 |  | @yeon__ing | [detail](https://opennana.com/awesome-prompt-gallery/chibi-vertical-comic-falling-catch-bouquet) |
+| 圣诞晚餐准备日记拍立得拼贴海报 |  | @sev3kp | [detail](https://opennana.com/awesome-prompt-gallery/christmas-dinner-preparation-diary-polaroid-collage) |
 | 像素风圣诞贺卡上下双拼图 |  | @daaihq | [detail](https://opennana.com/awesome-prompt-gallery/pixel-art-christmas-card-split-view) |
 | 写实自拍风格深红连衣裙女性持笔 |  | @noahvisualsx | [detail](https://opennana.com/awesome-prompt-gallery/realistic-smartphone-selfie-burgundy-dress-woman-pen) |
-| 红旗袍冷茶棕发梦核少女自拍 |  | @AIVideoHub_ | [detail](https://opennana.com/awesome-prompt-gallery/red-qipao-dreamcore-girl-selfie) |
-| 圣诞搞怪角色对镜自拍剃须泡胡子 |  | @iliIiMignon | [detail](https://opennana.com/awesome-prompt-gallery/christmas-funny-character-mirror-selfie-shaving-foam) |
-| 室内圣诞主题兔耳双马尾女性写真 |  | @momocon_ai | [detail](https://opennana.com/awesome-prompt-gallery/indoor-christmas-rabbit-ear-double-ponytail-portrait) |
-| 圣诞糖果仙境写实人像 |  | @AlisoCoast | [detail](https://opennana.com/awesome-prompt-gallery/ultra-realistic-iphone-christmas-candy-cane-woman) |
-| 25岁成熟女性高空休息室都市夜景 |  | @nox_field27 | [detail](https://opennana.com/awesome-prompt-gallery/25-year-old-woman-high-rise-lounge-city-night-view) |
-| 极简抽象光环动漫女角色设计 |  | @DeepBlueX0 | [detail](https://opennana.com/awesome-prompt-gallery/anime-female-abstract-optical-halo-minimalism) |
-| 三格漫画浪漫情侣互动分镜 |  | @yeon__ing | [detail](https://opennana.com/awesome-prompt-gallery/3koma-romantic-couple-manga-storyboard-prompt) |
-| 冬至微缩饺子创意写真 |  | @huahuansfw1 | [detail](https://opennana.com/awesome-prompt-gallery/winter-solstice-miniature-dumpling-creative-photo) |
-| 雷电将军与芙宁娜冬至学院风双人插画 |  | @0xkyne | [detail](https://opennana.com/awesome-prompt-gallery/raiden-shogun-furina-winter-solstice-academy-style-illustration) |
-| 特写人像忧郁少女旧iPhone快照 |  | @Alexvhyn | [detail](https://opennana.com/awesome-prompt-gallery/close-up-portrait-young-girl-iphone-snapshot-style) |
-| 薰衣草纱裙高定时尚人像摄影 |  | @Monaqbuv | [detail](https://opennana.com/awesome-prompt-gallery/lavender-ruffle-tulle-high-fashion-portrait) |
-| 圣诞节日拍立得相纸装饰 |  | @gisa_70ong | [detail](https://opennana.com/awesome-prompt-gallery/christmas-holiday-polaroid-photo-frame) |
-| 圣诞冬日手账拼贴巨大玩偶双人像 |  | @yeon__ing | [detail](https://opennana.com/awesome-prompt-gallery/winter-christmas-scrapbook-collage-plushies) |
-| 热带海滩夕阳下的东亚时尚女性 |  | @Kunda623270 | [detail](https://opennana.com/awesome-prompt-gallery/east-asian-woman-tropical-beach-sunset-fashion) |
-| 圣诞夜活体圣诞树奇幻时装肖像 |  | @huahuansfw1 | [detail](https://opennana.com/awesome-prompt-gallery/christmas-eve-living-tree-fantasy-fashion-portrait) |
-| 中國節氣立冬紙浮雕藝術書籍設計 |  | @DeepBlueX0 | [detail](https://opennana.com/awesome-prompt-gallery/chinese-solar-term-winter-paper-relief-design) |
-| 圣诞水晶球贺卡双拼图 |  | @daaihq | [detail](https://opennana.com/awesome-prompt-gallery/christmas-snow-globe-split-card) |
-| 精致中式宫廷风华服电影感肖像 |  | @liluocheng13 | [detail](https://opennana.com/awesome-prompt-gallery/exquisite-chinese-imperial-court-noblewoman-portrait) |
-| 金色栏杆后举杯的红裙女性 |  | @CyberTotal2026 | [detail](https://opennana.com/awesome-prompt-gallery/woman-raising-glass-behind-golden-railing) |
-| 荒野剧场复古双色印制风格剧院海报 |  | @MrLarus | [detail](https://opennana.com/awesome-prompt-gallery/teatro-silvestre-vintage-illustrated-theater-posters) |
-| 薰衣草色墙壁与束发成年女性 |  | @CyberTotal2026 | [detail](https://opennana.com/awesome-prompt-gallery/lavender-walls-and-tied-up-hair-woman-portrait) |
 
 > README only shows the first 50 items. See `data/chatgpt-prompts.json` for the full archive.
