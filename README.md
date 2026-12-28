@@ -74,3 +74,10 @@ An open archive of all prompts currently exposed by OpenNana's ChatGPT gallery.
 | 极低视角红色比基尼少女自拍 |  | @HKMoffcial | [detail](https://opennana.com/awesome-prompt-gallery/extreme-low-angle-red-bikini-girl-selfie-lo-fi) |
 
 > README only shows the first 50 items. See `data/chatgpt-prompts.json` for the full archive.
+
+
+## Usage
+
+- Browse or search prompts in the static page at `docs/index.html`, which supports one-click copying.
+- Use `data/chatgpt-prompts.json` when you need the full dataset, or `data/chatgpt-prompts.min.json` for a smaller download.
+- The archive is refreshed daily by the GitHub Actions workflow in `.github/workflows/sync.yml`; the snapshot counts and fetch time at the top of this README describe the latest sync.
